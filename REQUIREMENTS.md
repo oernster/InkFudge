@@ -31,7 +31,7 @@ Won't this time:
 - Readings straight from a thermometer: the reader writes them in; phase 2 also takes them from a CSV file.
 - Volumes turned into masses: a source would have to give the density of each ingredient.
 - A list of what was read lately: Bookmarks serve that.
-- Links to InkCacao or InkBrew: neither of them has to be there.
+- Links to InkBrew or InkCacao: neither of them has to be there.
 
 Out of scope (decided, not deferred):
 

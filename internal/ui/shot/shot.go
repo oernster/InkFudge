@@ -25,7 +25,7 @@ type Screen struct {
 	At   leaves.Link
 }
 
-// All are the screens that were drawn before the app was written (LAYOUT-FRONT-MOCKUP.svg and the rest).
+// All are the screens that were drawn before the app was written.
 func All(b *application.Book) []Screen {
 	see := func(name, ref string) Screen { return Screen{name, b.Leads(told.Ref(ref))} }
 	home := func(name string, s leaves.Subject) Screen { return Screen{name, leaves.At(s, "", "")} }

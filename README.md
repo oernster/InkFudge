@@ -2,11 +2,10 @@
 
 The sweet science of confectionery, for the eInk reMarkable Paper Pro device
 
-![The front page in landscape: the sweet of the day beside the eleven subjects](cmd/screenshot/testdata/inkfudge-front-landscape.png)
+![The front page in landscape: the sweet of the day beside the eleven subjects](docs/inkfudge-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
-tablet shows the [portrait page](cmd/screenshot/testdata/inkfudge-front-portrait.png).
-Grey boxes stand where the app shows photographs.*
+tablet shows the [portrait page](docs/inkfudge-front-portrait.png).*
 
 It tells why a pan of sugar, milk and butter turns to smooth fudge, to crumbling tablet or to grit. It follows sugar from
 the field to the pan, shows what heat, height and beating do to a syrup, sets fudge beside its relatives round the world and

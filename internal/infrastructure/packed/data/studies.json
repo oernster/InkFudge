@@ -1,0 +1,122 @@
+[
+ {
+  "ID": "nbs440",
+  "Name": "Polarimetry, Saccharimetry and the Sugars",
+  "By": "Frederick J. Bates and Associates",
+  "Year": 1942,
+  "For": "what dissolves, what boils when, how crystals grow",
+  "From": {
+   "Name": "Polarimetry, Saccharimetry and the Sugars, Circular of the National Bureau of Standards C440",
+   "Address": "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular440.pdf",
+   "Licence": "Public domain"
+  }
+ },
+ {
+  "ID": "if97",
+  "Name": "Industrial Formulation 1997 for water and steam",
+  "By": "IAPWS",
+  "Year": 2012,
+  "For": "where water boils at a pressure",
+  "From": {
+   "Name": "Revised Release on the IAPWS Industrial Formulation 1997 (R7-97(2012))",
+   "Address": "https://iapws.org/documents/release/IF97-Rev.download",
+   "Licence": "may be published with IAPWS named"
+  }
+ },
+ {
+  "ID": "sr1",
+  "Name": "Saturation properties of ordinary water",
+  "By": "IAPWS",
+  "Year": 1992,
+  "For": "the heat it takes to boil water",
+  "From": {
+   "Name": "Revised Supplementary Release on Saturation Properties of Ordinary Water Substance (SR1-86(1992))",
+   "Address": "https://iapws.org/documents/release/Supp-sat.download",
+   "Licence": "may be published with IAPWS named"
+  }
+ },
+ {
+  "ID": "ussa",
+  "Name": "U.S. Standard Atmosphere, 1976",
+  "By": "NOAA and others",
+  "Year": 1976,
+  "For": "air pressure by height",
+  "From": {
+   "Name": "U.S. Standard Atmosphere, 1976",
+   "Address": "https://ntrs.nasa.gov/citations/19770009539",
+   "Licence": "Public domain"
+  }
+ },
+ {
+  "ID": "hust",
+  "Name": "Thermal conductivity of aluminium, copper and iron",
+  "By": "J. G. Hust, A. B. Lankford",
+  "Year": 1984,
+  "For": "how well a pan carries heat",
+  "From": {
+   "Name": "Thermal conductivity of aluminum, copper, iron and tungsten for temperatures from 1 K to the melting point, NBSIR 84-3007",
+   "Address": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir84-3007.pdf",
+   "Licence": "Public domain"
+  }
+ },
+ {
+  "ID": "silva2026",
+  "Name": "Cooking crystalline candies",
+  "By": "Andreia F. Silva and others",
+  "Year": 2026,
+  "For": "one fudge cooked to eight temperatures; a preprint",
+  "From": {
+   "Name": "Cooking crystalline candies and the ductile to brittle transition in concentrated suspensions",
+   "Address": "https://arxiv.org/abs/2605.06513",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "ID": "hartge2025",
+  "Name": "Rheology of sucrose fondant",
+  "By": "Hartge and others",
+  "Year": 2025,
+  "For": "crystals of fondant beaten at four temperatures",
+  "From": {
+   "Name": "Rheology of concentrated crystal suspensions: sucrose fondants as hard particles in soft matter",
+   "Address": "https://doi.org/10.3389/frsfm.2025.1527707",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "ID": "caramel2021",
+  "Name": "A caramel made as a reference material",
+  "By": "",
+  "Year": 2021,
+  "For": "water left in caramel",
+  "From": {
+   "Name": "Development of a Caramel-Based Viscoelastic Reference Material for Cutting Tests at Different Rates",
+   "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8306751/",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "ID": "tgsugars2022",
+  "Name": "Glass transition of sugar mixtures",
+  "By": "",
+  "Year": 2022,
+  "For": "where a sugar glass softens",
+  "From": {
+   "Name": "Systematic Investigation on the Glass Transition Temperature of Binary and Ternary Sugar Mixtures",
+   "Address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9222662/",
+   "Licence": "CC BY 4.0"
+  }
+ },
+ {
+  "ID": "tgsucrose2024",
+  "Name": "Sucrose glass and its water",
+  "By": "U. G. V. S. S. Kumara and others",
+  "Year": 2024,
+  "For": "where a sucrose glass softens",
+  "From": {
+   "Name": "The effect of sucrose polymer-size on glass transition temperature, glass former fragility, and water retention during drying",
+   "Address": "https://doi.org/10.3389/fmats.2024.1351671",
+   "Licence": "CC BY 4.0"
+  }
+ }
+]

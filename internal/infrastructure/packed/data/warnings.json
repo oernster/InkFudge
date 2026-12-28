@@ -1,0 +1,47 @@
+[
+ {
+  "ID": "burns",
+  "Title": "Hot sugar: mind your hands",
+  "Words": [
+   "You should treat all burns and scalds straight away.",
+   "Hold the burn or scald under cool running water for 20 minutes. Do this as soon as possible, within 3 hours of it happening. If there's no running water available, you can use cool bottled water or a wet towel."
+  ],
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0",
+  "Seen": "page looked over 31 March 2026, copied 28 December 2026",
+  "From": {
+   "Name": "NHS website, Burns and scalds",
+   "Address": "https://www.nhs.uk/conditions/burns-and-scalds/",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "burns-more",
+  "Title": "Burns and scalds",
+  "Words": [
+   "Scalds are caused by hot liquids or steam.",
+   "You should treat all burns and scalds straight away.",
+   "Hold the burn or scald under cool running water for 20 minutes. Do this as soon as possible, within 3 hours of it happening. If there's no running water available, you can use cool bottled water or a wet towel.",
+   "When the burn or scald has cooled, lay cling film over it if you can. Do not wrap the cling film around it."
+  ],
+  "Must": "Information from the NHS website is licensed under the Open Government Licence v3.0",
+  "Seen": "page looked over 31 March 2026, copied 28 December 2026",
+  "From": {
+   "Name": "NHS website, Burns and scalds",
+   "Address": "https://www.nhs.uk/conditions/burns-and-scalds/",
+   "Licence": "Open Government Licence v3.0"
+  }
+ },
+ {
+  "ID": "eggs",
+  "Title": "Raw or lightly cooked egg",
+  "Words": [
+   "For recipes that call for eggs that are raw or undercooked when the dish is served — like Caesar salad dressing and homemade ice cream — use either shell eggs that have been treated to destroy Salmonella, by pasteurization or another approved method, or pasteurized egg products."
+  ],
+  "Seen": "copied 28 December 2026",
+  "From": {
+   "Name": "U.S. FDA, What You Need to Know About Egg Safety",
+   "Address": "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+   "Licence": "Public domain"
+  }
+ }
+]

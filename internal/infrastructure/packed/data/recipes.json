@@ -1,0 +1,4837 @@
+[
+ {
+  "ID": "chocolate-fudge-1",
+  "Name": "Cocoa fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "½ a cup of milk",
+   "3 level tablespoonfuls of butter",
+   "2 ½ cups of powdered sugar",
+   "6 tablespoonfuls of Baker's Cocoa",
+   "Pinch of salt",
+   "1 teaspoonful of vanilla"
+  ],
+  "Printed": [
+   "Mix all ingredients together but vanilla; cook, stirring constantly, until it begins to boil, then cook slowly, stirring occasionally, eight or ten minutes, or until it makes a firm ball when dropped in cold water.",
+   "When cooked enough, add the vanilla and beat until it seems like very cold molasses in winter.",
+   "Pour into a buttered pan; when firm, cut in squares.",
+   "Great care must be taken not to beat too much, because it cannot be poured into the pan, and will not have a gloss on top."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "fruit-fudge-1",
+  "Name": "Chocolate fudge with fruit",
+  "Of": "sweet/fruit-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Printed": [
+   "Two cups of sugar, one-half cup of milk, one-half cup of molasses, one-half cup of butter; mix all together and boil seven minutes; add one-half cup of Baker's Chocolate and boil seven minutes longer.",
+   "Then add two tablespoonfuls of figs, two tablespoonfuls of raisins, one-half a cup of English walnuts and one teaspoonful of vanilla."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "handmade-fruit-fudge-squares"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-2",
+  "Name": "Vassar fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "2 cups of white granulated sugar",
+   "1 cup of cream",
+   "1 tablespoonful of butter",
+   "¼ a cake of Baker's Premium No. 1 Chocolate"
+  ],
+  "Printed": [
+   "Put in the sugar and cream, and when this becomes hot put in the chocolate, broken up into fine pieces.",
+   "Stir vigorously and constantly.",
+   "Put in butter when it begins to boil.",
+   "Stir until it creams when beaten on a saucer.",
+   "Then remove and beat until quite cool and pour into buttered tins.",
+   "When cold cut in diamond-shaped pieces."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-3",
+  "Name": "Smith College fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Printed": [
+   "Melt one-quarter cup of butter.",
+   "Mix together in a separate dish one cup of white sugar, one cup of brown sugar, one-quarter cup of molasses and one-half cup of cream.",
+   "Add this to the butter, and after it has been brought to a boil continue boiling for two and one-half minutes, stirring rapidly.",
+   "Then add two squares of Baker's Premium No. 1 Chocolate, scraped fine.",
+   "Boil this five minutes, stirring it first rapidly, and then more slowly towards the end.",
+   "After it has been taken from the fire, add one and one-half teaspoonfuls of vanilla.",
+   "Then stir constantly until the mass thickens.",
+   "Pour into buttered pan and set in a cool place."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "marshmallow-fudge-1",
+  "Name": "Wellesley marshmallow fudge",
+  "Of": "sweet/marshmallow-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Printed": [
+   "Heat two cups of granulated sugar and one cup of rich milk (cream is better).",
+   "Add two squares of Baker's Chocolate, and boil until it hardens in cold water.",
+   "Just before it is done add a small piece of butter, then begin to stir in marshmallows, crushing and beating them with a spoon.",
+   "Continue to stir in marshmallows, after the fudge has been taken from the fire, until half a pound has been stirred into the fudge.",
+   "Cool in sheets three-quarters of an inch thick, and cut in cubes."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "layered-fudge-1",
+  "Name": "Double fudge",
+  "Of": "sweet/layered-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "2 cups of granulated sugar",
+   "2 squares of Baker's Chocolate",
+   "½ a cup of cream",
+   "1 tablespoonful of butter"
+  ],
+  "Printed": [
+   "Boil seven minutes; then beat and spread in buttered tin to cool. 2 cups of brown sugar, ½ a cup of cream, 1 teaspoonful of vanilla extract, 1 cup of walnut meats, chopped fine, Butter size of a walnut.",
+   "Boil ten minutes; then beat and pour on top of fudge already in pan.",
+   "When cool, cut in squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "san-francisco-chocolate-store-chocolate-vanilla-fudge-274359"
+  ]
+ },
+ {
+  "ID": "marbled-fudge-1",
+  "Name": "Marbled fudge",
+  "Of": "sweet/marbled-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "2 cups of granulated sugar",
+   "¼ a cup of glucose (pure corn syrup)",
+   "1 ½ cups of cream",
+   "1 tablespoonful of butter",
+   "2 squares of Baker's Chocolate, scraped fine or melted",
+   "2 teaspoonfuls of vanilla"
+  ],
+  "Printed": [
+   "Stir the sugar, glucose and cream over a slack fire until the sugar is melted; move the saucepan to a hotter part of the range and continue stirring until the mixture boils, then let boil, stirring every three or four minutes very gently, until the thermometer registers 236° F., or, till a soft ball can be formed in cold water.",
+   "Remove from the fire and pour one-half of the mixture over the chocolate.",
+   "Set both dishes on a cake rack, or on something that will allow the air to circulate below the dishes.",
+   "When the mixture cools a little, get some one to beat one dish of the fudge; add a teaspoonful of vanilla to each dish, and beat until thick and slightly grainy, then put the mixture in a pan, lined with waxed paper, first a little of one and then of the other, to give a marbled effect.",
+   "When nearly cold turn from the pan, peel off the paper and cut into cubes."
+  ],
+  "Heat": [
+   "236° F"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "fudge-choices-2235"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-4",
+  "Name": "Fudge hearts or rounds",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "2 cups of granulated sugar",
+   "1/3 a cup of condensed milk",
+   "1/3 a cup of water",
+   "1/4 a cup of butter",
+   "1 ½ squares of Baker's Chocolate",
+   "1 teaspoonful of vanilla extract"
+  ],
+  "Printed": [
+   "Boil the sugar, milk and water to 236° F., or to the \"soft ball\" degree; stir gently every few minutes; add the butter and let boil up vigorously, then remove from the fire and add the chocolate; let stand undisturbed until cool, then add the vanilla and beat the candy until it thickens and begins to sugar.",
+   "Pour into a pan lined with paper to stand until cooled somewhat; turn from the mold and with a French cutter or a sharp edged tube cut into symmetrical shapes."
+  ],
+  "Heat": [
+   "236° F"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "marshmallow-fudge-2",
+  "Name": "Marshmallow fudge",
+  "Of": "sweet/marshmallow-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "1st BATCH"
+  ],
+  "Printed": [
+   "2 cups of granulated sugar, 1 cup of cream, ¼ a teaspoonful of salt, 1 tablespoonful of butter, 2 squares of Baker's Chocolate, 1 teaspoonful of vanilla, Nearly half a pound of marshmallows, split in halves. 2nd BATCH 2 cups of granulated sugar, 1 cup of cream, ¼ a teaspoonful of salt, 1 tablespoonful of butter, 2 squares of Baker's Chocolate, 1 teaspoonful of vanilla.",
+   "Start with the first batch and when this is nearly boiled enough, set the second batch to cook, preparing it in the same manner as the first.",
+   "Stir the sugar and cream, over a rather slack fire, until the sugar is melted, when the sugar boils wash down the sides of the pan as in making fondant, set in the thermometer and cook over a quick fire, without stirring, to the soft ball degree, 236° F.; add the butter, salt and chocolate, melted or shaved fine, and let boil up vigorously, then remove to a cake cooler (or two spoon handles to allow a circulation of air below the pan).",
+   "In the meantime the second batch should be cooking and the marshmallows be gotten ready.",
+   "When the first batch is about cold add the vanilla and beat the candy vigorously until it begins to thicken, then turn it into a pan lined with waxed paper.",
+   "At once dispose the halves of marshmallows close together upon the top of the fudge.",
+   "Soon the other dish of fudge will be ready; set it into cold water and when nearly cold, add the vanilla and beat as in the first batch, then pour it over the marshmallows.",
+   "When the whole is about cold turn it onto a marble, or hardwood board, pull off the paper and cut into cubes.",
+   "If one is able to work very quickly, but one batch need be prepared, half of it being spread over the marshmallows."
+  ],
+  "Heat": [
+   "236° F"
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "fruit-fudge-2",
+  "Name": "Chocolate dipped fruit fudge",
+  "Of": "sweet/fruit-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "FRUIT FUDGE"
+  ],
+  "Printed": [
+   "1 ½ cups of granulated sugar, 1 cup of Maple Syrup, 1 ½ cups of glucose (pure corn syrup), ½ a cup of thick cream, or 1/3 a cup of milk and 1/4 a cup of butter, ¾ a cup of fruit, figs, and candied cherries and apricots, cut in small pieces.",
+   "CHOCOLATE FOR DIPPING ½ a cake or more of Baker's \"Dot\" Chocolate."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "handmade-fruit-fudge-squares"
+  ]
+ },
+ {
+  "ID": "divinity-1",
+  "Name": "Baker's chocolate divinity",
+  "Of": "sweet/divinity",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "1 ½ cups of brown sugar",
+   "1 cup of maple syrup",
+   "½ a cup of glucose pure corn syrup",
+   "½ a cup of water",
+   "¼ a teaspoonful of salt",
+   "The whites of 2 eggs",
+   "1 cup of nut meats, chopped fine",
+   "2 squares of Baker's Chocolate, broken in pieces"
+  ],
+  "Printed": [
+   "Let the sugar, syrup, glucose and water stand on the back of the range, stirring occasionally, until the sugar is melted, then cover and let boil five minutes.",
+   "Remove the cover and let boil to soft crack, 287° F., or, until when tested in water a ball that rattles in the cup will be formed.",
+   "Add the salt and chocolate and beat over the fire, until the chocolate is melted, then pour in a fine stream onto the whites of eggs, beaten dry, beating constantly meanwhile; add the nuts and pour into a pan lined with waxed paper.",
+   "In about fifteen minutes lift the candy from the pan (by the ends of the paper left for the purpose) and cut it into small oblongs or squares.",
+   "The candy must be stirred constantly during the last of the cooking.",
+   "In cooking without a thermometer one is liable to remove the candy from the fire too soon—if this happens, return, egg whites and all, to the saucepan, set this into a dish of boiling water and stir constantly until the mixture thickens, then pour into the pan lined with paper.",
+   "On no account let even a few drops of water boil into the candy."
+  ],
+  "Heat": [
+   "287° F"
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "divinity-candy"
+  ]
+ },
+ {
+  "ID": "pralines-1",
+  "Name": "Choice chocolate pecan pralines",
+  "Of": "sweet/pralines",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "3 cups of granulated sugar",
+   "1 cup of cream",
+   "1 cup of sugar cooked to caramel",
+   "2 squares of Baker's Chocolate",
+   "3 cups of pecan nut meats"
+  ],
+  "Printed": [
+   "Stir the sugar and cream over the fire until the sugar is melted, then let boil to the soft ball degree, or to 236° F. Add the chocolate, melted or shaved fine, and beat it in, then pour the mixture onto the cup of sugar cooked to caramel; let the mixture boil up once, then remove from the fire; add the nut meats and beat until the mass begins to thicken.",
+   "When cold enough to hold its shape drop onto an oil cloth or marble, a teaspoonful in a place, and at once set a half nut meat on each.",
+   "Two persons are needed to make these pralines, one to drop the mixture, the other to decorate with the halves of the nuts.",
+   "The mixture becomes smooth and firm almost instantly.",
+   "Maple or brown sugar may be used in place of all or a part of the quantity of granulated sugar designated."
+  ],
+  "Heat": [
+   "236° F"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "brittle-made-of-hazelnuts"
+  ]
+ },
+ {
+  "ID": "fondant-1",
+  "Name": "Fondant",
+  "Of": "sweet/fondant",
+  "Group": "Old books",
+  "From": {
+   "Name": "Chocolate and Cocoa Recipes and Home Made Candy Recipes",
+   "Address": "https://www.gutenberg.org/ebooks/13177",
+   "Licence": "Public domain"
+  },
+  "Book": "Chocolate and Cocoa Recipes",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "4 cups of granulated sugar",
+   "1 ½ cups of cold water",
+   "¼ a teaspoonful of cream of tartar, or 3 drops of acetic acid"
+  ],
+  "Printed": [
+   "Stir the sugar and water in a saucepan, set on the back part of the range, until the sugar is melted, then draw the saucepan to a hotter part of the range, and stir until the boiling point is reached; add the cream of tartar or acid and, with the hand or a cloth wet repeatedly in cold water, wash down the sides of the saucepan, to remove any grains of sugar that have been thrown there.",
+   "Cover the saucepan and let boil rapidly three or four minutes.",
+   "Remove the cover, set in the thermometer—if one is to be used—and let cook very rapidly to 240° F., or the soft ball degree.",
+   "Wet the hand in cold water and with it dampen a marble slab or a large platter, then without jarring the syrup turn it onto the marble or platter.",
+   "Do not scrape out the saucepan or allow the last of the syrup to drip from it, as sugary portions will spoil the fondant by making it grainy.",
+   "When the syrup is cold, with a metal scraper or a wooden spatula, turn the edges of the mass towards the center, and continue turning the edges in until the mass begins to thicken and grow white, then work it up into a ball, scraping all the sugar from the marble onto the mass; knead slightly, then cover closely with a heavy piece of cotton cloth wrung out of cold water.",
+   "Let the sugar stand for an hour or longer to ripen, then remove the damp cloth and cut the mass into pieces; press these closely into a kitchen bowl, cover with a cloth wrung out of water (this cloth must not touch the fondant) and then with heavy paper.",
+   "The fondant may be used the next day, but is in better condition after several days, and may be kept almost indefinitely, if the cloth covering it be wrung out of cold water and replaced once in five or six days."
+  ],
+  "Heat": [
+   "240° F"
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-5",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of sugar, two ounces of chocolate, one cup of good milk, and one tablespoonful of butter, or if you wish a richer fudge use two tablespoonfuls of butter.",
+   "Bring the sugar, milk and butter to a boil and cook until it threads or to 235 degrees.",
+   "Add the chocolate which should be melted or shaved fine.",
+   "Stir it in well, then add a teaspoonful of vanilla, and beat up until creamy.",
+   "The secret of good fudge lies in the beating.",
+   "Some stir constantly from the time it is removed from the fire until it turns creamy, while others let it stand until nearly cool, and then beat up until creamy.",
+   "Pour into buttered pan or mold, and when cold cut into neat small squares."
+  ],
+  "Heat": [
+   "235 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "maple-fudge-1",
+  "Name": "Maple sugar fudge",
+  "Of": "sweet/maple-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cups of maple sugar, one cup of milk, one tablespoonful of butter, and one cupful of chopped walnut meats.",
+   "Boil until the mixture forms a soft ball when dropped into cold water, or to about 240 degrees.",
+   "Remove from fire and let stand until nearly cool, then stir until creamy.",
+   "Pour into greased pans, and when cool cut into squares."
+  ],
+  "Heat": [
+   "240 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-pecan-fudge-from-shaws-33810390453"
+  ]
+ },
+ {
+  "ID": "nut-fudge-1",
+  "Name": "Burnt almond fudge",
+  "Of": "sweet/nut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Brown blanched almonds in the oven and chop rather coarsely.",
+   "Brown one-half cupful of granulated sugar in a granite pan; then add two-thirds cupful of milk, and when the browned sugar is thoroughly dissolved add one cupful of granulated sugar and one tablespoonful of butter.",
+   "Boil until it makes a firm ball when dropped in cold water; flavor with almond extract and add one cupful of the browned almonds; stir until creamy, then pour into pans and mark off into squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "shaws-walnut-fudge-16948785984"
+  ]
+ },
+ {
+  "ID": "coffee-fudge-1",
+  "Name": "Coffee fudge",
+  "Of": "sweet/coffee-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of granulated sugar, one cupful of strong boiled coffee, one-half cupful of cream and a teaspoonful of butter.",
+   "Boil to the soft ball stage, then add a cupful of chopped nut meats, and stir until creamy.",
+   "Pour into pans and cut into squares.",
+   "The nuts may be omitted if desired."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "marshmallow-fudge-3",
+  "Name": "Marshmallow fudge",
+  "Of": "sweet/marshmallow-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of light brown sugar, a cupful of milk, a tablespoonful of butter, and a fourth teaspoonful of cream of tartar.",
+   "Boil until it threads or to 235 degrees, and then add a half pound of marshmallows.",
+   "Beat until dissolved, add a cupful of chopped walnut meats.",
+   "Pour into buttered pans and cut into squares.",
+   "Another way to make this fudge is to omit the nuts and add two squares of chocolate."
+  ],
+  "Heat": [
+   "235 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "peanut-butter-fudge-1",
+  "Name": "Peanut fudge",
+  "Of": "sweet/peanut-butter-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of brown sugar, one cupful of milk, and one teaspoonful of butter.",
+   "When oily nuts are used in fudge one does not need to use so much butter.",
+   "Boil to the thread or soft ball stage, and then add one cupful of finely ground peanuts and one teaspoonful vanilla.",
+   "If preferred peanut butter may be used.",
+   "Beat up until creamy, pour into buttered pans, and cut into squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "overhead-photo-of-peanut-butter-fudge-22767275637"
+  ]
+ },
+ {
+  "ID": "fruit-fudge-3",
+  "Name": "Fig fudge",
+  "Of": "sweet/fruit-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of granulated sugar, one cupful of water, a fourth teaspoonful of cream of tartar, one-half pound of figs, one teaspoonful of ginger, and one tablespoonful of butter.",
+   "Boil the mixture to the soft ball stage.",
+   "Remove from the fire and beat up until creamy.",
+   "Pour into a buttered pan and mark into squares.",
+   "Chop the figs before adding."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "handmade-fruit-fudge-squares"
+  ]
+ },
+ {
+  "ID": "divinity-2",
+  "Name": "Divinity fudge",
+  "Of": "sweet/divinity",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of light brown sugar, add one-half cupful of golden corn syrup, and one-half cupful of water.",
+   "Boil to the hard ball stage.",
+   "Add one cupful of chopped walnut meats, and one teaspoonful of vanilla; and then pour over the stiffly beaten whites of two eggs.",
+   "Beat up until light and foamy.",
+   "Pour into buttered pans, and when cool mark off into squares."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "divinity-candy"
+  ]
+ },
+ {
+  "ID": "coconut-fudge-1",
+  "Name": "Cocoanut fudge",
+  "Of": "sweet/coconut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of granulated sugar, one cupful of milk, one tablespoonful of butter, and one-fourth teaspoonful of cream of tartar.",
+   "Boil to the thread or soft ball stage and then add one cupful of grated cocoanut.",
+   "Beat up until quite creamy."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "fruit-fudge-4",
+  "Name": "Fruit fudge",
+  "Of": "sweet/fruit-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of light brown sugar, a cupful of milk, a tablespoonful of butter, and a pinch of cream of tartar.",
+   "Boil until it makes a soft ball, then add a fourth pound of marshmallows.",
+   "Beat until dissolved, then add one-half cupful of chopped walnut meats, and a cupful each of chopped dates and figs.",
+   "Beat up until creamy, and pour into buttered pans."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "handmade-fruit-fudge-squares"
+  ]
+ },
+ {
+  "ID": "spiced-fudge-1",
+  "Name": "Cinnamon fudge",
+  "Of": "sweet/spiced-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of light brown sugar, one cupful of milk, one-half cupful of butter, and two tablespoonfuls of cinnamon.",
+   "Boil to the soft ball stage, remove from the fire and add a teaspoonful of vanilla.",
+   "Beat up until creamy, pour into a buttered mold and cut into squares when cold."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "handmade-ginger-fudge"
+  ]
+ },
+ {
+  "ID": "fruit-fudge-5",
+  "Name": "Pineapple fudge",
+  "Of": "sweet/fruit-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of granulated sugar, one cupful of water, and a pinch of cream of tartar.",
+   "Boil to the hard ball stage, then add one cupful of candied pineapple.",
+   "Pour over the stiffly beaten whites of two eggs, and beat up until light and foamy."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "handmade-fruit-fudge-squares"
+  ]
+ },
+ {
+  "ID": "layered-fudge-2",
+  "Name": "Layer fudges",
+  "Of": "sweet/layered-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "These are fine and are made by pouring one kind of fudge upon another in layers.",
+   "For this purpose one should use only the fudges that combine well together.",
+   "Layers of several different kinds of fudge may be used, or only two, as desired.",
+   "A chocolate fudge with a layer of divinity fudge between is delicious.",
+   "Pour half of the chocolate fudge into a pan, and when cool pour over it a layer of divinity fudge; then when this has cooled pour over the remainder of the chocolate fudge which should have been kept hot in a bowl set in hot water.",
+   "Fruit and nut fudges make a good combination."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "san-francisco-chocolate-store-chocolate-vanilla-fudge-274359"
+  ]
+ },
+ {
+  "ID": "coconut-fudge-2",
+  "Name": "Cocoanut marshmallow fudge",
+  "Of": "sweet/coconut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of sugar and one-half cupful of milk and boil up, then add one tablespoonful of butter and boil to the soft ball stage.",
+   "Add a cupful of grated cocoanut and beat up until creamy.",
+   "Arrange some marshmallows in a pan, and pour the fudge mixture over them.",
+   "When cold cut into squares between the marshmallows."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "barley-fudge-1",
+  "Name": "Barley fudge",
+  "Of": "sweet/barley-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take a cupful of barley and brown it in the oven; be careful not to burn it, but have it a nice brown.",
+   "Run this through the coffee-grinder.",
+   "Take two cupfuls of brown sugar, one-half cupful of corn syrup, one-half cupful of milk and a tablespoonful of butter.",
+   "Boil to the soft ball stage, add a tablespoonful of vanilla, then stir in the ground barley.",
+   "Stir until creamy and pour out into a buttered pan, and when cold cut into squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "toffee-1",
+  "Name": "Almond toffee",
+  "Of": "sweet/toffee",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of brown sugar, two tablespoonfuls of butter and one-half cupful of cream and boil to the hard ball stage; then add one cupful of chopped almonds and one teaspoonful of vanilla.",
+   "Boil to the crack stage.",
+   "Pour into buttered pans, and mark off into squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "thorntonstoffee"
+  ]
+ },
+ {
+  "ID": "penuche-1",
+  "Name": "Mexican panocha",
+  "Of": "sweet/penuche",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of brown sugar, one-half cupful of corn syrup, one cupful of sweet milk, one teaspoonful of butter, and one square of chocolate.",
+   "Mix the ingredients and boil to the hard ball stage, stirring the mixture constantly while on the stove.",
+   "Add one cupful of pecan or any chopped nut meats, and pour into buttered pans.",
+   "When cold cut into squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "pralines-2",
+  "Name": "Pralines",
+  "Of": "sweet/pralines",
+  "Group": "Old books",
+  "From": {
+   "Name": "Candy-Making at Home",
+   "Address": "https://www.gutenberg.org/ebooks/43370",
+   "Licence": "Public domain"
+  },
+  "Book": "Candy-Making at Home",
+  "Old": true,
+  "Year": 1915,
+  "Printed": [
+   "Take two cupfuls of light brown sugar, one cupful of cream, and boil to the soft ball stage.",
+   "Remove from fire and add one cupful of whole pecan meats, and one teaspoonful of vanilla.",
+   "Stir until creamy, but be careful not to break the nut meats.",
+   "A good way is to stir until it begins to cream, then add the nuts, and stir until the meats are well mixed with the creamy mass.",
+   "Place in a cool place for a while, then separate the nut meats, keeping each one roughly coated with the cream candy."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "brittle-made-of-hazelnuts"
+  ]
+ },
+ {
+  "ID": "vanilla-fudge-1",
+  "Name": "Vanilla fudge",
+  "Of": "sweet/vanilla-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Art of Home Candy Making, with Illustrations",
+   "Address": "https://www.gutenberg.org/ebooks/48826",
+   "Licence": "Public domain"
+  },
+  "Book": "The Art of Home Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Amounts": [
+   "2½ lbs. sugar",
+   "½ lb. glucose",
+   "1 quart cream or fresh milk",
+   "1 tablespoonful butter",
+   "1 teaspoonful vanilla"
+  ],
+  "Printed": [
+   "Put the sugar, glucose, cream (or milk) and the butter in a kettle large enough to allow for its boiling up, set on the fire and stir constantly, and when it comes to a good boil put in the thermometer, see that the bulb is covered all the time, and cook to 236 or 238, being careful to slide the thermometer around the kettle occasionally, and stir where it stood or it will stick.",
+   "Then set off the fire, and cream (or rub) it with a spoon against the sides of your kettle, until you see it just commences to grain a little; add the vanilla, and it is then ready to pour out, and it does not hurt this any to scrape the kettle when pouring.",
+   "Most people pour their fudge into a buttered platter, but the best way is to take a shallow square pan, or make a square place on your slab with the iron bars, and lay into it or into the pan, some old wax paper that has been used several times for dropping purposes, and pour the candy directly on it, and as soon as your fudge has set you can very easily lift the paper out with the fudge, and it may be peeled off"
+  ],
+  "Heat": [
+   "236 or 238"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "english-fudge"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-6",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Art of Home Candy Making, with Illustrations",
+   "Address": "https://www.gutenberg.org/ebooks/48826",
+   "Licence": "Public domain"
+  },
+  "Book": "The Art of Home Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Printed": [
+   "Use the recipe for Vanilla fudge, and make it in the same manner, but do not add your chocolate until you take it from the stove and commence creaming it.",
+   "Then add enough finely grated or chopped chocolate to give it a good chocolate color, also add the tablespoon of vanilla to it, and you will find that you have a much finer chocolate fudge than you would have by cooking the chocolate in it, as most people do, and also, they generally put too much chocolate in their fudge; so only put enough in it to give it a good color.",
+   "As this is very hot when you put the chocolate in, it will readily melt, and work through the batch while creaming it."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "nut-fudge-2",
+  "Name": "Black walnut fudge",
+  "Of": "sweet/nut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Art of Home Candy Making, with Illustrations",
+   "Address": "https://www.gutenberg.org/ebooks/48826",
+   "Licence": "Public domain"
+  },
+  "Book": "The Art of Home Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Amounts": [
+   "Make a batch of vanilla fudge, and when it is creamed and just about to be poured out of the kettle, add a large handful of black walnut meats, stir them through, then finish just the same as the vanilla fudge"
+  ],
+  "Printed": [
+   "You may also use any kind of nuts or candied fruit you have, in the same manner, but black walnuts are considered the best by the majority of persons."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "shaws-walnut-fudge-16948785984"
+  ]
+ },
+ {
+  "ID": "maple-fudge-2",
+  "Name": "Maple fudge",
+  "Of": "sweet/maple-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Art of Home Candy Making, with Illustrations",
+   "Address": "https://www.gutenberg.org/ebooks/48826",
+   "Licence": "Public domain"
+  },
+  "Book": "The Art of Home Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Amounts": [
+   "1¾ pounds white sugar",
+   "¾ pound maple sugar",
+   "½ pound glucose",
+   "1 quart cream or fresh milk",
+   "1 tablespoonful butter"
+  ],
+  "Printed": [
+   "Put all this in a kettle and follow the directions for making vanilla fudge, except be sure to cook this to 238.",
+   "This makes a fine eating piece of candy, if you add a handful of pecans or English walnuts, just before you pour it out.",
+   "If you use maple syrup, as in making maple bon-bon cream, take out a piece of glucose about the size of a whole English walnut, (not more), before you start to cook."
+  ],
+  "Heat": [
+   "238"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-pecan-fudge-from-shaws-33810390453"
+  ]
+ },
+ {
+  "ID": "opera-cream-1",
+  "Name": "Opera fudge",
+  "Of": "sweet/opera-cream",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Art of Home Candy Making, with Illustrations",
+   "Address": "https://www.gutenberg.org/ebooks/48826",
+   "Licence": "Public domain"
+  },
+  "Book": "The Art of Home Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Amounts": [
+   "3½ pounds sugar",
+   "1 quart cream",
+   "⅜ teaspoonful cream of tartar"
+  ],
+  "Printed": [
+   "Put sugar and cream in kettle, set on hot fire, stir until it commences to boil, then add the cream of tartar, and put in the thermometer, and stir constantly but very gently until it is cooked to 238, being sure to move the thermometer very often with paddle, and stir underneath it, to prevent it from sticking; then pour on slab, moistened a little previously, but do not scrape out the kettle, and allow it to stand until it is perfectly cold, then cream or turn it exactly as directed for bon-bon cream, and when it works up into a hard ball, cover with a damp cloth for about thirty to forty minutes, when you will see that it has sweat enough so that it may be taken in the hands and moulded up in any way desired, or may be sliced down with the knife, cut into squares, and eaten at once if you wish."
+  ],
+  "Heat": [
+   "238"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "opera-cream-candies"
+  ]
+ },
+ {
+  "ID": "caramel-1",
+  "Name": "Full cream caramels",
+  "Of": "sweet/caramel",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Art of Home Candy Making, with Illustrations",
+   "Address": "https://www.gutenberg.org/ebooks/48826",
+   "Licence": "Public domain"
+  },
+  "Book": "The Art of Home Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Amounts": [
+   "1 pound sugar",
+   "1 pound glucose",
+   "1 pint milk or cream",
+   "1 pint condensed milk",
+   "1 tablespoonful vanilla flavoring"
+  ],
+  "Printed": [
+   "A pint can of unsweetened condensed milk, will cost you about ten cents, and can be purchased of most any grocer.",
+   "Condensed milk is an absolute necessity in this kind of a caramel, for two reasons, namely: to get the peculiar flavor, and to make it hold together, so that it need not be wrapped, by which it is distinguished from the ordinary caramel.",
+   "Mix the sweet milk or cream and the condensed milk before starting to cook, and in referring to this, we will simply use the word milk.",
+   "Put the sugar, glucose and one pint of the milk in a kettle, stir and cook until it will form a soft ball when dropped in cold water; then continue stirring and add one-half pint of the remaining milk, pouring slowly, and cook up again until it forms a soft ball, then slowly add the remainder of the milk, being careful to stir all over the bottom of the kettle so that it will not stick, and cook again until it will form into a good firm ball in cold water, but not brittle, remembering that your caramels will be, when cold, the same consistency as this last ball, so you can get it just about as you wish.",
+   "Then take it off the fire, stir in the vanilla and any kind of nuts you desire, and scrape it out of the kettle on a greased slab, between bars, as directed for making vanilla caramels.",
+   "When cold, they may be cut up and either wrapped, or just laid side by side on a slightly greased plate."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "caramel-2"
+  ]
+ },
+ {
+  "ID": "opera-cream-2",
+  "Name": "No. 1. opera cream",
+  "Of": "sweet/opera-cream",
+  "Group": "Old books",
+  "From": {
+   "Name": "Rigby's reliable candy teacher and soda and ice cream formulas",
+   "Address": "https://www.gutenberg.org/ebooks/74966",
+   "Licence": "Public domain"
+  },
+  "Book": "Rigby's reliable candy teacher",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "For Opera Caramels"
+  ],
+  "Printed": [
+   "Put 20 pounds of sugar in a clean copper kettle and add 1½ gallons cream, 1 teaspoonful cream of tartar.",
+   "Cook to 238° or 240°.",
+   "Pour off on a damp slab and let remain until cool; then with a paddle cream it as other fondants and when done cover up with a damp cloth; let remain for one hour and it is ready for use."
+  ],
+  "Heat": [
+   "238°",
+   "240°"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "opera-cream-candies"
+  ]
+ },
+ {
+  "ID": "vanilla-fudge-2",
+  "Name": "Vanilla fudges",
+  "Of": "sweet/vanilla-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Rigby's reliable candy teacher and soda and ice cream formulas",
+   "Address": "https://www.gutenberg.org/ebooks/74966",
+   "Licence": "Public domain"
+  },
+  "Book": "Rigby's reliable candy teacher",
+  "Old": true,
+  "Year": 1909,
+  "Amounts": [
+   "Place in kettle"
+  ],
+  "Printed": [
+   "4 pounds granulated sugar, 1 pound glucose, 2 quarts sweet cream.",
+   "Cook to about 236°; then set off fire and stir in 2 pounds dipping fondant, flavor with 1 ounce vanilla extract, pour on wax paper on slab, between bars, mark with caramel cutter.",
+   "When cold cut into squares of four each."
+  ],
+  "Heat": [
+   "236°"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "english-fudge"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-7",
+  "Name": "Chocolate fudges",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Rigby's reliable candy teacher and soda and ice cream formulas",
+   "Address": "https://www.gutenberg.org/ebooks/74966",
+   "Licence": "Public domain"
+  },
+  "Book": "Rigby's reliable candy teacher",
+  "Old": true,
+  "Year": 1909,
+  "Printed": [
+   "Same as vanilla, only add 1 pound sweet chocolate when you start the batch and stir in ½ pound of bitter chocolate when batch is cooked."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "maple-fudge-3",
+  "Name": "Maple fudges",
+  "Of": "sweet/maple-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Rigby's reliable candy teacher and soda and ice cream formulas",
+   "Address": "https://www.gutenberg.org/ebooks/74966",
+   "Licence": "Public domain"
+  },
+  "Book": "Rigby's reliable candy teacher",
+  "Old": true,
+  "Year": 1909,
+  "Printed": [
+   "Same as vanilla except use maple sugar instead of granulated sugar, and only ½ pound of glucose."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-pecan-fudge-from-shaws-33810390453"
+  ]
+ },
+ {
+  "ID": "nut-fudge-3",
+  "Name": "Nut fudges",
+  "Of": "sweet/nut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Rigby's reliable candy teacher and soda and ice cream formulas",
+   "Address": "https://www.gutenberg.org/ebooks/74966",
+   "Licence": "Public domain"
+  },
+  "Book": "Rigby's reliable candy teacher",
+  "Old": true,
+  "Year": 1909,
+  "Printed": [
+   "Fudges may be made with different kinds of nuts, such as hickory nuts, English walnuts, pecans, almonds, or black walnuts; or crystalized cherries, pineapple and angelique can be chopped up and put into batch after it is cooked."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "shaws-walnut-fudge-16948785984"
+  ]
+ },
+ {
+  "ID": "caramel-2",
+  "Name": "Plain caramels",
+  "Of": "sweet/caramel",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "3 c. milk",
+   "3 c. sugar",
+   "1-1/2 c. corn sirup"
+  ],
+  "Printed": [
+   "The milk used for making caramels should be as rich as possible; in fact, if cream can be used, the candy will be very much better.",
+   "Add half of the milk to the sugar and sirup and put over the fire to cook.",
+   "Allow this mixture to boil until a soft ball will form when dropped in water, stirring when necessary to prevent burning.",
+   "Then gradually add the remaining milk without stopping the boiling if possible.",
+   "Cook again until a temperature of 248 degrees will register on the thermometer or a fairly hard ball will form when tried in water.",
+   "In the water test, the ball, when thoroughly cold, should have exactly the same consistency as the finished caramels.",
+   "Toward the end of the boiling, it is necessary to stir the mixture almost constantly to prevent it from burning.",
+   "When done, pour it out on a buttered slab or some other flat surface and allow it to become cool.",
+   "Then cut the candy into squares from 3/4 to 1 inch in size, cutting with a sliding pressure, that is, bearing down and away from you at the same time."
+  ],
+  "Heat": [
+   "248 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "caramel-2"
+  ]
+ },
+ {
+  "ID": "caramel-3",
+  "Name": "Chocolate caramels",
+  "Of": "sweet/caramel",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "1 c. molasses or 1 c. maple sirup",
+   "1/2 c. corn sirup",
+   "2 c. sugar",
+   "1 pt. milk",
+   "2 Tb. butter",
+   "2 sq. chocolate",
+   "Pinch of salt",
+   "1 tsp. vanilla"
+  ],
+  "Printed": [
+   "Cook the molasses or maple sirup, the corn sirup, and the sugar with 1 cupful of the milk until the mixture will form a soft ball in cold water.",
+   "Then add the remainder of the milk and cook until the mixture is thick.",
+   "Add the butter, chocolate, and salt, and cook until a hard ball will form in cold water or a temperature of 248 degrees is reached, stirring constantly to prevent burning.",
+   "Add the vanilla, pour on a buttered surface, cool, cut, and serve."
+  ],
+  "Heat": [
+   "248 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "caramel-2"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-8",
+  "Name": "Fudge No. 1",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "3 c. sugar",
+   "1-1/4 c. milk",
+   "2 Tb. butter",
+   "Pinch of salt",
+   "2 sq. chocolate",
+   "1 Tb. corn starch",
+   "3 Tb. water",
+   "1 tsp. vanilla"
+  ],
+  "Printed": [
+   "Mix the sugar, milk, butter, and salt and boil until a very soft ball will form in water.",
+   "Then add the chocolate and the corn starch, which has been moistened with the cold water.",
+   "Boil to a temperature of 236 degrees or until a ball that will hold together well and may be handled is formed in cold water.",
+   "Remove from the fire and allow the mixture to cool until there is practically no heat in it.",
+   "Add the vanilla, beat until thick, pour into a buttered pan, cut into squares, and serve."
+  ],
+  "Heat": [
+   "236 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-9",
+  "Name": "Fudge No. 2",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "3/4 c. milk",
+   "2 c. sugar",
+   "1/4 c. corn sirup",
+   "2 Tb. butter",
+   "Pinch of salt",
+   "2 sq. chocolate",
+   "1 tsp. vanilla"
+  ],
+  "Printed": [
+   "Cook the milk, sugar, corn sirup, butter, and salt until the mixture will form a very soft ball when tried in water.",
+   "Add the chocolate and cook again until a soft ball that can be handled will form or the thermometer registers 236 degrees.",
+   "Remove from the fire, cool without stirring until entirely cold, and then add the vanilla.",
+   "Beat until creamy, pour into buttered pans, cut into squares, and serve."
+  ],
+  "Heat": [
+   "236 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "layered-fudge-3",
+  "Name": "Two-layer fudge",
+  "Of": "sweet/layered-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "4 c. sugar",
+   "1-1/2 c. milk",
+   "6 Tb. corn sirup",
+   "2 Tb. butter",
+   "Pinch of salt",
+   "2 sq. chocolate",
+   "1 tsp. vanilla"
+  ],
+  "Printed": [
+   "Mix the sugar, milk, corn sirup, butter, and salt, and cook until a very soft ball will form.",
+   "Transfer half of the mixture to another pan and add to it the chocolate, which has been melted.",
+   "Boil each mixture until it tests 238 degrees with the thermometer or a soft ball that can be handled well will form in cold water.",
+   "Upon removing it from the fire, add the vanilla, putting half into each mixture.",
+   "Set aside to cool and when all the heat is gone, beat one of the mixtures until it becomes creamy and pour it into a buttered pan.",
+   "Then beat the other one and pour it over the first.",
+   "Cut into squares and serve."
+  ],
+  "Heat": [
+   "238 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "san-francisco-chocolate-store-chocolate-vanilla-fudge-274359"
+  ]
+ },
+ {
+  "ID": "brown-sugar-fudge-1",
+  "Name": "Brown-sugar fudge",
+  "Of": "sweet/brown-sugar-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "2 c. brown sugar",
+   "1 c. white sugar",
+   "1 c. milk",
+   "1 Tb. butter",
+   "1 tsp. vanilla",
+   "3/4 c. chopped peanuts"
+  ],
+  "Printed": [
+   "Mix the sugar, milk, and butter and boil until a soft ball will form in cold water or a temperature of 238 degrees is reached on the thermometer.",
+   "Remove from the fire, add the vanilla, and cool until the heat is out of the mixture.",
+   "Beat, and when the candy begins to grow creamy, add the chopped nuts.",
+   "When sufficiently thick, pour into a buttered pan, cut, and serve."
+  ],
+  "Heat": [
+   "238 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "penuche-2",
+  "Name": "Maple penuchie",
+  "Of": "sweet/penuche",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "3 c. maple sirup",
+   "1/4 tsp. soda",
+   "1 c. milk",
+   "Few grains of salt",
+   "1 tsp. vanilla",
+   "1/2 c. chopped nuts",
+   "1/2 c. shredded coconut"
+  ],
+  "Printed": [
+   "Into the maple sirup, stir the soda, and add the milk and salt.",
+   "Place over the fire and boil until a soft ball that can be easily handled will form in cold water or a temperature of 238 degrees is reached on the thermometer.",
+   "Remove from the fire, add the vanilla, and allow the mixture to become entirely cold.",
+   "Beat, and when it begins to get thick, add the nuts and coconut.",
+   "Continue beating until the candy grows stiff but can be poured out.",
+   "Pour in a buttered pan, cut, and serve."
+  ],
+  "Heat": [
+   "238 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "divinity-3",
+  "Name": "Divinity",
+  "Of": "sweet/divinity",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "1/3 c. corn sirup",
+   "1/2 c. water",
+   "2 c. sugar",
+   "1 egg white",
+   "1 tsp. vanilla",
+   "1/4 c. nuts",
+   "1/4 c. raisins"
+  ],
+  "Printed": [
+   "Boil the sirup, water, and sugar together until a fairly hard ball will form in cold water or the mixture registers 240 degrees on the thermometer, which is a trifle harder than the fudge mixture.",
+   "Beat the egg white until it is stiff but not dry.",
+   "Over this pour the hot mixture a drop at a time until it can be added faster without cooking the egg white.",
+   "Beat rapidly until all the sirup is added, stir in the vanilla, and when fairly stiff add the nuts and raisins.",
+   "Continue beating until the mixture will stand alone, and then drop by spoonfuls on oiled paper or a buttered surface.",
+   "When dry enough to handle, divinity may be served."
+  ],
+  "Heat": [
+   "240 degrees"
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "divinity-candy"
+  ]
+ },
+ {
+  "ID": "sea-foam-1",
+  "Name": "Sea foam",
+  "Of": "sweet/sea-foam",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "2 c. light-brown sugar",
+   "1/2 c. water",
+   "Pinch of salt",
+   "1 egg white",
+   "1 tsp. vanilla"
+  ],
+  "Printed": [
+   "Boil the sugar, water, and salt until a fairly hard ball will form or the thermometer registers 240 degrees.",
+   "Beat the egg white stiff, but not dry.",
+   "Pour the hot sirup over the egg white, a drop at a time at first, and then as fast as possible without cooking the egg white.",
+   "Add the vanilla and continue beating the mixture until it will stand alone.",
+   "Drop by spoonfuls on a buttered surface or oiled paper.",
+   "When sufficiently dry, remove from the surface and serve."
+  ],
+  "Heat": [
+   "240 degrees"
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ]
+ },
+ {
+  "ID": "opera-cream-3",
+  "Name": "Opera cream",
+  "Of": "sweet/opera-cream",
+  "Group": "Old books",
+  "From": {
+   "Name": "Woman's Institute, Volume Five",
+   "Address": "https://www.gutenberg.org/ebooks/9939",
+   "Licence": "Public domain"
+  },
+  "Book": "Woman's Institute Library of Cookery, 5",
+  "Old": true,
+  "Amounts": [
+   "4 c. sugar",
+   "1/8 tsp. cream of tartar",
+   "2 Tb. corn sirup",
+   "1 pt. thin cream",
+   "Vanilla"
+  ],
+  "Printed": [
+   "Mix the sugar and the cream of tartar, add the sirup and cream, and cook over a hot fire.",
+   "Watch closely to see whether the cream looks as if it might curd, and if it does, beat rapidly with a rotary beater.",
+   "Do not stir after the boiling has begun unless it is necessary to keep the mixture from sticking to the pan.",
+   "Boil until a very hard ball will form in water or until it registers 240 degrees on the thermometer.",
+   "Moisten a large, flat platter or a marble slab, pour the mixture on it, and allow it to remain until it is entirely cool, disturbing it in no way during this cooling.",
+   "When cool, work up with a putty knife or a similar utensil in the same manner as for fondant until it becomes hard and creamy.",
+   "Place all in a heap in the center of the slab or platter and cover closely with a damp cloth, a clean towel being desirable for this purpose.",
+   "Allow it to stand for about 2 hours, and then work it with the hands, being careful to remove any lumps that it might contain.",
+   "The cream is now ready to be worked up in any desirable way.",
+   "Divide it into small batches, and then flavor and color it or work melted chocolate into it.",
+   "Press it into a layer about 1 inch thick in a shallow box lined with waxed paper or a pan that has been buttered, cut it into squares, and allow it to stand for a few hours.",
+   "Then remove and serve."
+  ],
+  "Heat": [
+   "240 degrees"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "opera-cream-candies"
+  ]
+ },
+ {
+  "ID": "brittle-1",
+  "Name": "8. Peanut brittle",
+  "Of": "sweet/brittle",
+  "Group": "Old books",
+  "From": {
+   "Name": "Foods and Household Management: A Textbook of the Household Arts",
+   "Address": "https://www.gutenberg.org/ebooks/40796",
+   "Licence": "Public domain"
+  },
+  "Book": "Foods and Household Management",
+  "Old": true,
+  "Year": 1914,
+  "Amounts": [
+   "Sugar 2 cups",
+   "Salt ¼ teaspoonful",
+   "Peanuts 1 quart"
+  ],
+  "Printed": [
+   "Shell the peanuts and chop them in small pieces.",
+   "Put the sugar in a saucepan and place over a moderate fire.",
+   "Stir from the bottom until the sugar is entirely melted and of a rich brown color.",
+   "The sugar will lump badly at first, but these lumps will entirely melt in time.",
+   "Turn the chopped peanuts and salt into the sirup and stir together and immediately turn out on a buttered pan.",
+   "When cold, break into pieces."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "golden-peanut-brittle-cracked-on-a-serving-dish"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-10",
+  "Name": "9. fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Foods and Household Management: A Textbook of the Household Arts",
+   "Address": "https://www.gutenberg.org/ebooks/40796",
+   "Licence": "Public domain"
+  },
+  "Book": "Foods and Household Management",
+  "Old": true,
+  "Year": 1914,
+  "Amounts": [
+   "Sugar 2 cups",
+   "Cream of tartar ⅛ teaspoonful",
+   "Chocolate 2 squares",
+   "Milk or water 1 cup",
+   "Vanilla 1 teaspoonful"
+  ],
+  "Printed": [
+   "Mix the first four ingredients and place over a hot fire.",
+   "Stir steadily until the mixture begins to boil.",
+   "Stir occasionally after this until, when half a teaspoonful is dropped into cold water, it may be rolled to a soft ball with the fingers.",
+   "Set the saucepan in a cool place and leave until it becomes just lukewarm.",
+   "Add the vanilla and stir the mixture until it becomes thick and seems very slightly granular.",
+   "Pour it into a buttered tin and as soon as possible cut into squares.",
+   "The exact point at which to remove the fudge from the fire and again at which to cease stirring and pour into the pan is a matter which only practice can teach."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "penuche-3",
+  "Name": "10. penocha",
+  "Of": "sweet/penuche",
+  "Group": "Old books",
+  "From": {
+   "Name": "Foods and Household Management: A Textbook of the Household Arts",
+   "Address": "https://www.gutenberg.org/ebooks/40796",
+   "Licence": "Public domain"
+  },
+  "Book": "Foods and Household Management",
+  "Old": true,
+  "Year": 1914,
+  "Amounts": [
+   "Brown sugar 2 cups",
+   "Butter 2 tablespoonfuls",
+   "Milk, cream, or water 1 cup",
+   "Cream of tartar ⅛ teaspoon or less",
+   "Vanilla 1 teaspoon"
+  ],
+  "Printed": [
+   "As with recipe 9.",
+   "The very dark brown sugar contains some acid and therefore less cream of tartar may be used.",
+   "Chopped nuts may be added with the vanilla to both fudge and penocha."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "fondant-2",
+  "Name": "11. fondant for French creams",
+  "Of": "sweet/fondant",
+  "Group": "Old books",
+  "From": {
+   "Name": "Foods and Household Management: A Textbook of the Household Arts",
+   "Address": "https://www.gutenberg.org/ebooks/40796",
+   "Licence": "Public domain"
+  },
+  "Book": "Foods and Household Management",
+  "Old": true,
+  "Year": 1914,
+  "Amounts": [
+   "Sugar 2 cups",
+   "Cream of tartar ⅛ teaspoonful",
+   "Boiling water ⅔ cup"
+  ],
+  "Printed": [
+   "Mix the sugar and cream of tartar.",
+   "Add the boiling water and place over a moderate fire, stirring slowly and steadily until"
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-11",
+  "Name": "Fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "School and Home Cooking",
+   "Address": "https://www.gutenberg.org/ebooks/6912",
+   "Licence": "Public domain"
+  },
+  "Book": "School and Home Cooking",
+  "Old": true,
+  "Year": 1920,
+  "Amounts": [
+   "2 cupfuls sugar",
+   "1/2 cupful water or milk",
+   "1/2 cupful corn sirup",
+   "2 ounces chocolate",
+   "2 tablespoonfuls butter",
+   "1 teaspoonful vanilla",
+   "1/4 teaspoonful salt"
+  ],
+  "Printed": [
+   "Mix the sugar with the liquid.",
+   "Add the chocolate and sirup.",
+   "Boil gently to a \"soft ball\" stage.",
+   "Just before removing from the fire, add the butter.",
+   "Cool, then beat the mixture until it thickens.",
+   "Add the vanilla and salt and pour into a buttered pan.",
+   "Cut into squares; when cool the fudge is ready for serving.",
+   "The butter may be omitted."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "penuche-4",
+  "Name": "Panocha",
+  "Of": "sweet/penuche",
+  "Group": "Old books",
+  "From": {
+   "Name": "School and Home Cooking",
+   "Address": "https://www.gutenberg.org/ebooks/6912",
+   "Licence": "Public domain"
+  },
+  "Book": "School and Home Cooking",
+  "Old": true,
+  "Year": 1920,
+  "Amounts": [
+   "2 cupfuls light brown sugar",
+   "1/2 cupful milk",
+   "1/8 teaspoonful cream of tartar",
+   "2 tablespoonfuls butter or substitute",
+   "1/2 pound nuts",
+   "1/8 teaspoonful salt"
+  ],
+  "Printed": [
+   "Mix the sugar with the milk.",
+   "Add the cream of tartar, and boil gently to a \"soft ball\" stage.",
+   "Just before removing from the fire, add the butter and salt.",
+   "Cool and beat until the mixture thickens.",
+   "Add nuts that have been cut into pieces; pour into a buttered pan; cut into squares.",
+   "When cool, the Panocha is ready for serving.",
+   "Sour milk or cream may be substituted for sweet milk and cream of tartar.",
+   "When sour cream is used, omit the butter or substitute."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "butterscotch-1",
+  "Name": "Butterscotch",
+  "Of": "sweet/butterscotch",
+  "Group": "Old books",
+  "From": {
+   "Name": "School and Home Cooking",
+   "Address": "https://www.gutenberg.org/ebooks/6912",
+   "Licence": "Public domain"
+  },
+  "Book": "School and Home Cooking",
+  "Old": true,
+  "Year": 1920,
+  "Amounts": [
+   "1/2 cupful water",
+   "3 cupfuls light brown sugar",
+   "Juice of 1 lemon or",
+   "1/4 cupful vinegar",
+   "2 to 4 tablespoonfuls butter"
+  ],
+  "Printed": [
+   "Mix the sugar and liquids thoroughly.",
+   "Boil gently to the \"crack\" stage.",
+   "Add the butter.",
+   "Pour into buttered pans.",
+   "When almost cool, cut into squares with a chopping knife.",
+   "Break into pieces when cold.",
+   "The butter may be omitted.",
+   "If this is done, add 1/8 teaspoonful of salt."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "butterscotch-candies"
+  ]
+ },
+ {
+  "ID": "maple-fudge-4",
+  "Name": "Maple sugar fudge",
+  "Of": "sweet/maple-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A history of Vermont's maple sugar industry",
+   "Address": "https://www.gutenberg.org/ebooks/72529",
+   "Licence": "Public domain"
+  },
+  "Book": "A history of Vermont's maple sugar industry",
+  "Old": true,
+  "Year": 1912,
+  "Printed": [
+   "Two cups of white sugar.",
+   "One cup of maple sugar, two-thirds cup of sweet milk.",
+   "Cook twelve minutes after it begins to boil.",
+   "Remove from the stove and add a piece of butter size of a walnut and 1 cup of walnut meats.",
+   "Stir until it thickens then pour into a buttered tin.",
+   "When nearly cold cut in squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-pecan-fudge-from-shaws-33810390453"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-12",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Molly Gavin's own cookbook",
+   "Address": "https://www.gutenberg.org/ebooks/77698",
+   "Licence": "Public domain"
+  },
+  "Book": "Molly Gavin's own cookbook",
+  "Old": true,
+  "Year": 1927,
+  "Amounts": [
+   "2 c sugar, ⅔ c milk, 2 tbp corn syrup, 3 sq unsweetened",
+   "chocolate, 2 tbp butter, tsp vanilla"
+  ],
+  "Printed": [
+   "Put sugar, milk, syrup and chocolate, cut in small pieces, into saucepan and stir until sugar is dissolved; cook slowly until temp is 236° F., or until mixture forms a soft ball when tested in cold water; remove from fire and add butter; when lukewarm; add vanilla and beat until thick; pour into greased shallow pan; when cold cut in squares."
+  ],
+  "Heat": [
+   "236° F"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "marshmallow-fudge-4",
+  "Name": "Marshmallow fudge",
+  "Of": "sweet/marshmallow-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Molly Gavin's own cookbook",
+   "Address": "https://www.gutenberg.org/ebooks/77698",
+   "Licence": "Public domain"
+  },
+  "Book": "Molly Gavin's own cookbook",
+  "Old": true,
+  "Year": 1927,
+  "Printed": [
+   "Follow directions for Chocolate Fudge; cut marshmallows in half and when fudge is ready pour half of the quantity in a greased pan and lay marshmallows on it; then pour the remaining fudge over them; when cool cut in squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "peanut-butter-fudge-2",
+  "Name": "Peanut butter fudge",
+  "Of": "sweet/peanut-butter-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Molly Gavin's own cookbook",
+   "Address": "https://www.gutenberg.org/ebooks/77698",
+   "Licence": "Public domain"
+  },
+  "Book": "Molly Gavin's own cookbook",
+  "Old": true,
+  "Year": 1927,
+  "Printed": [
+   "2 c sugar, ½ c milk, 2 tbp peanut butter, small piece of butter; mix all together; cook just 2 min; take from fire; beat until creamy."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "overhead-photo-of-peanut-butter-fudge-22767275637"
+  ]
+ },
+ {
+  "ID": "honey-fudge-1",
+  "Name": "Honey fudge",
+  "Of": "sweet/honey-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Molly Gavin's own cookbook",
+   "Address": "https://www.gutenberg.org/ebooks/77698",
+   "Licence": "Public domain"
+  },
+  "Book": "Molly Gavin's own cookbook",
+  "Old": true,
+  "Year": 1927,
+  "Amounts": [
+   "2 c sugar, ⅓ c honey, ⅓ c water, 2 egg whites, 1 tsp vanilla",
+   "extract"
+  ],
+  "Printed": [
+   "Boil together sugar, honey and water until syrup spins thread when dropped from spoon; pour syrup over well-beaten whites of eggs, beating continuously and until mixture crystalizes, adding flavoring after mixture has cooled a little; drop in small pieces on buttered or paraffin paper.",
+   "The vanilla may be omitted."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ]
+ },
+ {
+  "ID": "caramel-4",
+  "Name": "Honey caramels",
+  "Of": "sweet/caramel",
+  "Group": "Old books",
+  "From": {
+   "Name": "Molly Gavin's own cookbook",
+   "Address": "https://www.gutenberg.org/ebooks/77698",
+   "Licence": "Public domain"
+  },
+  "Book": "Molly Gavin's own cookbook",
+  "Old": true,
+  "Year": 1927,
+  "Amounts": [
+   "2 c granulated sugar, ½ c cream or milk, ¼ c honey, ¼ c butter"
+  ],
+  "Printed": [
+   "Mix ingredients; heat and stir until sugar is dissolved; then cook without stirring until a firm ball can be formed from a little of mixture dropped into cold water; beat mixture until it crystalizes; pour into buttered pans; cut into squares.",
+   "The addition of pecan nuts improves these caramels."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "caramel-2"
+  ]
+ },
+ {
+  "ID": "divinity-4",
+  "Name": "Divinity candy",
+  "Of": "sweet/divinity",
+  "Group": "Old books",
+  "From": {
+   "Name": "Aunt Caroline's Dixieland recipes",
+   "Address": "https://www.gutenberg.org/ebooks/71119",
+   "Licence": "Public domain"
+  },
+  "Book": "Aunt Caroline's Dixieland recipes",
+  "Old": true,
+  "Year": 1922,
+  "Amounts": [
+   "Three cups of white sugar",
+   "Three-fourths cup of white Karo syrup",
+   "Whites of two eggs",
+   "Three-fourths cup of water",
+   "One teaspoonful of vanilla"
+  ],
+  "Printed": [
+   "Put sugar, syrup and water on to cook.",
+   "Let it cook until it will form a hard ball when tried in cold water.",
+   "Remove from stove and pour gradually over stiffly beaten whites.",
+   "Add vanilla and one cup of nuts and beat until creamy.",
+   "Pour into buttered plates and cut into squares when cold."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "divinity-candy"
+  ]
+ },
+ {
+  "ID": "peanut-butter-fudge-3",
+  "Name": "Peanut butter fudge",
+  "Of": "sweet/peanut-butter-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Aunt Caroline's Dixieland recipes",
+   "Address": "https://www.gutenberg.org/ebooks/71119",
+   "Licence": "Public domain"
+  },
+  "Book": "Aunt Caroline's Dixieland recipes",
+  "Old": true,
+  "Year": 1922,
+  "Amounts": [
+   "Three cups of white sugar",
+   "Three-fourths cup of milk",
+   "One-half cup of peanut butter",
+   "One teaspoonful of vanilla"
+  ],
+  "Printed": [
+   "Put sugar, peanut butter and milk on to cook.",
+   "Let it cook until it will form a soft ball when tried in cold water.",
+   "Add vanilla, remove from stove and beat until creamy.",
+   "Pour into buttered plates and cut into squares when cold."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "overhead-photo-of-peanut-butter-fudge-22767275637"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-13",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Aunt Caroline's Dixieland recipes",
+   "Address": "https://www.gutenberg.org/ebooks/71119",
+   "Licence": "Public domain"
+  },
+  "Book": "Aunt Caroline's Dixieland recipes",
+  "Old": true,
+  "Year": 1922,
+  "Amounts": [
+   "Three cups of brown sugar",
+   "Three-fourths cup of water",
+   "Butter the size of an egg",
+   "One-half cake of chocolate",
+   "One teaspoonful of vanilla"
+  ],
+  "Printed": [
+   "Put sugar and water on to cook.",
+   "When it begins to boil, add butter, and let it cook until it will form a soft ball when tried in cold water.",
+   "Add vanilla, remove from stove, and beat in the chocolate.",
+   "Beat until creamy, then pour into buttered plates.",
+   "Cut into squares when cold."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "maple-fudge-5",
+  "Name": "Maple fudge",
+  "Of": "sweet/maple-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Marion Harland's Complete Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/64459",
+   "Licence": "Public domain"
+  },
+  "Book": "Marion Harland's Complete Cook Book",
+  "Old": true,
+  "Year": 1906,
+  "Printed": [
+   "Break a pound of maple sugar into small pieces and put it over the fire with a cupful of milk.",
+   "Bring to a boil, add a tablespoonful of butter and cook until a little dropped into cold water becomes brittle.",
+   "Take from the fire, stir until it begins to granulate a little about the sides of the pot, and then pour into a greased pan.",
+   "Mark into squares with a knife."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-pecan-fudge-from-shaws-33810390453"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-14",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Marion Harland's Complete Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/64459",
+   "Licence": "Public domain"
+  },
+  "Book": "Marion Harland's Complete Cook Book",
+  "Old": true,
+  "Year": 1906,
+  "Printed": [
+   "Boil together a cupful of sugar, one cupful of grated chocolate, one-half cupful of milk, one-quarter of a cupful of molasses.",
+   "Boil, stirring often, until a little hardens in cold water.",
+   "Remove from the fire, beat in a teaspoonful of vanilla, stir for a minute and turn into a buttered pan."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "butterscotch-2",
+  "Name": "Butterscotch",
+  "Of": "sweet/butterscotch",
+  "Group": "Old books",
+  "From": {
+   "Name": "Marion Harland's Complete Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/64459",
+   "Licence": "Public domain"
+  },
+  "Book": "Marion Harland's Complete Cook Book",
+  "Old": true,
+  "Year": 1906,
+  "Printed": [
+   "Wet a pound of brown sugar with a cupful of water, into which two tablespoonfuls of vinegar have been stirred.",
+   "Put into an agate saucepan.",
+   "Cook for ten minutes, add four tablespoonfuls of butter and boil until a drop hardens in cold water.",
+   "Pour into large buttered tins, and as it cools, mark off into squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "butterscotch-candies"
+  ]
+ },
+ {
+  "ID": "sea-foam-2",
+  "Name": "Sea foam",
+  "Of": "sweet/sea-foam",
+  "Group": "Old books",
+  "From": {
+   "Name": "Stevenson Memorial Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/31102",
+   "Licence": "Public domain"
+  },
+  "Book": "Stevenson Memorial Cook Book",
+  "Old": true,
+  "Year": 1919,
+  "Printed": [
+   "Two cups light brown sugar; one-half cup water; boil together until a little dropped in cold water forms a soft ball.",
+   "Remove from fire.",
+   "Beat in a deep bowl the whites of two eggs to a froth, add candy syrup, one-half teaspoonful vanilla and beat in until it begins to stiffen.",
+   "Drop with spoon on waxed paper and press on a nut meat."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ]
+ },
+ {
+  "ID": "divinity-5",
+  "Name": "Divinity fudge",
+  "Of": "sweet/divinity",
+  "Group": "Old books",
+  "From": {
+   "Name": "Stevenson Memorial Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/31102",
+   "Licence": "Public domain"
+  },
+  "Book": "Stevenson Memorial Cook Book",
+  "Old": true,
+  "Year": 1919,
+  "Amounts": [
+   "Mrs. A. Donald Campbell"
+  ],
+  "Printed": [
+   "Whites of two eggs, well beaten; two cups granulated sugar; one-third cup Karo corn syrup boiled together with one-half cup hot water; boil until syrup forms hard (not brittle) strands when dropped in cold water; one teaspoonful vanilla.",
+   "Pour the boiling mixture over whites of eggs, beating constantly; beat mixture until pure white.",
+   "Add nuts or cherries, etc., which should be cut up before cooking syrup.",
+   "Turn entire mixture out on buttered platter; let stand an hour, or until hard enough to"
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "divinity-candy"
+  ]
+ },
+ {
+  "ID": "caramel-fudge-1",
+  "Name": "Caramel fudge",
+  "Of": "sweet/caramel-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Stevenson Memorial Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/31102",
+   "Licence": "Public domain"
+  },
+  "Book": "Stevenson Memorial Cook Book",
+  "Old": true,
+  "Year": 1919,
+  "Printed": [
+   "Two cups granulated cane sugar; three-fourths cup milk; one-half cup butter; one teaspoonful vanilla; one cup nuts.",
+   "Place the butter, milk and one and one-half cups sugar in one pan, and let it boil.",
+   "In another pan melt the half cup sugar, and when melted pour upon it the boiling mixture.",
+   "Remove from fire and beat until it thickens; add vanilla and nuts.",
+   "Pour on buttered platter."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "peanut-butter-fudge-4",
+  "Name": "Peanut butter fudge",
+  "Of": "sweet/peanut-butter-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Stevenson Memorial Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/31102",
+   "Licence": "Public domain"
+  },
+  "Book": "Stevenson Memorial Cook Book",
+  "Old": true,
+  "Year": 1919,
+  "Printed": [
+   "Two cups confectionery sugar; two tablespoonfuls peanut butter; one-half cup milk.",
+   "When mixture starts to boil, stir constantly until it thickens.",
+   "Pour into buttered tin."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "overhead-photo-of-peanut-butter-fudge-22767275637"
+  ]
+ },
+ {
+  "ID": "coconut-fudge-3",
+  "Name": "Cocoanut fudge",
+  "Of": "sweet/coconut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Stevenson Memorial Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/31102",
+   "Licence": "Public domain"
+  },
+  "Book": "Stevenson Memorial Cook Book",
+  "Old": true,
+  "Year": 1919,
+  "Printed": [
+   "Boil two and one-half cupfuls white sugar, one cupful cream.",
+   "Add one tablespoonful butter, and when hard pour on greased tin."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "butterscotch-3",
+  "Name": "Butter Scotch",
+  "Of": "sweet/butterscotch",
+  "Group": "Old books",
+  "From": {
+   "Name": "My Pet Recipes, Tried and True",
+   "Address": "https://www.gutenberg.org/ebooks/21826",
+   "Licence": "Public domain"
+  },
+  "Book": "My Pet Recipes, Tried and True",
+  "Old": true,
+  "Year": 1900,
+  "Amounts": [
+   "MRS. W. R. DEAN"
+  ],
+  "Printed": [
+   "Two cups brown sugar, one tablespoon water, butter size of an egg.",
+   "Boil without stirring.",
+   "Try it in cold water, and it is done when it hardens on the spoon.",
+   "(Add one teaspoon vanilla if preferred).",
+   "Pour on buttered plates.",
+   "Mark into squares before it hardens, and when it is cool it will break off neatly."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "butterscotch-candies"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-15",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "My Pet Recipes, Tried and True",
+   "Address": "https://www.gutenberg.org/ebooks/21826",
+   "Licence": "Public domain"
+  },
+  "Book": "My Pet Recipes, Tried and True",
+  "Old": true,
+  "Year": 1900,
+  "Printed": [
+   "Four cups sugar (white), two cups milk, one pound butter, one cup grated chocolate, vanilla to taste.",
+   "Nuts may be added.",
+   "Boil and beat thoroughly (as for sucre à la crême) pour on buttered plates and cut into squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "maple-fudge-6",
+  "Name": "Maple fudge",
+  "Of": "sweet/maple-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A little cook book for a little girl",
+   "Address": "https://www.gutenberg.org/ebooks/16514",
+   "Licence": "Public domain"
+  },
+  "Book": "A little cook book for a little girl",
+  "Old": true,
+  "Year": 1905,
+  "Amounts": [
+   "3 cups brown sugar",
+   "2 cups maple syrup",
+   "1 cup of milk",
+   "1/2 cup of water",
+   "Butter the size of an egg",
+   "1 cup English walnut meats, or hickory-nuts"
+  ],
+  "Printed": [
+   "Boil the sugar and maple syrup till you can make it into a very soft ball when you drop it in water; only half as hard as you boil molasses candy.",
+   "Then put in the milk, water, and butter, and boil till when you try in water it makes quite a firm ball in your fingers.",
+   "Put in the nuts and take off the fire at once, and stir till it begins to sugar.",
+   "Spread it quickly on buttered pans, and when partly cool mark in squares with a knife."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-pecan-fudge-from-shaws-33810390453"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-16",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A little cook book for a little girl",
+   "Address": "https://www.gutenberg.org/ebooks/16514",
+   "Licence": "Public domain"
+  },
+  "Book": "A little cook book for a little girl",
+  "Old": true,
+  "Year": 1905,
+  "Amounts": [
+   "1 cup of milk",
+   "1 cup of sugar",
+   "1 pinch of soda",
+   "3 squares Baker's chocolate",
+   "Butter the size of an egg"
+  ],
+  "Printed": [
+   "Put the soda in the milk and scrape the chocolate.",
+   "Mix all together until when you drop a little in water it will make a ball in your fingers.",
+   "Take off the fire then, and beat until it is a stiff paste, and then spread on a buttered platter.",
+   "Sometimes Margaret added a cup of chopped nuts to this rule, putting them in just before she took the fudge off the fire."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "peanut-fudge-1",
+  "Name": "Peanut fudge=",
+  "Of": "sweet/peanut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A thousand ways to please a husband with Bettina's best recipes",
+   "Address": "https://www.gutenberg.org/ebooks/42868",
+   "Licence": "Public domain"
+  },
+  "Book": "A thousand ways to please a husband",
+  "Old": true,
+  "Year": 1917,
+  "Amounts": [
+   "1 C-\"C\" sugar",
+   "1 C-granulated sugar",
+   "¼ t-cream of tartar",
+   "2 squares of chocolate",
+   "2/3 C-milk",
+   "1 T-butter",
+   "1 t-vanilla",
+   "½ C-broken peanuts"
+  ],
+  "Printed": [
+   "Mix the sugar, cream of tartar, chocolate, milk and butter.",
+   "Cook over a moderate fire until the fudge forms a soft ball when a little is dropped into cold water.",
+   "Remove from the fire, allow to stand without stirring for twenty minutes.",
+   "Beat vigorously until creamy.",
+   "Add the vanilla and peanuts.",
+   "When very thick remove to a buttered plate.",
+   "Allow to harden and cut in squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "maple-fudge-7",
+  "Name": "Maple fudge=",
+  "Of": "sweet/maple-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A thousand ways to please a husband with Bettina's best recipes",
+   "Address": "https://www.gutenberg.org/ebooks/42868",
+   "Licence": "Public domain"
+  },
+  "Book": "A thousand ways to please a husband",
+  "Old": true,
+  "Year": 1917,
+  "Amounts": [
+   "¼ lb. maple sugar",
+   "2 C-granulated sugar",
+   "¼ t-cream of tartar",
+   "2 T-butter",
+   "2/3 C-milk"
+  ],
+  "Printed": [
+   "Mix all the ingredients in the order named.",
+   "Cook until the candy forms a soft ball when a little is dropped in a glass of cold water.",
+   "Remove from the fire and let it cool.",
+   "When cool, beat until it becomes creamy.",
+   "Pour into a buttered plate."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-pecan-fudge-from-shaws-33810390453"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-17",
+  "Name": "Chocolate fudge=",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A thousand ways to please a husband with Bettina's best recipes",
+   "Address": "https://www.gutenberg.org/ebooks/42868",
+   "Licence": "Public domain"
+  },
+  "Book": "A thousand ways to please a husband",
+  "Old": true,
+  "Year": 1917,
+  "Amounts": [
+   "2 C-sugar",
+   "1 C-sugar, \"C\"",
+   "¼ t-cream of tartar",
+   "1 T-butter",
+   "2 squares or two ounces of chocolate",
+   "1 C-milk",
+   "1 t-vanilla"
+  ],
+  "Printed": [
+   "Mix the ingredients in order named, and cook until a soft ball is formed when a little of the candy is dropped in a glass of cold water.",
+   "Remove from the fire and allow to cool.",
+   "Do not stir while cooling.",
+   "When cool, beat until creamy, add vanilla and pour into a well-buttered pan.",
+   "Make white fudge and pour on top.",
+   "When cool cut into squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "raisin-fudge-1",
+  "Name": "Raisin fudge",
+  "Of": "sweet/raisin-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Good things to eat, as suggested by Rufus",
+   "Address": "https://www.gutenberg.org/ebooks/18435",
+   "Licence": "Public domain"
+  },
+  "Book": "Good things to eat, as suggested by Rufus",
+  "Old": true,
+  "Year": 1911,
+  "Printed": [
+   "Put into a saucepan one heaped tablespoon butter, melt and add one-half cup milk, two cups sugar, one-fourth cup molasses and two squares chocolate grated.",
+   "Boil until it is waxy when dropped into cold water.",
+   "Remove from fire, beat until creamy, then add one-half cup each of chopped raisins and pecans.",
+   "Pour into a buttered tin, and when cool mark into squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "coconut-fudge-4",
+  "Name": "Cocoanut fudge",
+  "Of": "sweet/coconut-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A Little Candy Book for a Little Girl",
+   "Address": "https://www.gutenberg.org/ebooks/44847",
+   "Licence": "Public domain"
+  },
+  "Book": "A Little Candy Book for a Little Girl",
+  "Old": true,
+  "Year": 1918,
+  "Amounts": [
+   "Sugar (granulated), 2 cups",
+   "Milk, ¾ cup",
+   "Butter, Size of a walnut",
+   "Cocoanut (prepared), ½ cup"
+  ],
+  "Printed": [
+   "All except the cocoanut Betsey let boil ten minutes, took from the fire, added cocoanut, beat till it thickened and poured into buttered pan."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-18",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A Little Candy Book for a Little Girl",
+   "Address": "https://www.gutenberg.org/ebooks/44847",
+   "Licence": "Public domain"
+  },
+  "Book": "A Little Candy Book for a Little Girl",
+  "Old": true,
+  "Year": 1918,
+  "Amounts": [
+   "Sugar (granulated), 2 cups",
+   "Milk, ½ cup",
+   "Chocolate, 2 squares",
+   "Butter, 1 tablespoon",
+   "Flavoring (vanilla), 1 teaspoon"
+  ],
+  "Printed": [
+   "The sugar, milk and chocolate were dissolved in the saucepan at back of stove, then brought forward and boiled until Betsey could form a soft ball between her thumb and fingers when a little was dropped in cold water; taking the saucepan from the stove, she placed it in a pan of cold water, added the butter and vanilla, beat until it was like heavy cream, then poured quickly into the buttered pan and marked in squares."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "brown-sugar-fudge-2",
+  "Name": "Chocolate fudge with brown sugar",
+  "Of": "sweet/brown-sugar-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A Little Candy Book for a Little Girl",
+   "Address": "https://www.gutenberg.org/ebooks/44847",
+   "Licence": "Public domain"
+  },
+  "Book": "A Little Candy Book for a Little Girl",
+  "Old": true,
+  "Year": 1918,
+  "Amounts": [
+   "Sugar (brown), 2 2/3 cups",
+   "Milk, ½ cup",
+   "Chocolate, 2 squares",
+   "Butter, 1 tablespoon",
+   "Flavoring (vanilla), 1 teaspoon"
+  ],
+  "Printed": [
+   "As before, Betsey put the sugar, milk, chocolate and butter in the saucepan and on to boil and let them cook until a little of the syrup dropped in cold water formed a soft ball between the thumb and finger, then adding the vanilla, she removed the saucepan from the fire and placed it in a pan of cold water.",
+   "After beating the fudge until it was as thick as heavy cream, Betsey poured it into the buttered pan and marked in squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "coffee-fudge-2",
+  "Name": "Fudge with coffee",
+  "Of": "sweet/coffee-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A Little Candy Book for a Little Girl",
+   "Address": "https://www.gutenberg.org/ebooks/44847",
+   "Licence": "Public domain"
+  },
+  "Book": "A Little Candy Book for a Little Girl",
+  "Old": true,
+  "Year": 1918,
+  "Amounts": [
+   "Sugar (granulated), 2 cups",
+   "Coffee, 1 cup"
+  ],
+  "Printed": [
+   "(Not too strong, and strained through cheesecloth.) Butter, 2 tablespoons Let sugar, coffee and butter cook until a little dropped in cold water forms a soft ball, Betsey explained to a friend of mother's who happened in, remove saucepan from fire and stand in a pan of cold water, then beat until it looks as thick as nice heavy cream, when you pour at once into a buttered pan and mark in squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "raisin-fudge-2",
+  "Name": "Chocolate raisin fudge",
+  "Of": "sweet/raisin-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A Little Candy Book for a Little Girl",
+   "Address": "https://www.gutenberg.org/ebooks/44847",
+   "Licence": "Public domain"
+  },
+  "Book": "A Little Candy Book for a Little Girl",
+  "Old": true,
+  "Year": 1918,
+  "Amounts": [
+   "Sugar (granulated), 2 cups",
+   "Milk, ½ cup",
+   "Chocolate, 2 squares",
+   "Butter, 1 tablespoon",
+   "Flavoring (vanilla), 1 teaspoon",
+   "Raisins (seeded), ½ cup"
+  ],
+  "Printed": [
+   "After measuring out the sugar, milk, chocolate and butter, Betsey put them on to boil, and while these were cooking so the syrup formed a soft ball when a little of it was dropped in cold water, Betsey picked over the raisins and cut each one in halves.",
+   "Sometimes she used the seeded raisins or the small sultana raisins, or again the \"Not-a-seed\" raisins.",
+   "But whichever she used, she first found it necessary to put them in a bowl and cover with boiling water that she might soften and separate them easily.",
+   "It only took a minute, and after draining them carefully she turned them out on a towel so that the extra moisture might be absorbed.",
+   "Then when the candy was done she added the raisins and vanilla and placed the saucepan in a pan of cold water.",
+   "Next she beat the candy well, and when it was as thick as heavy cream, poured it into the buttered pan and marked in squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "sour-milk-fudge-1",
+  "Name": "Sour milk fudge",
+  "Of": "sweet/sour-milk-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "A Little Candy Book for a Little Girl",
+   "Address": "https://www.gutenberg.org/ebooks/44847",
+   "Licence": "Public domain"
+  },
+  "Book": "A Little Candy Book for a Little Girl",
+  "Old": true,
+  "Year": 1918,
+  "Amounts": [
+   "Sugar (granulated), 2 cups",
+   "Cornstarch, 1 tablespoon",
+   "Sour milk (not too old), 1½ cups",
+   "Chocolate, 1 square",
+   "Butter, 1 tablespoon",
+   "Walnut meats (chopped), ½ cup"
+  ],
+  "Printed": [
+   "Betsey first grated the chocolate and mixed it well with the cornstarch and sugar, then added, gradually, the sour milk.",
+   "These she cooked until a little of the syrup tried in cold water formed a soft ball.",
+   "Removing from the fire, Betsey beat the fudge until it began to sugar, then she added the butter and chopped nuts.",
+   "Betsey learned that the longer you beat this fudge the more creamy it became and it gave a high gloss when cold.",
+   "Of course it was poured into a buttered pan and marked in squares as usual."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "penuche-5",
+  "Name": "Brown sugar nougat or pinoche",
+  "Of": "sweet/penuche",
+  "Group": "Old books",
+  "From": {
+   "Name": "A Little Candy Book for a Little Girl",
+   "Address": "https://www.gutenberg.org/ebooks/44847",
+   "Licence": "Public domain"
+  },
+  "Book": "A Little Candy Book for a Little Girl",
+  "Old": true,
+  "Year": 1918,
+  "Amounts": [
+   "Sugar (brown), 2 2/3 cups",
+   "Milk, ¾ cup",
+   "Butter, Size of a walnut",
+   "Flavoring (vanilla), 1 teaspoon",
+   "Walnut meats (broken), ½ cup"
+  ],
+  "Printed": [
+   "The sugar and milk Betsey cooked until a little of the syrup tried in cold water formed a soft ball, then standing the saucepan in cold water she added the butter, walnut meats and vanilla, beat till it was thick like heavy cream, poured quickly into a buttered pan and marked in squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "fondant-3",
+  "Name": "10. chocolate or coffee fondant",
+  "Of": "sweet/fondant",
+  "Group": "Old books",
+  "From": {
+   "Name": "The \"ideal\" cookery book: A reliable guide for home cooking",
+   "Address": "https://www.gutenberg.org/ebooks/69876",
+   "Licence": "Public domain"
+  },
+  "Book": "The \"ideal\" cookery book",
+  "Old": true,
+  "Year": 1905,
+  "Printed": [
+   "Over a clear fire stir together (in enamelled pan) 1-lb. loaf sugar and a small cup of cold water.",
+   "When it is melted, mixed, and beginning to boil, leave alone for 10 minutes.",
+   "Dip a skewer in, and if a long silky hair adheres, remove from the fire at once without shaking it, and leave it till cool.",
+   "When cool, turn it into a bowl and beat briskly to a thick cream with a wooden spoon.",
+   "Knead the paste (like bread) till it becomes soft and smooth.",
+   "Flavour with coffee essence or melted chocolate.",
+   "Drop on a buttered paper or form into pyramids."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "toffee-2",
+  "Name": "15. yorkshire toffee",
+  "Of": "sweet/toffee",
+  "Group": "Old books",
+  "From": {
+   "Name": "The \"ideal\" cookery book: A reliable guide for home cooking",
+   "Address": "https://www.gutenberg.org/ebooks/69876",
+   "Licence": "Public domain"
+  },
+  "Book": "The \"ideal\" cookery book",
+  "Old": true,
+  "Year": 1905,
+  "Amounts": [
+   "¼-lb. butter",
+   "1-lb. Demerara sugar",
+   "1 tablespoonful treacle",
+   "1 tablespoonful vinegar",
+   "1 teacupful water"
+  ],
+  "Printed": [
+   "Boil all together about 20 minutes and turn out on a buttered dish."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "thorntonstoffee"
+  ]
+ },
+ {
+  "ID": "toffee-3",
+  "Name": "Everton taffy",
+  "Of": "sweet/toffee",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Candy Maker's Guide",
+   "Address": "https://www.gutenberg.org/ebooks/30293",
+   "Licence": "Public domain"
+  },
+  "Book": "The Candy Maker's Guide",
+  "Old": true,
+  "Year": 1896,
+  "Amounts": [
+   "12 lbs. White Sugar",
+   "2 lbs. Dark Sugar",
+   "2 lbs. Fresh Butter",
+   "½ oz. Cream of Tartar",
+   "2 quarts Water",
+   "Lemon Flavoring"
+  ],
+  "Printed": [
+   "Melt the sugar in the water, add the cream of tartar and boil the whole to the degree of 300; lift the pan on the side of the fire put in the butter in small pieces, place the pan again on the fire and let it boil through; add the lemon and give it time to mix in, then pour out contents into frame, or on pouring plate to cut up into bars.",
+   "Everton taffy and butter scotch are similar, except in color; same remarks as to quality will apply in both cases; if the fire is very fierce, do not put the pan down flat on it after adding butter; nurse it gently to prevent burning"
+  ],
+  "Heat": [
+   "degree of 300"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "thorntonstoffee"
+  ]
+ },
+ {
+  "ID": "caramel-5",
+  "Name": "Vanilla caramels",
+  "Of": "sweet/caramel",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Candy Maker's Guide",
+   "Address": "https://www.gutenberg.org/ebooks/30293",
+   "Licence": "Public domain"
+  },
+  "Book": "The Candy Maker's Guide",
+  "Old": true,
+  "Year": 1896,
+  "Amounts": [
+   "8 lbs. White Sugar",
+   "2 lbs. Glucose",
+   "1 lb. Fresh Butter",
+   "2 Tins Condensed milk",
+   "2 pints water",
+   "Vanilla Flavoring"
+  ],
+  "Printed": [
+   "Boil the sugar, glucose and water to the degree of ball 250; remove the pan a little from the fire, add the milk and butter, the latter cut into little pieces and well stir in with wooden spatula until the whole is thoroughly mixed, then gently bring the mass through the boil and pour out on greased slab, making the sheet about ½ inch thick; when set cut with caramel cutter, and when cold separate the squares and wrap in wax paper."
+  ],
+  "Heat": [
+   "degree of ball 250"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "caramel-2"
+  ]
+ },
+ {
+  "ID": "maple-cream-1",
+  "Name": "Maple cream",
+  "Of": "sweet/maple-cream",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Candy Maker's Guide",
+   "Address": "https://www.gutenberg.org/ebooks/30293",
+   "Licence": "Public domain"
+  },
+  "Book": "The Candy Maker's Guide",
+  "Old": true,
+  "Year": 1896,
+  "Amounts": [
+   "8 lbs. Yellow Sugar",
+   "1 quart Sweet Cream",
+   "2 lbs. Glucose"
+  ],
+  "Printed": [
+   "Boil the sugar, glucose and cream to 242 on thermometer, stirring all the time; when done lift off the fire and let stand till nearly cold (placing it where it will cool quickly), then stir until it sets; then melt over a slow fire (stirring constantly) until it becomes a nice creamy consistency, pour on a well greased tin, lay about one inch deep, let stand till cold, when by turning over the tin it will fall out.",
+   "After the batch is set to cool in the tin, on no account disturb it as it will make the cream crack into pieces when turning out.",
+   "If this is too expensive a recipe use milk instead of cream and add half a pound of butter."
+  ],
+  "Heat": [
+   "242"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-butter"
+  ]
+ },
+ {
+  "ID": "chocolate-caramel-1",
+  "Name": "Chocolate caramels",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Boston cooking-school cook book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Book": "The Boston cooking-school cook book",
+  "Old": true,
+  "Year": 1910,
+  "Amounts": [
+   "2½ tablespoons butter",
+   "2 cups molasses",
+   "1 cup brown sugar",
+   "½ cup milk",
+   "3 squares chocolate",
+   "1 teaspoon vanilla"
+  ],
+  "Printed": [
+   "Put butter into kettle; when melted, add molasses, sugar, and milk.",
+   "Stir until sugar is dissolved, and when boiling-point is reached, add chocolate, stirring constantly until chocolate is melted.",
+   "Boil until, when tried in cold water, a firm ball may be formed in the fingers.",
+   "Add vanilla just after taking from fire.",
+   "Turn into a buttered pan, cool, and mark in small squares."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "nougat-1",
+  "Name": "French nougat",
+  "Of": "sweet/nougat",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Boston cooking-school cook book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Book": "The Boston cooking-school cook book",
+  "Old": true,
+  "Year": 1910,
+  "Amounts": [
+   "½ lb. confectioners’ sugar",
+   "¼ lb. almonds, blanched and finely chopped",
+   "Confectioners’ chocolate"
+  ],
+  "Printed": [
+   "Put sugar in a saucepan, place on range, and stir constantly until melted; add almonds, and pour on an oiled marble.",
+   "Fold mixture as it spreads with a broad-bladed knife, keeping it constantly in motion.",
+   "Divide in four parts, and as soon as cool enough to handle shape in long rolls about one-third inch in diameter, keeping rolls in motion until almost cold.",
+   "When cold, snap in pieces one and one-half inches long.",
+   "This is done by holding roll at point to be snapped over the sharp edge of a broad-bladed knife and snapping."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "nougat"
+  ]
+ },
+ {
+  "ID": "coconut-ice-1",
+  "Name": "Cocoanut cream candy",
+  "Of": "sweet/coconut-ice",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Boston cooking-school cook book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Book": "The Boston cooking-school cook book",
+  "Old": true,
+  "Year": 1910,
+  "Amounts": [
+   "1½ cups sugar",
+   "½ cup milk",
+   "2 teaspoons butter",
+   "⅓ cup shredded cocoanut",
+   "½ teaspoon vanilla"
+  ],
+  "Printed": [
+   "Put butter into granite saucepan; when melted, add sugar and milk, and stir until sugar is dissolved.",
+   "Heat to boiling-point, and boil twelve minutes; remove from fire, add cocoanut and vanilla, and beat until creamy and mixture begins to sugar slightly around edge of saucepan.",
+   "Pour at once into a buttered pan, cool slightly, and mark in squares.",
+   "One-half cup nut meat, broken in pieces, may be used in place of cocoanut."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "coconut-ice"
+  ]
+ },
+ {
+  "ID": "pralines-3",
+  "Name": "Pralines",
+  "Of": "sweet/pralines",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Boston cooking-school cook book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Book": "The Boston cooking-school cook book",
+  "Old": true,
+  "Year": 1910,
+  "Amounts": [
+   "1⅞ cups powdered sugar",
+   "1 cup maple syrup",
+   "½ cup cream",
+   "2 cups hickory nut or pecan meat, cut in pieces"
+  ],
+  "Printed": [
+   "Boil first three ingredients until, when tried in cold water, a soft ball may be formed.",
+   "Remove from fire, and beat until of a creamy consistency; add nuts, and drop from tip of spoon in small piles on buttered paper, or mixture may be poured into a buttered tin and cut in squares, using a sharp knife."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "brittle-made-of-hazelnuts"
+  ]
+ },
+ {
+  "ID": "fondant-4",
+  "Name": "White fondant",
+  "Of": "sweet/fondant",
+  "Group": "Old books",
+  "From": {
+   "Name": "The Boston cooking-school cook book",
+   "Address": "https://www.gutenberg.org/ebooks/65061",
+   "Licence": "Public domain"
+  },
+  "Book": "The Boston cooking-school cook book",
+  "Old": true,
+  "Year": 1910,
+  "Amounts": [
+   "2½ lbs. sugar",
+   "1½ cups hot water",
+   "¼ teaspoon cream of tartar"
+  ],
+  "Printed": [
+   "Put ingredients into a smooth granite stewpan.",
+   "Stir, place on range, and heat gradually to boiling-point.",
+   "Boil without stirring until, when tried in cold water, a soft ball may be formed that will just keep in shape, which is 238° F."
+  ],
+  "Heat": [
+   "238° F"
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "pralines-4",
+  "Name": "Pecan pralines",
+  "Of": "sweet/pralines",
+  "Group": "Old books",
+  "From": {
+   "Name": "Lowney's Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/52800",
+   "Licence": "Public domain"
+  },
+  "Book": "Lowney's Cook Book",
+  "Old": true,
+  "Year": 1908,
+  "Amounts": [
+   "2 cups brown sugar",
+   "¼ cup boiling water",
+   "1 cup pecan nut meats",
+   "2 tablespoons butter"
+  ],
+  "Printed": [
+   "Boil sugar and water together, add nuts and butter; cook five minutes, remove from stove, beat one minute, then drop by spoonfuls on to a buttered pan."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "brittle-made-of-hazelnuts"
+  ]
+ },
+ {
+  "ID": "maple-pralines-1",
+  "Name": "Maple cocoanut pralines",
+  "Group": "Old books",
+  "From": {
+   "Name": "Lowney's Cook Book",
+   "Address": "https://www.gutenberg.org/ebooks/52800",
+   "Licence": "Public domain"
+  },
+  "Book": "Lowney's Cook Book",
+  "Old": true,
+  "Year": 1908,
+  "Amounts": [
+   "2 cups maple sugar",
+   "½ cup cream",
+   "1 cup cocoanut",
+   "2 tablespoons butter"
+  ],
+  "Printed": [
+   "Mix all ingredients and boil until the whole mixture is a mass of bubbles.",
+   "Pour on to a buttered platter or marble slab and mark when cool."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "tablet-1",
+  "Name": "Tablet",
+  "Of": "sweet/tablet",
+  "Group": "Old books",
+  "From": {
+   "Name": "Tried Favourites Cookery Book",
+   "Address": "https://archive.org/details/b21538177",
+   "Licence": "Public domain"
+  },
+  "Book": "Tried Favourites Cookery Book",
+  "Old": true,
+  "Year": 1909,
+  "Page": "211",
+  "Amounts": [
+   "4 teacupfuls Sugar, 2 tablespoonfuls Syrup, 1 teacupful Water"
+  ],
+  "Printed": [
+   "Boil for about 20 minutes, then add 2 tablespoonfuls butter, and stir almost all the time till it is ready (which you know by seeing it become sugary).",
+   "Take it off rather sooner than you would for toffee, and add 1 teaspoonful essence of lemon immediately before pouring.",
+   "Essence of vanilla or ginger may be substituted for the lemon."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "butter-tablet"
+  ]
+ },
+ {
+  "ID": "milk-toffee-1",
+  "Name": "Russian toffee",
+  "Of": "sweet/milk-toffee",
+  "Group": "Old books",
+  "From": {
+   "Name": "Tried Favourites Cookery Book",
+   "Address": "https://archive.org/details/b21538177",
+   "Licence": "Public domain"
+  },
+  "Book": "Tried Favourites Cookery Book",
+  "Old": true,
+  "Year": 1909,
+  "Page": "212",
+  "Amounts": [
+   "2 lb. Brown Sugar, 2 oz. Salt Butter, 1 small tin Condensed Milk, ½ pint Sweet Milk, 1 tablespoonful Golden Syrup, 1 do. Essence of Vanilla, Warm Milk"
+  ],
+  "Printed": [
+   "Put all into pan except vanilla, and boil thirty minutes, then add vanilla.",
+   "Test by dropping a little into cold water; when done it will be crisp."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "milk-toffee"
+  ]
+ },
+ {
+  "ID": "milk-toffee-2",
+  "Name": "Russian toffee",
+  "Of": "sweet/milk-toffee",
+  "Group": "Old books",
+  "From": {
+   "Name": "Tried Favourites Cookery Book",
+   "Address": "https://archive.org/details/b21538177",
+   "Licence": "Public domain"
+  },
+  "Book": "Tried Favourites Cookery Book",
+  "Old": true,
+  "Year": 1909,
+  "Page": "212",
+  "Amounts": [
+   "1 lb. Brown Sugar, ¼ lb. Fresh Butter, 2 tablespoonfuls Syrup"
+  ],
+  "Printed": [
+   "Bring sugar, butter, and syrup to boil, then add 1 tin Swiss milk and boil 20 minutes."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "milk-toffee"
+  ]
+ },
+ {
+  "ID": "milk-toffee-3",
+  "Name": "Swiss milk toffee",
+  "Of": "sweet/milk-toffee",
+  "Group": "Old books",
+  "From": {
+   "Name": "Tried Favourites Cookery Book",
+   "Address": "https://archive.org/details/b21538177",
+   "Licence": "Public domain"
+  },
+  "Book": "Tried Favourites Cookery Book",
+  "Old": true,
+  "Year": 1909,
+  "Page": "212",
+  "Printed": [
+   "Rinse a clean enamelled saucepan with cold water, and leave a teaspoonful in.",
+   "Add 2 oz. of butter, 1½ tablespoonfuls of golden syrup, and 1 lb. of white moist sugar.",
+   "When these are melted stir in one 4½d tin of Swiss milk.",
+   "Boil for exactly 20 minutes.",
+   "Lift from the fire and stir in 2 teaspoonfuls of vanilla essence.",
+   "Pour on to a buttered dish, and score when cool."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "milk-toffee"
+  ]
+ },
+ {
+  "ID": "coconut-ice-2",
+  "Name": "Cocoanut ice",
+  "Of": "sweet/coconut-ice",
+  "Group": "Old books",
+  "From": {
+   "Name": "Tried Favourites Cookery Book",
+   "Address": "https://archive.org/details/b21538177",
+   "Licence": "Public domain"
+  },
+  "Book": "Tried Favourites Cookery Book",
+  "Old": true,
+  "Year": 1909,
+  "Page": "209",
+  "Printed": [
+   "Boil 2 lb. sugar with 1 cup water till clear.",
+   "Take off fire, and turn into basin wetted with cold water, and into it 2 cupfuls dessicated cocoanut.",
+   "Keep stirring till milky, then spread on a wet or buttered tin.",
+   "A pretty effect is made by tinting half the quantity with a few drops cochineal, and spreading this on a layer of white."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "coconut-ice"
+  ]
+ },
+ {
+  "ID": "toffee-4",
+  "Name": "Everton toffee",
+  "Of": "sweet/toffee",
+  "Group": "Old books",
+  "From": {
+   "Name": "Tried Favourites Cookery Book",
+   "Address": "https://archive.org/details/b21538177",
+   "Licence": "Public domain"
+  },
+  "Book": "Tried Favourites Cookery Book",
+  "Old": true,
+  "Year": 1909,
+  "Page": "211",
+  "Amounts": [
+   "1 lb. Castor Sugar, 1 teacup Water, ¼ lb Butter, 6 drops Essence of Lemon"
+  ],
+  "Printed": [
+   "Put water and sugar in pan, beat butter to a cream, and when sugar is dissolved add butter, and stir over fire till it sets quickly, when a little is tried on a butter dish.",
+   "Add essence of lemon, and pour on dish, marking in squares, when cool."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "thorntonstoffee"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-19",
+  "Name": "Plain fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "\"Dame Curtsey's\" Book of Candy Making",
+   "Address": "https://archive.org/details/cihm_72334",
+   "Licence": "Public domain"
+  },
+  "Book": "\"Dame Curtsey's\" Book of Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Page": "33",
+  "Printed": [
+   "Take three pounds granulated sugar (6 cups), one-third teaspoon cream of tartar, one and one-half cups of milk, four ounces chocolate (bitter), and vanilla.",
+   "Everything but the vanilla may be put into the pan at first and boiled briskly until the bubbles are large, stir occasionally.",
+   "Beat until creamy when taken off the fire.",
+   "Plain crackers broken into bits may be stirred into this fudge and will taste much like nuts."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "raisin-fudge-3",
+  "Name": "Raisin fudge",
+  "Of": "sweet/raisin-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "\"Dame Curtsey's\" Book of Candy Making",
+   "Address": "https://archive.org/details/cihm_72334",
+   "Licence": "Public domain"
+  },
+  "Book": "\"Dame Curtsey's\" Book of Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Page": "33",
+  "Printed": [
+   "Make according to recipe for plain fudge.",
+   "Just before turning out add two cupfuls of seeded raisins cut with scissors.",
+   "Then pack into buttered pan and cut before it is cold."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "coffee-fudge-3",
+  "Name": "Coffee fudge",
+  "Of": "sweet/coffee-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "\"Dame Curtsey's\" Book of Candy Making",
+   "Address": "https://archive.org/details/cihm_72334",
+   "Licence": "Public domain"
+  },
+  "Book": "\"Dame Curtsey's\" Book of Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Page": "39",
+  "Printed": [
+   "Boil together two cups of granulated sugar and one cup of strong coffee, with one tablespoon of butter or one tablespoon of rich cream, and a speck of salt, until it forms a thread.",
+   "Remove from the fire and beat until smooth and creamy.",
+   "Pour into a buttered pan and mark into squares when partly cool."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "popcorn-fudge-1",
+  "Name": "Popcorn fudge",
+  "Of": "sweet/popcorn-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "\"Dame Curtsey's\" Book of Candy Making",
+   "Address": "https://archive.org/details/cihm_72334",
+   "Licence": "Public domain"
+  },
+  "Book": "\"Dame Curtsey's\" Book of Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Page": "39",
+  "Printed": [
+   "Put a quantity of freshly popped corn through the meat grinder.",
+   "Boil together two cups of granulated sugar, one-half cup of corn syrup, one-half cup of water and a quarter teaspoon of salt, until a little past the soft ball stage.",
+   "Remove from the fire and pour upon the stiffly beaten whites of two eggs; beat until smooth.",
+   "Into this quantity of syrup put two and one-half cups of the ground popcorn; pour into a buttered pan, and when partly cold mark in squares."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ]
+ },
+ {
+  "ID": "brown-sugar-fudge-3",
+  "Name": "College fudge",
+  "Of": "sweet/brown-sugar-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "\"Dame Curtsey's\" Book of Candy Making",
+   "Address": "https://archive.org/details/cihm_72334",
+   "Licence": "Public domain"
+  },
+  "Book": "\"Dame Curtsey's\" Book of Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Page": "42",
+  "Amounts": [
+   "3 cups of light brown sugar",
+   "A small lump of butter",
+   "1 five-cent can of condensed milk"
+  ],
+  "Printed": [
+   "Cook this just like fudge, or until the candy forms a small ball when dropped in cold water.",
+   "Add flavoring and chopped nuts.",
+   "Beat until creamy.",
+   "This candy is more creamy if cooled somewhat before beating."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "syrup-fudge-1",
+  "Name": "Golden syrup fudge",
+  "Of": "sweet/syrup-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "\"Dame Curtsey's\" Book of Candy Making",
+   "Address": "https://archive.org/details/cihm_72334",
+   "Licence": "Public domain"
+  },
+  "Book": "\"Dame Curtsey's\" Book of Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Page": "47",
+  "Amounts": [
+   "4 cups of white sugar",
+   "1 cup of milk",
+   "2 tablespoons of golden syrup",
+   "½ cup of chopped walnut meats",
+   "½ teaspoon of vanilla extract"
+  ],
+  "Printed": [
+   "Put the sugar, milk and syrup into a saucepan and stir over the fire until the mixture boils up.",
+   "Keep boiling for ten minutes without stirring.",
+   "Pour into a basin and keep stirring until the mixture thickens, and add the chopped walnuts with the vanilla extract while stirring.",
+   "Turn into a buttered tin, and when cool mark into squares with a knife."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "fruit-fudge-6",
+  "Name": "Pineapple fudge",
+  "Of": "sweet/fruit-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "\"Dame Curtsey's\" Book of Candy Making",
+   "Address": "https://archive.org/details/cihm_72334",
+   "Licence": "Public domain"
+  },
+  "Book": "\"Dame Curtsey's\" Book of Candy Making",
+  "Old": true,
+  "Year": 1913,
+  "Page": "45",
+  "Printed": [
+   "Boil two cups of sugar with one cup of milk and one-fourth of a cup of honey.",
+   "Boil until a ball will form in water, and then beat the stiff white of an egg into it.",
+   "Add one cup of chopped canned pineapple, and drop on oiled paper when it becomes firm.",
+   "Press a black walnut meat on each drop."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "handmade-fruit-fudge-squares"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-20",
+  "Name": "What makes fudge grainy?",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Old books",
+  "From": {
+   "Name": "Housekeepers' Chat: Christmas Candy Questions",
+   "Address": "https://archive.org/details/christmascandyqu1939unit",
+   "Licence": "Public domain"
+  },
+  "Book": "USDA, Christmas Candy Questions",
+  "Old": true,
+  "Year": 1939,
+  "Printed": [
+   "Mrs.",
+   "Yeatman suggests that you begin making fudge by heating the sugar and chocolate together in a double boiler over hot water.",
+   "Stir as the chocolate melts.",
+   "Then add milk or cream.",
+   "Cook in a good-sized pan over the direct flame with no stirring.",
+   "Use a large enough pan so the fudge won't boil over as it heats.",
+   "And have the flame so low the fudge is in no danger of scorching on the bottom.",
+   "With a low flame you won't need to stir.",
+   "To tell the fudge is done you drop a little in cold water.",
+   "If it forms a soft ball, take it off the fire and let it cool without stirring.",
+   "When it cools to lukewarm, add salt, vanilla and butter and then stir until it is creamy."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "brittle-2",
+  "Name": "Easy nut brittle",
+  "Of": "sweet/brittle",
+  "Group": "Old books",
+  "From": {
+   "Name": "Housekeepers' Chat: Christmas Candy Questions",
+   "Address": "https://archive.org/details/christmascandyqu1939unit",
+   "Licence": "Public domain"
+  },
+  "Book": "USDA, Christmas Candy Questions",
+  "Old": true,
+  "Year": 1939,
+  "Printed": [
+   "Here's how to make easy nut brittle.",
+   "Put 2 cups granulated sugar in a clean smooth frying pan and heat it gradually while you stir with the bowl of the spoon.",
+   "When the sugar heats into a golden sirup, remove it from the fire and quickly add a fourth teaspoon of salt; a fourth teaspoon of soda; and a teaspoon of vanilla.",
+   "Pour the hot mixture over a layer of nuts in a greased pan.",
+   "When the brittle is cold, crack it into small pieces.",
+   "The only trick in making is to keep the sugar stirring as it heats and take it off the fire the moment it turns gold in color."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "golden-peanut-brittle-cracked-on-a-serving-dish"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-21",
+  "Name": "Chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Chocolate Fudge",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517510",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 ½ cups (550 g / 1.2 lb) white granulated sugar",
+   "½ cup (125 g / 4.4 oz) margarine or butter",
+   "⅔ cup (160 ml / 5.4 oz) evaporated milk",
+   "1 jar (7 oz / 200 g) marshmallow creme",
+   "2 cups (160 g / 5.6 oz) semi sweet chocolate chips",
+   "¾ cup (75 g / 2.6 oz) chopped walnuts",
+   "1 tsp vanilla"
+  ],
+  "Steps": [
+   "Line a 9-inch (23 cm) square or 13-by−9-inch (33 by 23 cm) pan with foil so that foil extends over sides of pan; butter foil.",
+   "In large saucepan, combine sugar, margarine, and evaporated milk. Bring to a boil over medium heat, stirring constantly.",
+   "After 5 minutes of constant stirring, remove saucepan from heat.",
+   "Add marshmallow creme and chocolate chips; blend until smooth. Stir in walnuts and vanilla.",
+   "Pour into buttered, foil-lined pan. Cool to room temperature.",
+   "Score fudge into 36–48 squares. Refrigerate until firm.",
+   "Remove fudge from pan by lifting foil; remove foil from sides of fudge. Using large knife, cut through scored lines. Store in refrigerator."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-22",
+  "Name": "Simple chocolate fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Simple Chocolate Fudge",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517514",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "3 cups (18 oz) chocolate chips",
+   "1 can (14 oz) sweetened condensed milk",
+   "1 tsp vanilla (optional)",
+   "Double boiler",
+   "2 feet of wax paper or aluminum foil (optional)"
+  ],
+  "Steps": [
+   "Use a double boiler to melt the chocolate chips. Failing to use a double boiler will result in burned chocolate.",
+   "Add the sweetened condensed milk. Stir until mixed.",
+   "Pour into a lined baking dish, bowl, or other mold. Expect it to stick if you don't use wax paper or foil.",
+   "Let cool for several hours."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "vanilla-fudge-3",
+  "Name": "Vanilla fudge I",
+  "Of": "sweet/vanilla-fudge",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Vanilla Fudge I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517508",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "3 cups white granulated sugar",
+   "½ cup corn syrup",
+   "1¼ cups condensed milk",
+   "¼ cup of butter",
+   "1 teaspoon vanilla extract"
+  ],
+  "Steps": [
+   "Line a deep tray with grease-proof paper.",
+   "Combine the white sugar, syrup, condensed milk and butter together in a saucepan.",
+   "Cook on a medium level of heat on the stove and bring to boil. Stirring constantly (so it doesn’t burn), cook for 5 minutes after it reaches boiling point.",
+   "Remove the fudge from the heat and beat in the vanilla extract.",
+   "Pour the fudge into the tray and leave to cool until set.",
+   "Cut fudge into pieces."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "english-fudge"
+  ]
+ },
+ {
+  "ID": "vanilla-fudge-4",
+  "Name": "Vanilla fudge II",
+  "Of": "sweet/vanilla-fudge",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Vanilla Fudge II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517509",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2½ cups granulated sugar",
+   "½ cup butter",
+   "1 can (5 oz) evaporated milk",
+   "2 cups marshmallow crème",
+   "8 oz white chocolate",
+   "¾ cup chopped pecan nuts",
+   "1 teaspoon vanilla extract"
+  ],
+  "Steps": [
+   "Line a baking tray with foil (extending it beyond the tray), and grease it up with some butter.",
+   "In the saucepan, combine the sugar, milk, and butter.",
+   "Bring to a boil over medium heat, stirring constantly.",
+   "Cook for 5 minutes after reaching the boiling point, stirring the mixture constantly so it doesn’t burn.",
+   "Remove it from the heat.",
+   "Add the marshmallow crème, white chocolate, pecans, and the vanilla extract. Stir the mixture until smooth.",
+   "Pour into the tray, and leave to cool to room temperature.",
+   "Refrigerate until firm, then cut into pieces."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "english-fudge"
+  ]
+ },
+ {
+  "ID": "peanut-butter-fudge-5",
+  "Name": "Peanut butter fudge",
+  "Of": "sweet/peanut-butter-fudge",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Peanut Butter Fudge",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4522501",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "500 g butter",
+   "350 g peanut butter",
+   "1 L milk",
+   "1 tbsp vanilla extract or powder",
+   "Brown sugar",
+   "Powdered sugar"
+  ],
+  "Steps": [
+   "Melt butter in a medium saucepan over medium heat.",
+   "Stir in brown sugar and milk. Bring to a boil and cook only for two minutes, stirring constantly.",
+   "Remove from heat. Whisk in peanut butter and vanilla.",
+   "Immediately pour over powdered sugar. Beat until smooth with an electric mixer.",
+   "Pour in an 8x8-inch pan and cool. Cut into desired shapes."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "overhead-photo-of-peanut-butter-fudge-22767275637"
+  ]
+ },
+ {
+  "ID": "chocolate-fudge-23",
+  "Name": "Red cross fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Red Cross Fudge",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517513",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "4½ cups (1 kg / 2.2 lb) white granulated sugar",
+   "0.5 pounds (230 g) butter",
+   "1½ cups (375 ml / 12.7 oz) evaporated milk",
+   "1 tbsp vanilla extract",
+   "2 cups (120 g / 4.2 oz) miniature marshmallows",
+   "12 oz (340 g) real chocolate chips",
+   "2 cups (120 g / 4.2 oz) chopped walnuts"
+  ],
+  "Steps": [
+   "Combine sugar, butter, evaporated milk, and vanilla in a saucepan and bring to a rolling boil.",
+   "Cook on medium heat for 11 minutes, stirring constantly.",
+   "Add marshmallows, chocolate chips, walnuts to fudge and mix well.",
+   "Pour into a buttered pan and let cool.",
+   "Cut into squares when it cuts without melting back together but before it becomes crumbly."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "quick-fudge-six-squares"
+  ]
+ },
+ {
+  "ID": "fruit-fudge-7",
+  "Name": "Cranberry walnut fudge",
+  "Of": "sweet/fruit-fudge",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Cranberry Walnut Fudge",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517511",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups white granulated sugar",
+   "½ cup butter",
+   "¾ cup sour cream",
+   "2 cups white chocolate chips",
+   "7 ounces (198 g) marshmallow creme",
+   "1 teaspoon vanilla extract",
+   "2 cups chopped walnuts",
+   "1 cup dried cranberries"
+  ],
+  "Steps": [
+   "Place butter, sour cream, and sugar into a saucepan. Put the saucepan on a stove and cook for 15 minutes over medium heat.",
+   "Remove from heat and add vanilla extract, marshmallow creme, and white chocolate chips.",
+   "Using a mixing spoon, stir until the mixture is smooth.",
+   "Fold in the walnuts and cranberries.",
+   "Pour the mixture into an 8x8-inch baking pan.",
+   "Put the pan into the refrigerator to cool for 1 hour.",
+   "Unmold and cut into 1-inch pieces."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "handmade-fruit-fudge-squares"
+  ]
+ },
+ {
+  "ID": "brigadeiro-1",
+  "Name": "Brigadeiro",
+  "Of": "sweet/brigadeiro",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Brigadeiro (Brazilian Chocolate Fudge)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4639766",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 can (395 g) of sweetened condensed milk",
+   "1 tablespoon of butter",
+   "3 tablespoons of cocoa powder",
+   "1 box (482 g) of chocolate sprinkles"
+  ],
+  "Steps": [
+   "In a heavy saucepan, combine the milk, cocoa powder, and butter. Stir to dissolve the chocolate.",
+   "Put over low heat and stir constantly to avoid formation of lumps.",
+   "Continue stirring for 10–12 minutes, or until you are able to see the bottom of the pot for one second when you scratch it side-to-side with the spoon. The more you cook, the harder the resulting candy will be—it may vary from liquid fudge to hard candy.",
+   "Allow mixture to cool.",
+   "Butter your hands, and roll the mixture into small balls (around 2 cm in diameter). Alternatively, you can use two metal spoons to shape the candies. Roll them in the chocolate sprinkles."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "brigadeiro"
+  ]
+ },
+ {
+  "ID": "mint-cake-1",
+  "Name": "Kendal mint cake",
+  "Of": "sweet/mint-cake",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Kendal Mint Cake",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4603238",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "450 g white granulated sugar",
+   "1 tablespoon glucose syrup",
+   "150 ml water",
+   "1 tablespoon peppermint extract",
+   "Vegetable oil (for greasing)"
+  ],
+  "Steps": [
+   "Grease a square baking tin with vegetable oil.",
+   "Combine the sugar, glucose, and water in a saucepan over low heat. Stir periodically until the sugar dissolves.",
+   "Increase the heat to medium-high, and put a candy thermometer into the mixture. Cook, without stirring, until the mixture reaches about 150°C (300°F).",
+   "Remove the pan from the heat, and thoroughly stir in the peppermint extract. Continue stirring for several minutes until the mixture becomes cloudy/opaque and slightly thickened, but still pourable and spreadable.",
+   "Pour the sugar mixture into the prepared baking tin. Let rest for 30 minutes to cool and partially set.",
+   "Use a sharp knife to score the confection into squares or rectangles as desired. This makes it easier to break the confection into individual pieces after it sets fully.",
+   "Transfer the baking tin to the refrigerator, and chill for at least 2 hours to fully set the confection.",
+   "Remove the confection from the baking tin, and break into individual pieces."
+  ],
+  "Heat": [
+   "150°C",
+   "300°F"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "kendal-mint-cake"
+  ]
+ },
+ {
+  "ID": "maple-cream-2",
+  "Name": "Maple cream",
+  "Of": "sweet/maple-cream",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Maple Cream",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4526001",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "At least 1 quart (1 L) pure maple syrup",
+   "Neutral-tasting vegetable oil"
+  ],
+  "Steps": [
+   "Pour the maple syrup into a saucepan. Use a saucepan deep enough to accommodate the syrup without allowing it to boil over and narrow enough to ensure the syrup comes to a depth of at least about 2 inches (5 cm).",
+   "If using a traditional (i.e. not instant-read) candy thermometer, place it in the pan now. Make sure the syrup covers the probe section that measures the temperature.",
+   "Add just a few drops of vegetable oil to the pan—this will help prevent large bubbles from forming during cooking.",
+   "Bring the syrup to a gentle boil without stirring. Cook the syrup, still without stirring, to 230–235 °F (110–113 °C).",
+   "Remove the saucepan from the heat, and place it into an ice bath without letting the syrup get wet. Let it cool in the bath without disturbance until the syrup reaches 80–100 °F (27–38 °C). The syrup will thicken considerably.",
+   "Transfer the cooled syrup to a bowl. Use a spoon, paddle, or spatula to slowly and continuously stir the syrup for about 15–30 minutes. The mixture should thicken, grow opaque, and lose its gloss.",
+   "Once the mixture loses its gloss, stop stirring, and immediately transfer it to a jar or other container. If you wait too long, the mixture will become hard to work with."
+  ],
+  "Heat": [
+   "230–235 °F",
+   "110–113 °C",
+   "80–100 °F",
+   "27–38 °C"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "maple-butter"
+  ]
+ },
+ {
+  "ID": "buckeye-1",
+  "Name": "Buckeyes",
+  "Of": "sweet/buckeye",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Buckeyes",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517463",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup (320 g/11 oz) peanut butter",
+   "2 tablespoons melted butter",
+   "1 teaspoon vanilla",
+   "3 cups (375 g/13.2 oz) powdered sugar",
+   "1 small bag (100 g/3.5 oz) semi-sweet chocolate chips",
+   "25 toothpicks"
+  ],
+  "Steps": [
+   "Mix peanut butter, melted butter, vanilla, and powdered sugar in a bowl.",
+   "Form the mixture into 1-inch balls.",
+   "Place a toothpick into each ball.",
+   "Refrigerate or freeze for an hour.",
+   "Melt the semi-sweet chocolate chips in a double boiler.",
+   "Dip the balls in the melted chocolate, leaving a small exposed circle at the top.",
+   "Place on wax paper and remove toothpick.",
+   "Refrigerate or freeze."
+  ],
+  "Photographs": [
+   "buckeyes-peanut-butter-balls-cropped"
+  ]
+ },
+ {
+  "ID": "mysore-pak-1",
+  "Name": "Chickpea flour dessert",
+  "Of": "sweet/mysore-pak",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Chickpea Flour Dessert (Mysore Pak)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517464",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup gram flour (besan)",
+   "2–3 cups ghee, melted",
+   "2 ½ cups sugar",
+   "¼ teaspoon ground cardamom (elachi)",
+   "Water"
+  ],
+  "Steps": [
+   "Roast the gram flour in a small amount of ghee.",
+   "Combine the sugar, cardamom, and a splash of water in a saucepan. Boil it until the syrup reaches the single thread stage. If more than one thread can be drawn, then more water needs to be added.",
+   "Mix half the roasted gram flour into the hot sugar syrup, keeping the heat on.",
+   "Gradually stir half the ghee into the gram flour mixture. Keep stirring the mixture until the ghee is absorbed.",
+   "Repeat with the remaining gram flour and ghee. More ghee can be added just until the mixture stops taking in more ghee.",
+   "After the mixture is boiled, it turns into crispy, bubble form. Pour it in a pan, and let cool.",
+   "Cut it into pieces of desired shapes."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "mysore-pak"
+  ]
+ },
+ {
+  "ID": "barfi-1",
+  "Name": "Coconut barfi",
+  "Of": "sweet/barfi",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Coconut Barfi",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4540306",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "250 g sugar",
+   "150 ml water",
+   "250 g finely-grated coconut",
+   "Ghee",
+   "Ground cardamom (optional)"
+  ],
+  "Steps": [
+   "Combine sugar and water in a pot, and cook to a 2–3 thread (about 235–255°F) sugar syrup.",
+   "Warm the coconut in a heavy saucepan, and pour in the hot syrup. Stir well, and cook until a soft lump forms.",
+   "Press and spread the mixture into a ghee-greased pan or mold, and let cool.",
+   "Sprinkle with cardamom.",
+   "Cut into squares, and store in an airtight container."
+  ],
+  "Heat": [
+   "235–255°F"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "khoya-barfi"
+  ]
+ },
+ {
+  "ID": "kaju-katli-1",
+  "Name": "Kaju barfi",
+  "Of": "sweet/kaju-katli",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Kaju Barfi (Indian Cashew Milk Confection)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517481",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "¾ cup water",
+   "Sugar",
+   "Ghee",
+   "Cashew nut powder",
+   "Edible silver leaf/foil"
+  ],
+  "Steps": [
+   "Combine the sugar and water in a saucepan. Bring to a boil.",
+   "Add saffron to the solution and cook it till it forms a syrup of three-thread consistency.",
+   "Melt the ghee, and mix this into the syrup.",
+   "Add cashew nut powder and mix it thoroughly.",
+   "Allow it to cool slightly.",
+   "Knead the mixture well, and roll it into a rectangle 0.5 cm thick.",
+   "Lay the silver foil over the rectangle. Cut it into diamond shapes of approximately 1.5-inch length."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "kaju-katli-sweet"
+  ]
+ },
+ {
+  "ID": "peda-1",
+  "Name": "Dharwad Pedha",
+  "Of": "sweet/peda",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Dharwad Pedha (Sweetened Paneer Cheese)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523265",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Milk (full fat)",
+   "Lime juice",
+   "Ghee",
+   "½ cup milk",
+   "½ cup white granulated sugar",
+   "Cardamom powder",
+   "Sugar for garnish"
+  ],
+  "Steps": [
+   "Bring milk to a boil, and reduce heat to low.",
+   "Gradually mix in lime juice, one tablespoon at a time, until the milk solidifies and the curds (solids) separate from the whey (greenish water).",
+   "Strain this mixture through cloth, and reserve the solid curds. This is paneer.",
+   "Heat ghee in a frying pan over low heat.",
+   "Add the curds to the pan, and press with a spoon to form small grains. Cook for 10–15 minutes over low flame, then remove curds from the heat.",
+   "Combine the curds with the milk and sugar. Make it into a paste, and return it to the frying pan.",
+   "Start cooking on medium heat very patiently with nonstop stirring. If you see it drying out, add a little more milk.",
+   "When the mixture becomes brown and granular, remove it from pan. It may take as long as 1.5 hours to reach this consistency.",
+   "Mix in cardamom, and let it cool down.",
+   "Once the pedha cools to normal temperature, mix it in a grinder until smooth. If it is too dry to shape, mix in 2–3 tablespoons of milk until it reaches the right consistency.",
+   "Roll into uneven oval-shaped pedha.",
+   "Garnish the shaped pedha with little sugar.",
+   "Serve immediately or store for up to a week in airtight containers."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "indian-sweet-dessert-peda-in-a-white-bone-china-plate"
+  ]
+ },
+ {
+  "ID": "gulab-jamun-1",
+  "Name": "Gulab jamun",
+  "Of": "sweet/gulab-jamun",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Gulab Jamun (Fried Milk Balls in Syrup)",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587325",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "3 cups (720 ml) dry milk powder",
+   "1 cup (240 ml) Bisquick baking mix",
+   "A little over ¾ cup (200 ml) warm milk",
+   "2 Tbsp butter, melted",
+   "2 cups (480 ml) water",
+   "2 ½ cups (600 ml) white granulated sugar",
+   "4 cardamom pods"
+  ],
+  "Steps": [
+   "Preheat canola oil 1.5–2 inches (4–5 cm) deep in a small saucepan over medium heat.",
+   "Combine the milk powder, Bisquick, and melted butter in a metal bowl.",
+   "Slowly add the warmed milk, 2 Tbsp at a time. Use a wooden spoon to mix the dry ingredients into a dough ball. Continue adding milk until all dry ingredients have been incorporated. The dough should be firm and moist, but not sticky. If you put too much milk, add a bit more dry mixture (maintaining the ratio of 3 parts milk powder to 1 part bisquick).",
+   "Roll into evenly sized balls (if they are not even, they will not cook at the same rate). Since the balls dry out quickly, do not wait more than a few minutes before frying.",
+   "Drop a few balls into the oil—don't overfill the pan, since they will get larger as they cook. They will sink to the bottom, then float to the top of the oil. Stir regularly to keep them browning evenly.",
+   "When dark brown, remove from the oil and place on paper to absorb any excess.",
+   "Repeat until all the dough is used up.",
+   "Break cardamom seeds from their pods.",
+   "Separate seeds, and bash them to release flavor.",
+   "Mix water, syrup, and cardamom and heat for 10 minutes—do not overheat or the syrup will caramelize.",
+   "Soak the finished fritters in the syrup overnight.",
+   "Serve hot or cold."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "gulab-jamun-wallpaper-1"
+  ]
+ },
+ {
+  "ID": "turkish-delight-1",
+  "Name": "Turkish delight",
+  "Of": "sweet/turkish-delight",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Turkish Delight",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587329",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups white granulated sugar",
+   "½ cup cornstarch",
+   "1½ cup water",
+   "½ tsp cream of tartar",
+   "2 tbsp rosewater",
+   "Food coloring",
+   "½ cup chopped toasted pistachios or almonds  (optional)",
+   "Icing sugar, granulated sugar, or desiccated coconut for dusting"
+  ],
+  "Steps": [
+   "Combine sugar, 1 cup water, cream of tartar, and flavoring(s) in a small saucepan and bring to a boil.",
+   "Boil over medium-low heat for 20-30 minutes, until the mixture reaches \"firm-ball,\" or 250°F (120°C) on a candy thermometer.",
+   "In a separate bowl, combine cornstarch with ½ cup hot water, mix completely, and slowly stir into sugar mixture.",
+   "Stir constantly until mixture is evenly combined. Continue to stir on low heat until mixture thickens and becomes clearer.",
+   "Apply non-stick cooking spray to a form (heat-safe ice cube trays will do nicely, though not plastic ones), shallow pie pan, or jelly-roll pan.",
+   "Pour the thickened hot mixture into the pan or form and allow to set.",
+   "When cool, release from form or cut into cubes as applicable and roll each piece in powdered sugar, granulated sugar, or coconut."
+  ],
+  "Heat": [
+   "250°F",
+   "120°C"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "turkishdelightdisplay"
+  ]
+ },
+ {
+  "ID": "brittle-3",
+  "Name": "Microwave peanut brittle",
+  "Of": "sweet/brittle",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Microwave Peanut Brittle",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517487",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup white granulated sugar",
+   "½ cup white corn syrup",
+   "1 cup roasted peanuts",
+   "1 teaspoon butter",
+   "1 teaspoon vanilla",
+   "1 teaspoon baking soda"
+  ],
+  "Steps": [
+   "Lightly grease a cookie sheet and set aside.",
+   "In 1½-quart casserole dish, stir together sugar and syrup. Microwave on high for 4 minutes.",
+   "Stir in peanuts. Microwave on high for 3–5 minutes or until light brown.",
+   "Add butter and vanilla, mixing well. Microwave at high 1–2 minutes more. The peanuts will be lightly browned and syrup very hot.",
+   "Add baking soda and stir gently until light and foamy.",
+   "Pour mixture onto greased cookie sheet. Let cool ½–1 hour.",
+   "When cool, break into small pieces and store in airtight container."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "golden-peanut-brittle-cracked-on-a-serving-dish"
+  ]
+ },
+ {
+  "ID": "brittle-4",
+  "Name": "Peanut brittle",
+  "Of": "sweet/brittle",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Peanut Brittle",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517489",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "1 cup granulated white sugar",
+   "½ cup light corn syrup",
+   "¼ teaspoon salt (omit if using salted peanuts)",
+   "¼ cup water",
+   "1 cup shelled peanuts—raw, preferably blanched (skinless)",
+   "2 tablespoons butter, softened",
+   "1 teaspoon vanilla extract (optional)",
+   "1 teaspoon baking soda (optional, see notes, below)."
+  ],
+  "Steps": [
+   "Grease a 9 x 12-inch cookie sheet. Set aside until needed.",
+   "Over medium heat, in a heavy 2-quart saucepan, bring the sugar, corn syrup, salt, and water to a boil.",
+   "Attach a candy thermometer to the saucepan with the tip in the mixture.",
+   "Continue heating, stirring occasionally, until the mixture reaches 250°F (120°C).",
+   "Add raw peanuts to the mixture. Continue heating and stirring gently until temperature reaches 300°F (150°C).",
+   "If you are using roasted peanuts (not recommended), stir these into the mixture now.",
+   "Remove from heat. Add butter and vanilla extract. Stir in quickly.",
+   "Add baking soda and stir very quickly. The volume of the mixture will double as bubbles form throughout. Be sure the soda is evenly mixed in and does not collect in one spot.",
+   "Pour mixture onto cookie sheet.",
+   "Using a fork or wooden spoon, spread the mixture evenly across the entire surface of the prepared cookie sheet.",
+   "Allow to cool to room temperature.",
+   "Break peanut brittle into bite-sized pieces."
+  ],
+  "Heat": [
+   "250°F",
+   "120°C",
+   "300°F",
+   "150°C"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "golden-peanut-brittle-cracked-on-a-serving-dish"
+  ]
+ },
+ {
+  "ID": "pralines-5",
+  "Name": "Pralin",
+  "Of": "sweet/pralines",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Pralin",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587147",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup slivered almonds",
+   "½ cup white sugar",
+   "2 tbsp water",
+   "Oiled baking sheet or granite work surface"
+  ],
+  "Steps": [
+   "Toast the almonds in a 350°F (180°C) oven for about 10 minutes, stirring frequently until they are light brown.",
+   "Simmer the sugar and water in a small saucepan until the sugar turns golden brown.",
+   "Immediately sir in the almonds.",
+   "Reheat until liquid and pour onto the baking sheet. Let cool for about 10 minutes.",
+   "When cooled, break it into pieces.",
+   "Pulverize in a blender or clean coffee grinder a few pieces at a time."
+  ],
+  "Heat": [
+   "350°F",
+   "180°C"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "brittle-made-of-hazelnuts"
+  ]
+ },
+ {
+  "ID": "marshmallow-1",
+  "Name": "Marshmallows",
+  "Of": "sweet/marshmallow",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Marshmallows",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517485",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "About 1 cup (125 g / 4.4 oz) confectioners' sugar",
+   "3 ½ envelopes (2 tbsp plus 2 ½ tsp) unflavored powdered gelatin",
+   "½ cup (125 ml / 4.2 oz) cold water",
+   "2 cups (450 g / 16 oz) white granulated sugar",
+   "½ cup (160 g / 5.6 oz) light corn syrup",
+   "½ cup (125 ml / 4.2 oz) hot water (about 115°F / 46.1°C)",
+   "¼ tsp salt",
+   "2 large egg whites",
+   "1 tsp vanilla extract",
+   "½ cup (125 ml / 4.2 fl oz) vegetable oil"
+  ],
+  "Steps": [
+   "Oil the bottom and sides of a 13×9×2-inch (33×23×5.1-cm) rectangular metal baking pan, and dust the bottom and sides with some confectioners' sugar.",
+   "In bowl of standing electric mixer or in a large bowl, sprinkle gelatin over cold water and let stand to soften.",
+   "In a 3 quart (2.8 L) heavy saucepan, cook granulated sugar, corn syrup, hot water, and salt over low heat, stirring with a wooden spoon, until sugar is dissolved.",
+   "Increase heat to moderate and boil mixture, without stirring, until a candy or digital thermometer registers 240 °F (116 °C), about 12 minutes. Remove pan from heat and pour sugar mixture over gelatin mixture, stirring until gelatin is dissolved.",
+   "Using a standing or a hand-held electric mixer, whip mixture on high speed until white, thick and nearly tripled in volume (about 6–10 minutes).",
+   "In a large bowl with cleaned beaters, whip whites (or reconstituted powdered whites) until they just hold stiff peaks. Beat whites and vanilla into sugar mixture until just combined.",
+   "Pour mixture into baking pan and sift ¼ cup confectioners' sugar evenly over top. Cool marshmallow, uncovered, until firm (at least 3 hours and up to 1 day).",
+   "Run a thin knife around edges of pan and invert pan onto large cutting board. Lifting up 1 corner of inverted pan, with fingers loosen marshmallow and let drop onto cutting board.",
+   "With a large knife trim edges of marshmallow and cut marshmallows into roughly 1-inch cubes. Sift remaining confectioners' sugar into a large bowl and add marshmallows in batches, tossing to evenly coat."
+  ],
+  "Heat": [
+   "115°F",
+   "240"
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "white-marshmallows"
+  ]
+ },
+ {
+  "ID": "rocky-road-1",
+  "Name": "Rocky road confectionery I",
+  "Of": "sweet/rocky-road",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Rocky Road Confectionery I",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523409",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "12 oz chocolate morsels",
+   "2 tbsp milk",
+   "2 tbsp butter",
+   "3 cup mini marshmallows",
+   "¾ cup walnut meats, shelled and chopped",
+   "1 tsp vanilla extract"
+  ],
+  "Steps": [
+   "Measure all ingredients.",
+   "Butter an 8x8x2-inch square pan. Reserve.",
+   "Place chocolate morsels, milk and butter into a heavy-bottomed pot. Set heat control dial at 350°F (175°C).",
+   "Begin stirring immediately. Stir constantly until chocolate is melted and milk and butter are incorporated. Stir in remaining ingredients.",
+   "Spread the mixture into the prepared pan.",
+   "Refrigerate until firm, about 2 hours."
+  ],
+  "Heat": [
+   "350°F",
+   "175°C"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "rocky-road-dessert"
+  ]
+ },
+ {
+  "ID": "rocky-road-2",
+  "Name": "Rocky road confectionery II",
+  "Of": "sweet/rocky-road",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Rocky Road Confectionery II",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517495",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "375 g milk chocolate",
+   "30 g coconut oil",
+   "350 g marshmallows",
+   "Baking paper",
+   "Pan",
+   "Microwave",
+   "Big bowl"
+  ],
+  "Steps": [
+   "Put the chocolate in the bowl and microwave until melted. Then, once the chocolate is melted, stir in the coconut oil, which will get melted by the chocolate.",
+   "Let cool slightly, then fold in the marshmallows.",
+   "Spread mixture in a greased and parchment-lined pan. Let set.",
+   "Unmold and cut into pieces."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "rocky-road-dessert"
+  ]
+ },
+ {
+  "ID": "truffle-1",
+  "Name": "Rum truffles",
+  "Of": "sweet/truffle",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Rum Truffles",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4587374",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "8 oz semi-sweet chocolate",
+   "½ cup powdered sugar",
+   "¾ stick of butter",
+   "2 egg yolks",
+   "3 tbsp rum"
+  ],
+  "Steps": [
+   "Mix by hand. Cream butter with sugar then add egg yolks and finally the rum. Soften the chocolate in a double boiler (don't let the inner pan touch the water in the outer pan) or a microwave.",
+   "Combine the melted chocolate with butter mixture, and beat with a spoon for about 5 minutes.",
+   "Refrigerate overnight.",
+   "Form into balls using a plastic bag as a mitt. Roll the balls in chopped nuts or chocolate sprinkles, powdered sugar, or anything else."
+  ],
+  "Warns": [
+   "burns",
+   "eggs"
+  ],
+  "Photographs": [
+   "truffles-with-nuts-and-chocolate-dusting-in-detail"
+  ]
+ },
+ {
+  "ID": "truffle-2",
+  "Name": "Chocolate truffles",
+  "Of": "sweet/truffle",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Chocolate Truffles",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517468",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "8 oz (227 g) bittersweet/plain chocolate, chopped into small pieces",
+   "6 imperial tablespoons (7.2 US tablespoons / 108 ml) double cream (48% fat)",
+   "Cocoa powder",
+   "Icing sugar"
+  ],
+  "Steps": [
+   "Put the chocolate in a bowl and set over (a double boiler).",
+   "Heat until melted and smooth, stirring occasionally.",
+   "Remove from the pot of hot water.",
+   "Add the cream and stir well. Leave to cool.",
+   "Cover and refrigerate for 35 minutes or until the mixture is just firm enough to hold its shape.",
+   "Sift a layer of cocoa powder and icing sugar together onto a plate. The icing sugar is to make sure the cocoa powder isn't too bitter.",
+   "Take a heaped teaspoonful of the chocolate mixture and shape it into a ball.",
+   "Roll each truffle in the cocoa powder/icing sugar to coat all over in an even layer. Shake off the excess and set on a tray.",
+   "Continue shaping and coating the remaining truffles. Set on a tray, making sure they don't touch each other.",
+   "Cover and refrigerate. Remove 15 minutes before serving."
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "truffles-with-nuts-and-chocolate-dusting-in-detail"
+  ]
+ },
+ {
+  "ID": "taffy-1",
+  "Name": "Honey taffy",
+  "Of": "sweet/taffy",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Honey Taffy",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4523491",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "2 cups (450 g / 16 oz) white granulated sugar",
+   "½ tsp salt",
+   "2 tablespoons cornstarch",
+   "1 cup (325 g / 11.5 oz) liquid honey (any variety)",
+   "¾ cup (185 ml / 6.3 oz) water",
+   "2 tablespoons butter"
+  ],
+  "Steps": [
+   "In a 3–4-quart (2.8–3.8 L) heavy-bottomed saucepan, combine the sugar, salt, and cornstarch until uniform.",
+   "Using a wooden or metal spoon, stir in the honey and the water. Place the saucepan over medium-high heat and continually stir until all the sugar dissolves.",
+   "Continue to stir the mixture until the mixture begins to boil. Once boiling begins, let the solution cook undisturbed until it reaches 270°F/132°C also known as the soft crack stage. Add the butter.",
+   "Remove the hot mixture from heat and pour onto a greased, lipped cookie sheet, a greased marble slab, or a silicone mat, such as a Silpat.",
+   "When taffy is cool enough to handle with greased cleaned hands, gather the taffy and continually stretch, fold and recombine it until it lightens in color and gains a satiny gloss. This step is best accomplished with a friend and requires 10–15 minutes of continuous pulling.",
+   "Once taffy has been properly pulled, roll into ½-inch ropes and cut into 1-inch (2.5 cm) long pieces with a knife or greased scissors. Once all the taffy is cut, wrap in small squares of waxed paper and twist the ends."
+  ],
+  "Heat": [
+   "270°F",
+   "132°C"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "salt-water-taffy"
+  ]
+ },
+ {
+  "ID": "taffy-2",
+  "Name": "Molasses taffy",
+  "Of": "sweet/taffy",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Molasses Taffy",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4599186",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "½ cup fancy molasses",
+   "1 ½ cups granulated sugar",
+   "1 ½ Tbsp vinegar",
+   "½ cup water",
+   "¼ tsp cream of tartar",
+   "4 Tbsp butter",
+   "⅛ tsp baking soda"
+  ],
+  "Steps": [
+   "Combine molasses, sugar, vinegar and water in a heavy saucepan over medium heat.",
+   "Cook to 255–270°F (124–132°C). The hotter the syrup, the harder the final taffy will be.",
+   "Remove from heat and stir in butter, cream of tartar, and baking soda.",
+   "Pour into buttered pan or onto marble surface, and let cool slightly.",
+   "When cool and thick enough to handle, grease your hands. Grab the candy mixture with both hands, and stretch it apart while twisting slightly. Repeat this process, pulling and twisting the candy until light in color. This pulling and twisting process incorporates air and lightens the candy.",
+   "Cut into 1-inch pieces; wrap in squares of waxed paper."
+  ],
+  "Heat": [
+   "255–270°F",
+   "124–132°C"
+  ],
+  "Warns": [
+   "burns"
+  ],
+  "Photographs": [
+   "salt-water-taffy"
+  ]
+ },
+ {
+  "ID": "coconut-candy-1",
+  "Name": "Nigerian caramelized coconut",
+  "Group": "Of today",
+  "From": {
+   "Name": "Wikibooks: Nigerian Caramelized Coconut",
+   "Address": "https://en.wikibooks.org/w/index.php?oldid=4517488",
+   "Licence": "CC BY-SA 4.0"
+  },
+  "Book": "Wikibooks Cookbook",
+  "Amounts": [
+   "Whole fresh coconut",
+   "Icing sugar",
+   "Water"
+  ],
+  "Steps": [
+   "Carefully break open the coconut and reserve its juice.",
+   "Remove the coconut flesh from the shell, and grate it into small, thin pieces.",
+   "Combine the coconut juice and sugar in a pot. Stir in the grated coconut.",
+   "Add just enough water to cover the coconut.",
+   "Bring to a boil, stirring continuously.",
+   "Reduce to low heat, and continue stirring until the coconut pieces start browning and caramelizing.",
+   "Remove from the heat, and allow it to cool off."
+  ],
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "oshkosh-fudges",
+  "Name": "Fudges",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Witnesses",
+  "Book": "The King's Daughters Cook Book, Oshkosh",
+  "Old": true,
+  "Printed": [
+   "One-eighth cake of baker's chocolate, two cups of sugar, one cup of milk, butter size of a walnut.",
+   "Let boil; when it thickens try in water; put in tins, and mark off in squares."
+  ],
+  "From": {
+   "Name": "The King's Daughters Cook Book, Oshkosh, W. M. Castle, printer",
+   "Address": "https://archive.org/details/kingsdaughtersco00finn/page/n303",
+   "Licence": "Public domain"
+  },
+  "Year": 1891,
+  "Page": "284",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "oshkosh-creamed-fudges",
+  "Name": "Creamed fudges",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Witnesses",
+  "Book": "The King's Daughters Cook Book, Oshkosh",
+  "Old": true,
+  "Printed": [
+   "Two cups of granulated sugar, one-fourth cake of baker's chocolate, one-half cup of milk or cream, one-half cup of water, butter size of an egg.",
+   "Cook until they collect in water, then let them stand until cool; then stir until creamy."
+  ],
+  "From": {
+   "Name": "The King's Daughters Cook Book, Oshkosh, W. M. Castle, printer",
+   "Address": "https://archive.org/details/kingsdaughtersco00finn/page/n303",
+   "Licence": "Public domain"
+  },
+  "Year": 1891,
+  "Page": "284",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "janesville-vassar",
+  "Name": "Vassar chocolates",
+  "Of": "sweet/vanilla-fudge",
+  "Group": "Witnesses",
+  "Book": "Janesville Daily Gazette",
+  "Old": true,
+  "Printed": [
+   "To make them, take two cups of sugar, one cup of milk, a piece of butter one-half the size of an egg, and a teaspoonful of vanilla extract.",
+   "The mixture is cooked until it begins to get grimy.",
+   "Then it is taken from the fire, stirred briskly and turned into buttered tins.",
+   "Before it hardens it is cut in squares."
+  ],
+  "From": {
+   "Name": "Janesville Daily Gazette",
+   "Address": "https://archive.org/details/janesville-daily-gazette-1895-04-15",
+   "Licence": "Public domain"
+  },
+  "Year": 1895,
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "chicago-fudges",
+  "Name": "Fudges",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Witnesses",
+  "Book": "Delicate Dishes, St Paul's Church, Chicago",
+  "Old": true,
+  "Printed": [
+   "One and a half pounds pulverized sugar, ¼ pound “Baker's” chocolate, ¼ pound butter, 1 teaspoonful of vanilla, 1 cup cream.",
+   "Grate the chocolate, add the cream, then the butter and sugar.",
+   "Boil until the mixture is thick, stirring frequently; before removing from the fire, add the vanilla.",
+   "Pour into a buttered pan and cut in squares."
+  ],
+  "From": {
+   "Name": "Delicate Dishes, St Paul's Church, Chicago",
+   "Address": "https://archive.org/details/delicatedishesco00stpa/page/n151",
+   "Licence": "Public domain"
+  },
+  "Year": 1896,
+  "Page": "144",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "chicago-vassar-fudges",
+  "Name": "Vassar fudges",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Witnesses",
+  "Book": "Delicate Dishes, St Paul's Church, Chicago",
+  "Old": true,
+  "Printed": [
+   "Boil, stirring constantly, 2 cups granulated sugar, 1 of milk, butter the size of an egg, ½ cake “Baker's” chocolate, until the spoon parts the boiling candy so that the bottom of the chafing dish can be seen; add 1 tablespoonful of vanilla and stir until nearly stiff, pour into buttered pans and mark into squares."
+  ],
+  "From": {
+   "Name": "Delicate Dishes, St Paul's Church, Chicago",
+   "Address": "https://archive.org/details/delicatedishesco00stpa/page/n151",
+   "Licence": "Public domain"
+  },
+  "Year": 1896,
+  "Page": "144",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "greenfield-fudges",
+  "Name": "Fudges",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Witnesses",
+  "Book": "A Book for the Cook, Greenfield",
+  "Old": true,
+  "Printed": [
+   "2 cups sugar, 1 cup milk, 2 small squares of chocolate, a piece butter size of walnut; boil until it hardens a little in water; take from fire; beat well, and pour in buttered pans, marking in squares."
+  ],
+  "From": {
+   "Name": "A Book for the Cook, Greenfield Hill, Connecticut",
+   "Address": "https://archive.org/details/abookforcookold00conngoog",
+   "Licence": "Public domain"
+  },
+  "Year": 1899,
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "greenfield-maple",
+  "Name": "Maple fudge",
+  "Of": "sweet/maple-fudge",
+  "Group": "Witnesses",
+  "Book": "A Book for the Cook, Greenfield",
+  "Old": true,
+  "Printed": [
+   "2 cups of maple sugar, 2 of cream or instead 1 cup of milk, with 1 tablespoonful of butter; boil until it bubbles over the edge of the pan; pour in tins lined with nuts."
+  ],
+  "From": {
+   "Name": "A Book for the Cook, Greenfield Hill, Connecticut",
+   "Address": "https://archive.org/details/abookforcookold00conngoog",
+   "Licence": "Public domain"
+  },
+  "Year": 1899,
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "greenfield-vassar",
+  "Name": "Vassar College fudge",
+  "Of": "sweet/chocolate-fudge",
+  "Group": "Witnesses",
+  "Book": "A Book for the Cook, Greenfield",
+  "Old": true,
+  "Printed": [
+   "2 cups sugar, 1 cup milk, 5 teaspoonfuls Baker's Breakfast Cocoa; boil, stirring constantly until it hardens, in water; pour into buttered pans; in about 5 minutes cut in caramel squares."
+  ],
+  "From": {
+   "Name": "A Book for the Cook, Greenfield Hill, Connecticut",
+   "Address": "https://archive.org/details/abookforcookold00conngoog",
+   "Licence": "Public domain"
+  },
+  "Year": 1899,
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "frazer-cinnamon-tablet",
+  "Name": "To make cinnamon tablet",
+  "Of": "sweet/tablet",
+  "Group": "Witnesses",
+  "Book": "Mrs Frazer, The Practice of Cookery, Edinburgh",
+  "Old": true,
+  "Printed": [
+   "Prepare your sugar in every respect as in the receipt for candying fruits, page 168.",
+   "Then take your pan off the fire, and to every pound of sugar, take a sixpence worth of the oil of cinnamon, if you want the tablet very fine, if not, half an ounce of ground cinnamon will answer; mix it very well among your candied sugar, and grind it on the side of the pan.",
+   "Have a marble slap, or smooth flat stone ready rub’d over with a little of the oil of almonds, or sweet butter; pour your tablet upon it, and when it has stood some time, score it lightly with a knife into squares; and when it is quite firm, draw it off gently."
+  ],
+  "From": {
+   "Name": "Mrs Frazer, The Practice of Cookery, Edinburgh",
+   "Address": "https://archive.org/details/b28755388/page/n233",
+   "Licence": "Public domain"
+  },
+  "Year": 1791,
+  "Page": "214 and 215",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "dods-tablet",
+  "Name": "Cinnamon, lemon, horehound or ginger tablet",
+  "Of": "sweet/tablet",
+  "Group": "Witnesses",
+  "Book": "Meg Dods, The Cook and Housewife's Manual",
+  "Old": true,
+  "Printed": [
+   "Take oil of cinnamon, fine sifted China ginger, essence or grate of lemon pounded in the proportion wanted for flavouring the article to be made.",
+   "Two drops of oil of cinnamon, a half-ounce of ginger, and the grate of two lemons, is a medium quantity to a pound of sugar.",
+   "Mix the flavouring ingredient very well with the boiling sugar, and pour it out when boiled candy height, on a marble slab or stone previously rubbed with sweet oil.",
+   "Mark the tablet in squares with a roller and knife."
+  ],
+  "From": {
+   "Name": "Meg Dods, The Cook and Housewife's Manual, Edinburgh",
+   "Address": "https://archive.org/details/b21531195/page/n439",
+   "Licence": "Public domain"
+  },
+  "Year": 1828,
+  "Page": "433 and 434",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "samaritan-cheap-tablet",
+  "Name": "Cheap tablet",
+  "Of": "sweet/tablet",
+  "Group": "Witnesses",
+  "Book": "The Samaritan Cookery Book, Glasgow",
+  "Old": true,
+  "Printed": [
+   "4 teacupfuls of sugar. 1 teacupful of milk. 2 ozs. butter. 1 tablespoonful vanilla.",
+   "A little cocoanut may be added.",
+   "Put sugar, butter, and milk on to boil, stirring constantly.",
+   "When it boils stir occasionally till a drop will harden in water.",
+   "Stir quickly, adding vanilla, cocoanut, and a tablespoonful of milk.",
+   "Pour into a buttered tin till hard and firm."
+  ],
+  "From": {
+   "Name": "The Samaritan Cookery Book, Glasgow",
+   "Address": "https://archive.org/details/b21538190/page/n223",
+   "Licence": "Public domain"
+  },
+  "Year": 1903,
+  "Page": "222",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "st-mungo-cocoanut-tablet",
+  "Name": "Cocoanut tablet",
+  "Of": "sweet/tablet",
+  "Group": "Witnesses",
+  "Book": "St Mungo Cookery Book, Edinburgh",
+  "Old": true,
+  "Printed": [
+   "1½ teacupfuls dessicated cocoanut. 1 small teacupful sweet milk. 4 teacupfuls fine granulated sugar. ½ teaspoonful vanilla.",
+   "Put on sugar and milk in an enamelled pot and stir well till all is moistened, add cocoanut, and place pot on not too hot a fire, stirring constantly.",
+   "Boil for 10 minutes, then take off and add the vanilla, and beat the mixture with a spoon till it turns thick.",
+   "Pour into a buttered tin and let stand till cold."
+  ],
+  "From": {
+   "Name": "St Mungo Cookery Book, Edinburgh, Dobson, Molle and Co.",
+   "Address": "https://archive.org/details/b21538049/page/n151",
+   "Licence": "Public domain"
+  },
+  "Year": 1904,
+  "Page": "154",
+  "Warns": [
+   "burns"
+  ]
+ },
+ {
+  "ID": "feill-sugar-tablet",
+  "Name": "Sugar tablet (clar siùcair)",
+  "Of": "sweet/tablet",
+  "Group": "Witnesses",
+  "Book": "The Feill Cookery Book, Glasgow",
+  "Old": true,
+  "Printed": [
+   "2 lb. sugar. ¼ lb. butter. 3 cups water.",
+   "Dissolve the sugar in the water; a few grains of unmelted sugar will not spoil this tablet.",
+   "Add the butter, but do not boil so high as when making toffy.",
+   "Test as when making toffy, and when it has assumed the consistency of soft putty take it off the fire.",
+   "Add flavouring or essence according to taste.",
+   "If ground ginger be used a small quantity will suffice; it should be dissolved in a little water before being used.",
+   "The mass should now be stirred quickly with a spoon.",
+   "It will begin to solidify round the edge, scrape this off repeatedly and keep stirring till the mass is sufficiently grained, Then pour on to a buttered slab.",
+   "If too high grained it will not pour out flat; on the other hand, if too thin it will be sticky.",
+   "Practice will overcome any difficulty in this respect."
+  ],
+  "From": {
+   "Name": "The Feill Cookery Book, Glasgow",
+   "Address": "https://archive.org/details/b21531055/page/n231",
+   "Licence": "Public domain"
+  },
+  "Year": 1907,
+  "Page": "228",
+  "Warns": [
+   "burns"
+  ]
+ }
+]

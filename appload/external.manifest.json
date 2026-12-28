@@ -1,0 +1,8 @@
+{
+  "id": "inkfudge",
+  "name": "InkFudge",
+  "description": "The sweet science of confectionery: fudge and its kin, sugar, crystals, heat, old recipes, history and a small laboratory.",
+  "application": "inkfudge",
+  "qtfb": true,
+  "supportsRotation": true
+}

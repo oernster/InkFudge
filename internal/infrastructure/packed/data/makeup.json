@@ -1,0 +1,535 @@
+{
+ "Makeup": {
+  "white-sugar": "us-white-sugar",
+  "brown-sugar": "us-brown-sugar",
+  "glucose-syrup": "us-corn-syrup-light",
+  "corn-syrup": "us-corn-syrup-light",
+  "golden-syrup": "uk-golden-syrup",
+  "treacle": "uk-black-treacle",
+  "honey": "uk-honey",
+  "maple-syrup": "us-maple-syrup",
+  "milk": "uk-whole-milk",
+  "cream": "us-single-cream",
+  "clotted-cream": "uk-clotted-cream",
+  "sour-cream": "us-sour-cream",
+  "evaporated-milk": "uk-evaporated-milk",
+  "condensed-milk": "uk-condensed-milk",
+  "milk-powder": "us-whole-milk-powder",
+  "butter": "uk-butter-salted",
+  "ghee": "uk-ghee",
+  "chocolate": "uk-dark-chocolate",
+  "baking-chocolate": "us-baking-chocolate",
+  "milk-chocolate": "uk-milk-chocolate",
+  "cocoa-butter": "uk-cocoa-butter",
+  "salt": "uk-salt",
+  "vanilla": "us-vanilla-extract",
+  "peanut": "uk-peanuts",
+  "pistachio": "uk-pistachios",
+  "icing-sugar": "us-icing-sugar",
+  "white-chocolate": "uk-white-chocolate",
+  "marshmallow": "uk-marshmallow",
+  "walnut": "uk-walnuts",
+  "pecan": "uk-pecans",
+  "almond": "uk-almonds",
+  "hazelnut": "uk-hazelnuts",
+  "cashew": "uk-cashews",
+  "macadamia": "uk-macadamias",
+  "brazil-nut": "uk-brazil-nuts",
+  "coconut": "uk-coconut-dried",
+  "raisin": "uk-raisins",
+  "cream-of-tartar": "uk-cream-of-tartar",
+  "glace-cherries": "uk-glace-cherries"
+ },
+ "Groups": [
+  {
+   "Name": "Milk and cream",
+   "Table": "CoFID 2021",
+   "Foods": [
+    "uk-whole-milk",
+    "uk-evaporated-milk",
+    "uk-condensed-milk",
+    "uk-skimmed-milk-powder",
+    "uk-whipping-cream",
+    "uk-clotted-cream"
+   ]
+  },
+  {
+   "Name": "Milk and cream",
+   "Table": "USDA SR Legacy",
+   "Foods": [
+    "us-whole-milk",
+    "us-evaporated-milk",
+    "us-condensed-milk",
+    "us-skimmed-milk-powder",
+    "us-whipping-cream"
+   ]
+  },
+  {
+   "Name": "Sugars and syrups",
+   "Table": "CoFID 2021",
+   "Foods": [
+    "uk-golden-syrup",
+    "uk-honey",
+    "uk-molasses"
+   ]
+  },
+  {
+   "Name": "Sugars and syrups",
+   "Table": "USDA SR Legacy",
+   "Foods": [
+    "us-white-sugar",
+    "us-brown-sugar",
+    "us-honey",
+    "us-molasses",
+    "us-maple-syrup"
+   ]
+  },
+  {
+   "Name": "Butter and chocolate",
+   "Table": "CoFID 2021",
+   "Foods": [
+    "uk-butter-salted",
+    "uk-ghee",
+    "uk-cocoa-butter",
+    "uk-dark-chocolate",
+    "uk-milk-chocolate",
+    "uk-white-chocolate"
+   ]
+  },
+  {
+   "Name": "Butter and chocolate",
+   "Table": "USDA SR Legacy",
+   "Foods": [
+    "us-butter-salted",
+    "us-cocoa-butter",
+    "us-dark-chocolate",
+    "us-milk-chocolate",
+    "us-white-chocolate"
+   ]
+  },
+  {
+   "Name": "Nuts",
+   "Table": "CoFID 2021",
+   "Foods": [
+    "uk-peanuts",
+    "uk-pistachios",
+    "uk-walnuts",
+    "uk-pecans",
+    "uk-almonds",
+    "uk-hazelnuts"
+   ]
+  },
+  {
+   "Name": "Nuts",
+   "Table": "USDA SR Legacy",
+   "Foods": [
+    "us-peanuts",
+    "us-pistachios",
+    "us-walnuts",
+    "us-pecans",
+    "us-almonds",
+    "us-hazelnuts"
+   ]
+  }
+ ],
+ "Used": {
+  "brown-sugar": [
+   "brown-sugar-fudge",
+   "chocolate-fudge",
+   "maple-fudge",
+   "peanut-butter-fudge",
+   "fruit-fudge",
+   "spiced-fudge",
+   "marshmallow-fudge",
+   "penuche",
+   "milk-toffee",
+   "toffee",
+   "butterscotch",
+   "pralines",
+   "divinity",
+   "sea-foam",
+   "barley-fudge"
+  ],
+  "icing-sugar": [
+   "chocolate-fudge",
+   "peanut-butter-fudge",
+   "pralines",
+   "nougat",
+   "buckeye",
+   "truffle",
+   "marshmallow",
+   "turkish-delight"
+  ],
+  "white-sugar": [
+   "vanilla-fudge",
+   "brown-sugar-fudge",
+   "chocolate-fudge",
+   "maple-fudge",
+   "coffee-fudge",
+   "peanut-butter-fudge",
+   "fruit-fudge",
+   "marbled-fudge",
+   "layered-fudge",
+   "marshmallow-fudge",
+   "tablet",
+   "peda",
+   "gulab-jamun",
+   "caramel",
+   "toffee",
+   "fondant",
+   "pralines",
+   "divinity",
+   "brittle",
+   "taffy",
+   "mint-cake",
+   "marshmallow",
+   "turkish-delight",
+   "coconut-fudge",
+   "nut-fudge",
+   "peanut-fudge",
+   "syrup-fudge",
+   "popcorn-fudge"
+  ],
+  "glucose-syrup": [
+   "vanilla-fudge",
+   "maple-fudge",
+   "marbled-fudge",
+   "caramel",
+   "divinity",
+   "maple-cream",
+   "mint-cake"
+  ],
+  "corn-syrup": [
+   "vanilla-fudge",
+   "chocolate-fudge",
+   "marbled-fudge",
+   "penuche",
+   "divinity",
+   "brittle",
+   "marshmallow",
+   "barley-fudge",
+   "popcorn-fudge"
+  ],
+  "golden-syrup": [
+   "milk-toffee",
+   "syrup-fudge"
+  ],
+  "treacle": [
+   "chocolate-fudge",
+   "fruit-fudge",
+   "caramel",
+   "toffee",
+   "taffy",
+   "raisin-fudge"
+  ],
+  "honey": [
+   "honey-fudge",
+   "fruit-fudge",
+   "caramel",
+   "taffy"
+  ],
+  "maple-syrup": [
+   "maple-fudge",
+   "pralines",
+   "divinity",
+   "maple-cream"
+  ],
+  "milk": [
+   "vanilla-fudge",
+   "brown-sugar-fudge",
+   "chocolate-fudge",
+   "maple-fudge",
+   "peanut-butter-fudge",
+   "fruit-fudge",
+   "spiced-fudge",
+   "layered-fudge",
+   "marshmallow-fudge",
+   "tablet",
+   "penuche",
+   "peda",
+   "gulab-jamun",
+   "milk-toffee",
+   "brigadeiro",
+   "caramel",
+   "coconut-ice",
+   "rocky-road",
+   "coconut-fudge",
+   "raisin-fudge",
+   "nut-fudge",
+   "caramel-fudge",
+   "peanut-fudge",
+   "syrup-fudge",
+   "sour-milk-fudge",
+   "barley-fudge"
+  ],
+  "cream": [
+   "vanilla-fudge",
+   "chocolate-fudge",
+   "maple-fudge",
+   "coffee-fudge",
+   "fruit-fudge",
+   "marbled-fudge",
+   "layered-fudge",
+   "marshmallow-fudge",
+   "penuche",
+   "caramel",
+   "toffee",
+   "fondant",
+   "pralines",
+   "opera-cream",
+   "maple-cream",
+   "truffle",
+   "coconut-fudge"
+  ],
+  "condensed-milk": [
+   "vanilla-fudge",
+   "brown-sugar-fudge",
+   "chocolate-fudge",
+   "milk-toffee",
+   "brigadeiro",
+   "caramel"
+  ],
+  "evaporated-milk": [
+   "vanilla-fudge",
+   "chocolate-fudge"
+  ],
+  "butter": [
+   "vanilla-fudge",
+   "brown-sugar-fudge",
+   "chocolate-fudge",
+   "maple-fudge",
+   "coffee-fudge",
+   "peanut-butter-fudge",
+   "fruit-fudge",
+   "spiced-fudge",
+   "marbled-fudge",
+   "layered-fudge",
+   "marshmallow-fudge",
+   "tablet",
+   "penuche",
+   "gulab-jamun",
+   "milk-toffee",
+   "brigadeiro",
+   "caramel",
+   "toffee",
+   "butterscotch",
+   "pralines",
+   "coconut-ice",
+   "brittle",
+   "taffy",
+   "buckeye",
+   "rocky-road",
+   "truffle",
+   "coconut-fudge",
+   "raisin-fudge",
+   "nut-fudge",
+   "caramel-fudge",
+   "peanut-fudge",
+   "sour-milk-fudge",
+   "barley-fudge"
+  ],
+  "ghee": [
+   "barfi",
+   "kaju-katli",
+   "peda",
+   "mysore-pak"
+  ],
+  "chocolate": [
+   "vanilla-fudge",
+   "brown-sugar-fudge",
+   "chocolate-fudge",
+   "fruit-fudge",
+   "marbled-fudge",
+   "layered-fudge",
+   "marshmallow-fudge",
+   "penuche",
+   "brigadeiro",
+   "caramel",
+   "fondant",
+   "pralines",
+   "divinity",
+   "nougat",
+   "buckeye",
+   "rocky-road",
+   "truffle",
+   "raisin-fudge",
+   "peanut-fudge",
+   "sour-milk-fudge"
+  ],
+  "salt": [
+   "chocolate-fudge",
+   "coffee-fudge",
+   "layered-fudge",
+   "penuche",
+   "milk-toffee",
+   "caramel",
+   "divinity",
+   "sea-foam",
+   "brittle",
+   "taffy",
+   "marshmallow",
+   "popcorn-fudge"
+  ],
+  "vanilla": [
+   "vanilla-fudge",
+   "brown-sugar-fudge",
+   "chocolate-fudge",
+   "maple-fudge",
+   "honey-fudge",
+   "peanut-butter-fudge",
+   "fruit-fudge",
+   "spiced-fudge",
+   "marbled-fudge",
+   "layered-fudge",
+   "tablet",
+   "penuche",
+   "milk-toffee",
+   "caramel",
+   "toffee",
+   "pralines",
+   "opera-cream",
+   "divinity",
+   "sea-foam",
+   "coconut-ice",
+   "brittle",
+   "buckeye",
+   "rocky-road",
+   "marshmallow",
+   "raisin-fudge",
+   "nut-fudge",
+   "caramel-fudge",
+   "peanut-fudge",
+   "syrup-fudge",
+   "barley-fudge"
+  ],
+  "coffee": [
+   "coffee-fudge",
+   "fondant",
+   "barley-fudge"
+  ],
+  "peanut": [
+   "brown-sugar-fudge",
+   "peanut-butter-fudge",
+   "brittle",
+   "buckeye",
+   "peanut-fudge"
+  ],
+  "walnut": [
+   "chocolate-fudge",
+   "maple-fudge",
+   "fruit-fudge",
+   "marshmallow-fudge",
+   "penuche",
+   "divinity",
+   "rocky-road",
+   "coconut-fudge",
+   "nut-fudge",
+   "syrup-fudge",
+   "sour-milk-fudge"
+  ],
+  "pecan": [
+   "vanilla-fudge",
+   "penuche",
+   "pralines",
+   "raisin-fudge",
+   "nut-fudge"
+  ],
+  "almond": [
+   "tablet",
+   "toffee",
+   "pralines",
+   "nougat",
+   "turkish-delight",
+   "nut-fudge"
+  ],
+  "cashew": [
+   "kaju-katli"
+  ],
+  "coconut": [
+   "tablet",
+   "penuche",
+   "barfi",
+   "coconut-ice",
+   "rocky-road",
+   "turkish-delight",
+   "coconut-fudge"
+  ],
+  "raisin": [
+   "fruit-fudge",
+   "divinity",
+   "raisin-fudge"
+  ],
+  "marshmallow-creme": [
+   "vanilla-fudge",
+   "chocolate-fudge",
+   "fruit-fudge"
+  ],
+  "marshmallow": [
+   "vanilla-fudge",
+   "chocolate-fudge",
+   "fruit-fudge",
+   "marshmallow-fudge",
+   "rocky-road",
+   "coconut-fudge"
+  ],
+  "cream-of-tartar": [
+   "chocolate-fudge",
+   "maple-fudge",
+   "fruit-fudge",
+   "marshmallow-fudge",
+   "penuche",
+   "toffee",
+   "fondant",
+   "opera-cream",
+   "taffy",
+   "turkish-delight",
+   "coconut-fudge",
+   "peanut-fudge"
+  ],
+  "bicarbonate": [
+   "chocolate-fudge",
+   "penuche",
+   "brittle",
+   "taffy"
+  ],
+  "peppermint": [
+   "mint-cake"
+  ],
+  "cinnamon": [
+   "spiced-fudge",
+   "tablet"
+  ],
+  "ginger": [
+   "fruit-fudge",
+   "tablet"
+  ],
+  "cardamom": [
+   "barfi",
+   "peda",
+   "mysore-pak",
+   "gulab-jamun"
+  ],
+  "rum": [
+   "truffle"
+  ],
+  "sour-cream": [
+   "fruit-fudge"
+  ],
+  "zest": [
+   "tablet",
+   "barley-fudge",
+   "popcorn-fudge"
+  ]
+ },
+ "Danger": {
+  "Sentences": [
+   "Making candy can be hazardous due to the use of boiled sugar and melted chocolate."
+  ],
+  "From": {
+   "Name": "Wikipedia: Candy making",
+   "Address": "https://en.wikipedia.org/w/index.php?oldid=1386792340",
+   "Licence": "CC BY-SA 4.0",
+   "Revision": 1386792340
+  }
+ }
+}

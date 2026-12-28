@@ -1,0 +1,853 @@
+[
+ {
+  "ID": "nearchus",
+  "Name": "Nearchus",
+  "Under": "Admiral of Alexander the Great",
+  "Life": "about 360 to 300 BC",
+  "Year": -360,
+  "Asides": [
+   {
+    "Label": "In the article History of sugar",
+    "Words": {
+     "Sentences": [
+      "He had learned of sugar in 325 BC through his participation in the campaign of India led by Alexander (Arrian, Anabasis)."
+     ],
+     "From": {
+      "Name": "Wikipedia: History of sugar",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1390659939",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1390659939
+     }
+    }
+   }
+  ],
+  "Moments": [
+   "a-greek-admiral-learns-of-sugar"
+  ]
+ },
+ {
+  "ID": "drax",
+  "Name": "James Drax",
+  "Under": "Planter and slave owner in Barbados",
+  "Life": "about 1609 to about 1662",
+  "Year": 1609,
+  "Words": [
+   {
+    "Sentences": [
+     "Born in Stoneleigh, Warwickshire, Drax migrated to the English colony of Barbados and acquired ownership of several sugar plantations and slaves.",
+     "Drax was not the first to cultivate sugar as a business in Barbados, that honor would belong to Colonel James Holdip.",
+     "Although there were enslaved Africans in Barbados before that time, it was only after 1640, and frequently in tandem with the cultivation of sugar, that slaves began to supplant indentured servitude as the main workforce.",
+     "Just as Drax was getting involved in sugar, he acquired 22 enslaved Africans in early 1642, at a time when nobody else had even a handful of slaves.",
+     "By the early 1650s, his plantation, Drax Hall Estate was worked by some 200 enslaved Africans."
+    ],
+    "From": {
+     "Name": "Wikipedia: James Drax",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1363469660",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1363469660
+    }
+   }
+  ],
+  "Moments": [
+   "drax-buys-a-mill-in-dutch-brazil"
+  ]
+ },
+ {
+  "ID": "marggraf",
+  "Name": "Andreas Sigismund Marggraf",
+  "Under": "Chemist who found sugar in beet",
+  "Life": "3 March 1709 to 7 August 1782",
+  "Year": 1709,
+  "Words": [
+   {
+    "Sentences": [
+     "In 1747, Marggraf announced his discovery of sugar in beets and devised a method using alcohol to extract it.",
+     "Marggraf came in contact with the pharmaceutical and medical business early and started studying at the medical school in 1725.",
+     "In 1774 he had a stroke, and continued working at the laboratories of the Akademie until his retirement in 1781."
+    ],
+    "From": {
+     "Name": "Wikipedia: Andreas Sigismund Marggraf",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1376194222",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1376194222
+    }
+   }
+  ],
+  "Moments": [
+   "marggraf-finds-sugar-in-beet"
+  ],
+  "Photographs": [
+   "andreas-sigismund-marggaf"
+  ]
+ },
+ {
+  "ID": "achard",
+  "Name": "Franz Karl Achard",
+  "Under": "Chemist who opened the first beet sugar factory",
+  "Life": "28 April 1753 to 20 April 1821",
+  "Year": 1753,
+  "Words": [
+   {
+    "Sentences": [
+     "Achard revived the discovery by Marggraf in 1747 that sugar beets contained sugar, and devised a process to produce sugar from sugar beets.",
+     "Beginning in 1789, he planted various sugar-bearing plants on his manor in Kaulsdorf near Berlin.",
+     "In 1801, with the support of King Friedrich Wilhelm III, he opened the first sugar beet refinery at Gut Kunern near Steinau Silesia, Prussia.",
+     "In 1807 Achard's plant was burned down during the Napoleonic Wars and in 1810 it was rebuilt on a small scale."
+    ],
+    "From": {
+     "Name": "Wikipedia: Franz Karl Achard",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1371995202",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1371995202
+    }
+   }
+  ],
+  "Moments": [
+   "achard-grows-beet-for-sugar",
+   "the-first-beet-sugar-factory"
+  ],
+  "Photographs": [
+   "achard-franz-karl"
+  ]
+ },
+ {
+  "ID": "delessert",
+  "Name": "Benjamin Delessert",
+  "Under": "Banker and beet sugar maker",
+  "Life": "14 February 1773 to 1 March 1847",
+  "Year": 1773,
+  "Words": [
+   {
+    "Sentences": [
+     "An entrepreneur, he started many commercial enterprises, founding the first cotton factory at Passy in 1801, and a sugar factory in 1802 where Jean-Baptiste Quéruel developed the industrial manufacture of sugar from sugar beet, and for which he was created a baron of the Empire.",
+     "Napoleon himself visited the refinery in 1812 and Delessert was made a Légion d'honneur."
+    ],
+    "From": {
+     "Name": "Wikipedia: Benjamin Delessert",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391322151",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391322151
+    }
+   }
+  ],
+  "Moments": [
+   "napoleon-visits-a-beet-refinery"
+  ],
+  "Photographs": [
+   "benjamin-delessert-1773-1847"
+  ]
+ },
+ {
+  "ID": "kirchhoff",
+  "Name": "Gottlieb Kirchhoff",
+  "Under": "Chemist who made sugar from starch",
+  "Life": "19 February 1764 to 14 February 1833",
+  "Year": 1764,
+  "Asides": [
+   {
+    "Label": "In the article Gottlieb Kirchhoff",
+    "Words": {
+     "Sentences": [
+      "In 1811, he became the first person to convert starch into a sugar (corn syrup), by heating it with sulfuric acid in acid-catalyzed reaction."
+     ],
+     "From": {
+      "Name": "Wikipedia: Gottlieb Kirchhoff",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1324708002",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1324708002
+     }
+    }
+   }
+  ],
+  "Moments": [
+   "sugar-from-starch"
+  ]
+ },
+ {
+  "ID": "howard",
+  "Name": "Edward Charles Howard",
+  "Under": "Chemist of the vacuum pan",
+  "Life": "28 May 1774 to 28 September 1816",
+  "Year": 1774,
+  "Words": [
+   {
+    "Sentences": [
+     "In January 1799 he was elected a Fellow of the Royal Society and in 1800 awarded their Copley medal for his work on mercury.",
+     "In 1813 he invented a method of refining sugar which involved boiling the cane juice not in an open kettle, but in a closed vessel heated by steam and held under partial vacuum."
+    ],
+    "From": {
+     "Name": "Wikipedia: Edward Charles Howard",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1335949902",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1335949902
+    }
+   }
+  ],
+  "Moments": [
+   "howards-vacuum-pan"
+  ],
+  "Photographs": [
+   "edward-charles-howard"
+  ]
+ },
+ {
+  "ID": "rillieux",
+  "Name": "Norbert Rillieux",
+  "Under": "Engineer of the multiple-effect evaporator",
+  "Life": "1806 to 8 October 1894",
+  "Year": 1806,
+  "Words": [
+   {
+    "Sentences": [
+     "Norbert Rillieux was born into a prominent Creole family in New Orleans, Louisiana.",
+     "In spite of the failure of the collaboration, Norbert Rillieux remained focused on improving the sugar refining process, developing his machine between 1834 and 1843, when he patented it.",
+     "In Paris, Rillieux became interested in Egyptology and hieroglyphics, which he studied with the family of Jean-François Champollion.",
+     "Norbert Rillieux died on October 8, 1894, aged 88."
+    ],
+    "From": {
+     "Name": "Wikipedia: Norbert Rillieux",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390650665",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390650665
+    }
+   }
+  ],
+  "Moments": [
+   "rillieux-uses-the-steam-again",
+   "a-better-pan-from-rillieux"
+  ]
+ },
+ {
+  "ID": "rad",
+  "Name": "Jakob Christof Rad",
+  "Under": "Sugar factory director who pressed cubes",
+  "Life": "25 March 1799 to 1871",
+  "Year": 1799,
+  "Words": [
+   {
+    "Sentences": [
+     "Rad was born on 25 March 1799 in Rheinfelden, Switzerland.",
+     "The factory set up in Dačice went into bankruptcy, Rad returned to Vienna in 1846, production stopped, the invention was forgotten."
+    ],
+    "From": {
+     "Name": "Wikipedia: Jakob Christof Rad",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1379222933",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1379222933
+    }
+   }
+  ],
+  "Moments": [
+   "a-machine-for-cube-sugar"
+  ],
+  "Photographs": [
+   "jakub-krystof-rad-a-juliana-radova"
+  ]
+ },
+ {
+  "ID": "fox",
+  "Name": "William Fox",
+  "Under": "Pamphleteer against slave sugar",
+  "Life": "dates not known",
+  "Words": [
+   {
+    "Sentences": [
+     "William Fox was a radical abolitionist pamphleteer in late 18th-century Britain.",
+     "Between 1773 and 1794 he ran a bookshop at 128 Holborn Hill in London; from 1782 he was in a business arrangement with the Particular Baptist Martha Gurney, who printed and sold his and others' pamphlets.",
+     "In his 1794 A Defence of the Decree of the National Convention of France, for Emancipating the Slaves in the West-Indies, Fox defended the decision of the National Convention of France, in the wake of the Haitian Revolution, to emancipate enslaved Africans in the Caribbean."
+    ],
+    "From": {
+     "Name": "Wikipedia: William Fox (pamphleteer)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1308056777",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1308056777
+    }
+   }
+  ],
+  "Moments": [
+   "do-not-buy-slave-sugar"
+  ]
+ },
+ {
+  "ID": "heyrick",
+  "Name": "Elizabeth Heyrick",
+  "Under": "Campaigner against slave sugar",
+  "Life": "4 December 1769 to 18 October 1831",
+  "Year": 1769,
+  "Words": [
+   {
+    "Sentences": [
+     "Heyrick was born Elizabeth Coltman in St Nicholas Street, Leicester, on 4 December 1769, the elder daughter and second of five children of John Coltman, a worsted manufacturer, and Elizabeth Cartwright.",
+     "With her friend Susanna Watts, she canvassed large areas of Leicester in 1824 in support of a boycott of sugar produced by enslaved labour in the British West Indies.",
+     "By June 1825 almost a quarter of Leicester's population had stopped using West Indian sugar."
+    ],
+    "From": {
+     "Name": "Wikipedia: Elizabeth Heyrick",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1379081593",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1379081593
+    }
+   }
+  ],
+  "Moments": [
+   "leicester-gives-up-slave-sugar"
+  ]
+ },
+ {
+  "ID": "toussaint",
+  "Name": "Toussaint Louverture",
+  "Under": "Leader of the Haitian Revolution",
+  "Life": "died 7 April 1803",
+  "Year": 1803,
+  "Words": [
+   {
+    "Sentences": [
+     "As a revolutionary leader, Louverture displayed military and political acumen that helped transform the fledgling slave rebellion into a revolutionary movement.",
+     "Along with Jean-Jacques Dessalines, Louverture is now known as one of the \"Fathers of Haiti\" and a figure of Haitian mythology, where he was praised as a founder of the black nation.",
+     "Toussaint Louverture was born as a slave in the French colony of Saint-Domingue, now known as Haiti."
+    ],
+    "From": {
+     "Name": "Wikipedia: Toussaint Louverture",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393185845",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393185845
+    }
+   }
+  ],
+  "Moments": [
+   "uprising-in-saint-domingue"
+  ],
+  "Photographs": [
+   "toussaint-louverture-girardin"
+  ]
+ },
+ {
+  "ID": "mary-prince",
+  "Name": "Mary Prince",
+  "Under": "Writer of her own life in slavery",
+  "Life": "about 1 October 1788 to after 1833",
+  "Year": 1788,
+  "Words": [
+   {
+    "Sentences": [
+     "Strickland wrote down her slave narrative which was published as The History of Mary Prince in 1831, the first account of the life of a Black enslaved woman to be published in the United Kingdom."
+    ],
+    "From": {
+     "Name": "Wikipedia: Mary Prince",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388362631",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388362631
+    }
+   }
+  ],
+  "Moments": [
+   "mary-prince-tells-her-story"
+  ]
+ },
+ {
+  "ID": "appert",
+  "Name": "Nicolas Appert",
+  "Under": "Confectioner who kept food in sealed jars",
+  "Life": "17 November 1749 to 1 June 1841",
+  "Year": 1749,
+  "Words": [
+   {
+    "Sentences": [
+     "Appert was a confectioner and chef in Paris from 1784 to 1795.",
+     "In 1810 the Bureau of Arts and Manufactures of the Ministry of the Interior gave Appert an ex gratia payment of 12,000 francs on condition that he make his process public.",
+     "Despite a pension of 1,200 francs a year from the government beginning that year, he died in poverty in 1841 and was buried in a pauper's grave."
+    ],
+    "From": {
+     "Name": "Wikipedia: Nicolas Appert",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393694172",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393694172
+    }
+   },
+   {
+    "Sentences": [
+     "Nicolas Appert condensed milk in France in 1820 and in 1835, English civil engineer William Newton added sugar as an additional measure of preservation."
+    ],
+    "From": {
+     "Name": "Wikipedia: Condensed milk",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1389177368",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1389177368
+    }
+   }
+  ],
+  "Moments": [
+   "appert-condenses-milk"
+  ],
+  "Photographs": [
+   "appert-nicolas"
+  ]
+ },
+ {
+  "ID": "borden",
+  "Name": "Gail Borden",
+  "Under": "Maker of condensed milk",
+  "Life": "9 November 1801 to 11 January 1874",
+  "Year": 1801,
+  "Words": [
+   {
+    "Sentences": [
+     "In 1853, Borden invented a process to make sweetened condensed milk.",
+     "In 1856, after three years of refining his model, Borden received the patent for his process of condensing milk by vacuum.",
+     "The outbreak of the Civil War in 1861 soon after created a large demand for condensed milk from the Union Army.",
+     "In the 1850 federal census, Borden owned five enslaved people, two adult men, two boys and an infant girl.",
+     "Borden died on January 11, 1874, in Borden in Colorado County, Texas."
+    ],
+    "From": {
+     "Name": "Wikipedia: Gail Borden",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1393588011",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1393588011
+    }
+   }
+  ],
+  "Moments": [
+   "bordens-patent-for-condensed-milk",
+   "condensed-milk-goes-to-war"
+  ],
+  "Photographs": [
+   "gail-borden"
+  ],
+  "See": [
+   "ingredient/condensed-milk"
+  ]
+ },
+ {
+  "ID": "page",
+  "Name": "George Ham Page",
+  "Under": "Founder of the Swiss milk company",
+  "Life": "16 May 1836 to 20 April 1899",
+  "Year": 1836,
+  "Words": [
+   {
+    "Sentences": [
+     "George Ham Page colloquially General Page (May 16, 1836 - April 20, 1899) was an American industrialist who co-founded the Anglo-Swiss Condensed Milk Company in 1866, a predecessor of Nestlé.",
+     "Page was born May 16, 1836, in Palmyra Township in Dixon, Illinois to John Ham and Julia Page (née Fellows).",
+     "In 1866, Page and his younger brother Charles formed the Anglo-Swiss Condensed Milk Company in Cham, Switzerland."
+    ],
+    "From": {
+     "Name": "Wikipedia: George Ham Page",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390023511",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390023511
+    }
+   }
+  ],
+  "Moments": [
+   "swiss-milk"
+  ]
+ },
+ {
+  "ID": "meyenberg",
+  "Name": "John Baptist Meyenberg",
+  "Under": "Maker of milk kept without sugar",
+  "Life": "1847 to 1914",
+  "Year": 1847,
+  "Words": [
+   {
+    "Sentences": [
+     "From 1866 through 1883, Meyenberg experimented with preservation of milk without the use of sugar.",
+     "On 25 November 1884, U.S. Patents 308,421 (Apparatus for Preserving Milk) and 308,422 (Process for Preserving Milk) were issued to Meyenberg."
+    ],
+    "From": {
+     "Name": "Wikipedia: Pet, Inc.",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1392473719",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1392473719
+    }
+   }
+  ],
+  "Moments": [
+   "milk-kept-without-sugar"
+  ]
+ },
+ {
+  "ID": "tate",
+  "Name": "Henry Tate",
+  "Under": "Sugar refiner",
+  "Life": "11 March 1819 to 5 December 1899",
+  "Year": 1819,
+  "Words": [
+   {
+    "Sentences": [
+     "Henry Tate (Tate & Lyle) acquired from Langen exclusive rights for producing the cubes in Britain (on 13 March 1875) and started the first large-scale manufacturing of sugar cubes."
+    ],
+    "From": {
+     "Name": "Wikipedia: Sugar cube",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1387760387",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1387760387
+    }
+   }
+  ],
+  "Moments": [
+   "tate-buys-the-right-to-make-cubes",
+   "tate-joins-lyle"
+  ]
+ },
+ {
+  "ID": "lyle",
+  "Name": "Abram Lyle",
+  "Under": "Sugar refiner",
+  "Life": "14 December 1820 to 30 April 1891",
+  "Year": 1820,
+  "Words": [
+   {
+    "Sentences": [
+     "The area was heavily involved in the sugar trade with the West Indies, and his business included transporting sugar.",
+     "Together with his three sons he bought two wharves at Plaistow in East London in 1881 to construct a refinery for producing golden syrup."
+    ],
+    "From": {
+     "Name": "Wikipedia: Abram Lyle",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1370078668",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1370078668
+    }
+   }
+  ],
+  "Moments": [
+   "golden-syrup",
+   "tate-joins-lyle"
+  ]
+ },
+ {
+  "ID": "eastick",
+  "Name": "Charles Eastick",
+  "Under": "Chemist of golden syrup",
+  "Life": "29 August 1860 to 8 October 1947",
+  "Year": 1860,
+  "Words": [
+   {
+    "Sentences": [
+     "Charles Eastick was born in the seaport of Great Yarmouth and was the fourth son of Zechariah and Sarah Eastick.",
+     "Under the leadership of his elder brother John Joseph the two brothers formulated the special methods of making brewers' saccharum, inverted sugar and golden syrup.",
+     "During the Great War Charles assumed a national role, being responsible for administering the UK wartime sugar rationing quotas, for which he was awarded an MBE in the 1918 Birthday Honours."
+    ],
+    "From": {
+     "Name": "Wikipedia: Charles Eastick",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1279965065",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1279965065
+    }
+   },
+   {
+    "Sentences": [
+     "Golden syrup was first formulated by the chemists Charles Eastick and his brother John Joseph Eastick at the Abram Lyle & Sons (now part of Tate & Lyle) refinery in Plaistow, Newham, London; their product was first canned and sold in 1885."
+    ],
+    "From": {
+     "Name": "Wikipedia: Golden syrup",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1384596439",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1384596439
+    }
+   }
+  ],
+  "Moments": [
+   "golden-syrup"
+  ]
+ },
+ {
+  "ID": "baillie",
+  "Name": "Lady Grizel Baillie",
+  "Under": "Songwriter whose accounts name taiblet",
+  "Life": "25 December 1665 to 6 December 1746",
+  "Year": 1665,
+  "Words": [
+   {
+    "Sentences": [
+     "According to The Scots Kitchen by F. Marian McNeill, tablet is noted in The Household Book of Lady Grisell Baillie in the early 18th century."
+    ],
+    "From": {
+     "Name": "Wikipedia: Tablet (confectionery)",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1372847608",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1372847608
+    }
+   }
+  ],
+  "Moments": [
+   "taiblet-for-the-bairns"
+  ],
+  "Photographs": [
+   "lady-grisell-baillie"
+  ]
+ },
+ {
+  "ID": "frazer",
+  "Name": "Mrs Frazer",
+  "Under": "Cookery teacher of Edinburgh",
+  "Life": "dates not known",
+  "Facts": [
+   {
+    "Name": "Wrote",
+    "Value": "The Practice of Cookery, Edinburgh",
+    "Note": "",
+    "From": {
+     "Name": "Mrs Frazer, The Practice of Cookery, Edinburgh",
+     "Address": "https://archive.org/details/b28755388/page/n233",
+     "Licence": "Public domain"
+    }
+   }
+  ],
+  "Moments": [
+   "a-printed-recipe-for-tablet"
+  ],
+  "See": [
+   "recipe/frazer-cinnamon-tablet",
+   "page/tablet"
+  ]
+ },
+ {
+  "ID": "johnstone",
+  "Name": "Christian Isobel Johnstone",
+  "Under": "Writer of the Meg Dods cook book",
+  "Life": "1781 to 26 August 1857",
+  "Year": 1781,
+  "Asides": [
+   {
+    "Label": "In the article Christian Isobel Johnstone",
+    "Words": {
+     "Sentences": [
+      "She was a significant early feminist and an advocate of other liberal causes in her era."
+     ],
+     "From": {
+      "Name": "Wikipedia: Christian Isobel Johnstone",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1376153501",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1376153501
+     }
+    }
+   },
+   {
+    "Label": "In the article Christian Isobel Johnstone",
+    "Words": {
+     "Sentences": [
+      "She wrote anonymously, and under the pseudonym Margaret Dods."
+     ],
+     "From": {
+      "Name": "Wikipedia: Christian Isobel Johnstone",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1376153501",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1376153501
+     }
+    }
+   },
+   {
+    "Label": "In the article Christian Isobel Johnstone",
+    "Words": {
+     "Sentences": [
+      "She died on 26 August 1857."
+     ],
+     "From": {
+      "Name": "Wikipedia: Christian Isobel Johnstone",
+      "Address": "https://en.wikipedia.org/w/index.php?oldid=1376153501",
+      "Licence": "CC BY-SA 4.0",
+      "Revision": 1376153501
+     }
+    }
+   }
+  ],
+  "Moments": [
+   "tablet-in-meg-dods"
+  ],
+  "See": [
+   "recipe/dods-tablet",
+   "page/tablet"
+  ]
+ },
+ {
+  "ID": "parloa",
+  "Name": "Maria Parloa",
+  "Under": "Cookery teacher and writer",
+  "Life": "25 September 1843 to 21 August 1909",
+  "Year": 1843,
+  "Words": [
+   {
+    "Sentences": [
+     "Miss Parloa's School of Cooking opened in October, 1877, at 174 Tremont Street, Boston."
+    ],
+    "From": {
+     "Name": "Wikipedia: Maria Parloa",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1371367584",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1371367584
+    }
+   }
+  ],
+  "Moments": [
+   "three-colleges-three-fudges"
+  ],
+  "Photographs": [
+   "maria-parloa-1880-cropped"
+  ],
+  "See": [
+   "page/college"
+  ]
+ },
+ {
+  "ID": "rorer",
+  "Name": "Sarah Tyson Rorer",
+  "Under": "Cookery teacher and writer",
+  "Life": "18 October 1849 to 27 December 1937",
+  "Year": 1849,
+  "Words": [
+   {
+    "Sentences": [
+     "Sarah wrote and published 32 cookbooks under the pen name Sarah Tyson Heston Rorer."
+    ],
+    "From": {
+     "Name": "Wikipedia: Sarah Tyson Rorer",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1383325486",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1383325486
+    }
+   }
+  ],
+  "Photographs": [
+   "sarah-tyson-rorer-1898"
+  ],
+  "See": [
+   "page/first"
+  ]
+ },
+ {
+  "ID": "farmer",
+  "Name": "Fannie Farmer",
+  "Under": "Cookery teacher and writer",
+  "Life": "23 March 1857 to 16 January 1915",
+  "Year": 1857,
+  "Words": [
+   {
+    "Sentences": [
+     "At the age of 30 she enrolled in the Boston Cooking School at the suggestion of Mrs. Charles Shaw.",
+     "Fannie published her best-known work, The Boston Cooking-School Cook Book, in 1896."
+    ],
+    "From": {
+     "Name": "Wikipedia: Fannie Farmer",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1388051938",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1388051938
+    }
+   }
+  ],
+  "Moments": [
+   "fannie-farmer-has-no-fudge-yet"
+  ],
+  "Photographs": [
+   "fannie-farmer-circa-1900-bpl"
+  ],
+  "See": [
+   "page/first",
+   "page/stages"
+  ]
+ },
+ {
+  "ID": "hartridge",
+  "Name": "Emelyn Battersby Hartridge",
+  "Under": "Student whose letter names fudge",
+  "Life": "dates not known",
+  "Words": [
+   {
+    "Sentences": [
+     "In a letter written by Emelyn Battersby Hartridge, a student at Vassar College, she recounts the purchase of a box of fudge, which was sold for 40 cents a pound in 1886 in Baltimore, Maryland."
+    ],
+    "From": {
+     "Name": "Wikipedia: Fudge",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1390210437",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1390210437
+    }
+   }
+  ],
+  "Moments": [
+   "a-box-of-fudge-in-baltimore"
+  ],
+  "See": [
+   "page/first"
+  ]
+ },
+ {
+  "ID": "query",
+  "Name": "Archibald Query",
+  "Under": "Maker of marshmallow creme",
+  "Life": "dates not known",
+  "Words": [
+   {
+    "Sentences": [
+     "Around the beginning of the 20th century, Somerville, Massachusetts, resident and inventor of the product Archibald Query started selling his version door-to-door."
+    ],
+    "From": {
+     "Name": "Wikipedia: Marshmallow creme",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1382046325",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1382046325
+    }
+   }
+  ],
+  "Moments": [
+   "marshmallow-fluff-on-the-shelf"
+  ],
+  "See": [
+   "ingredient/marshmallow-creme"
+  ]
+ },
+ {
+  "ID": "ferguson",
+  "Name": "Alexander Ferguson",
+  "Under": "Maker of Edinburgh rock",
+  "Life": "born 1798",
+  "Year": 1798,
+  "Words": [
+   {
+    "Sentences": [
+     "Edinburgh rock was first made in the 19th century by a man named Alexander Ferguson, who became known as 'Sweetie Sandy'.",
+     "Ferguson was born in Doune, Perthshire in 1798."
+    ],
+    "From": {
+     "Name": "Wikipedia: Edinburgh rock",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1380188422",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1380188422
+    }
+   }
+  ],
+  "Moments": [
+   "edinburgh-rock"
+  ],
+  "See": [
+   "sweet/edinburgh-rock"
+  ]
+ },
+ {
+  "ID": "mackintosh",
+  "Name": "John and Violet Mackintosh",
+  "Under": "Toffee makers of Halifax",
+  "Life": "John 1868 to 1920",
+  "Year": 1868,
+  "Words": [
+   {
+    "Sentences": [
+     "The toffee's success enabled Mackintosh to expand the business beyond Halifax by 1894.",
+     "By 1896, Mackintosh was calling himself the \"Toffee King\" and his product \"The King of All the Toffees\"."
+    ],
+    "From": {
+     "Name": "Wikipedia: Mackintosh's",
+     "Address": "https://en.wikipedia.org/w/index.php?oldid=1391355365",
+     "Licence": "CC BY-SA 4.0",
+     "Revision": 1391355365
+    }
+   }
+  ],
+  "Moments": [
+   "the-toffee-king"
+  ],
+  "Photographs": [
+   "john-and-violet-mackintosh"
+  ]
+ }
+]

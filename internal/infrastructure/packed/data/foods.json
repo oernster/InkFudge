@@ -1,0 +1,947 @@
+[
+ {
+  "ID": "uk-white-sugar",
+  "Name": "White sugar",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 105.0,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 0.0
+  }
+ },
+ {
+  "ID": "us-white-sugar",
+  "Name": "White sugar",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 99.8,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 0.02
+  }
+ },
+ {
+  "ID": "uk-icing-sugar",
+  "Name": "Icing sugar",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 103.8,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 0.0
+  }
+ },
+ {
+  "ID": "us-icing-sugar",
+  "Name": "Icing sugar",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 97.81,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 0.23
+  }
+ },
+ {
+  "ID": "uk-brown-sugar",
+  "Name": "Brown sugar",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 101.3,
+   "fat": 0.0,
+   "protein": 0.1,
+   "water": 0.0
+  }
+ },
+ {
+  "ID": "us-brown-sugar",
+  "Name": "Brown sugar",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 97.02,
+   "fat": 0.0,
+   "protein": 0.12,
+   "water": 1.34
+  }
+ },
+ {
+  "ID": "uk-demerara",
+  "Name": "Demerara",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 104.5,
+   "fat": 0.0,
+   "protein": 0.5,
+   "water": 0.0
+  }
+ },
+ {
+  "ID": "us-maple-sugar",
+  "Name": "Maple sugar",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 84.87,
+   "fat": 0.2,
+   "protein": 0.1,
+   "water": 8.0
+  }
+ },
+ {
+  "ID": "uk-golden-syrup",
+  "Name": "Golden syrup",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 79.0,
+   "fat": 0.0,
+   "protein": 0.3,
+   "water": 20.0
+  }
+ },
+ {
+  "ID": "us-corn-syrup-light",
+  "Name": "Corn syrup, light",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 76.77,
+   "fat": 0.2,
+   "protein": 0.0,
+   "water": 22.81
+  }
+ },
+ {
+  "ID": "uk-corn-syrup-dark",
+  "Name": "Corn syrup, dark",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 28.1,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 22.8
+  }
+ },
+ {
+  "ID": "us-corn-syrup-dark",
+  "Name": "Corn syrup, dark",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 77.59,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 22.01
+  }
+ },
+ {
+  "ID": "us-high-fructose-syrup",
+  "Name": "Fructose syrup",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 75.65,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 24.0
+  }
+ },
+ {
+  "ID": "uk-black-treacle",
+  "Name": "Black treacle",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 66.8,
+   "fat": 0.0,
+   "protein": 1.2,
+   "water": 28.5
+  }
+ },
+ {
+  "ID": "uk-molasses",
+  "Name": "Molasses",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 59.4,
+   "fat": 0.1,
+   "protein": 0.0,
+   "water": 25.9
+  }
+ },
+ {
+  "ID": "us-molasses",
+  "Name": "Molasses",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 74.72,
+   "fat": 0.1,
+   "protein": 0.0,
+   "water": 21.87
+  }
+ },
+ {
+  "ID": "uk-honey",
+  "Name": "Honey",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 76.4,
+   "fat": 0.0,
+   "protein": 0.4,
+   "water": 17.5
+  }
+ },
+ {
+  "ID": "us-honey",
+  "Name": "Honey",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 82.12,
+   "fat": 0.0,
+   "protein": 0.3,
+   "water": 17.1
+  }
+ },
+ {
+  "ID": "us-maple-syrup",
+  "Name": "Maple syrup",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 60.46,
+   "fat": 0.06,
+   "protein": 0.04,
+   "water": 32.39
+  }
+ },
+ {
+  "ID": "uk-whole-milk",
+  "Name": "Whole milk",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 4.6,
+   "fat": 3.6,
+   "protein": 3.4,
+   "water": 87.6
+  }
+ },
+ {
+  "ID": "us-whole-milk",
+  "Name": "Whole milk",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 5.05,
+   "fat": 3.25,
+   "protein": 3.15,
+   "water": 88.13
+  }
+ },
+ {
+  "ID": "uk-skimmed-milk-powder",
+  "Name": "Dry skim milk",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 52.9,
+   "fat": 0.6,
+   "protein": 36.1,
+   "water": 3.0
+  }
+ },
+ {
+  "ID": "us-skimmed-milk-powder",
+  "Name": "Dry skim milk",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 51.98,
+   "fat": 0.77,
+   "protein": 36.16,
+   "water": 3.16
+  }
+ },
+ {
+  "ID": "us-whole-milk-powder",
+  "Name": "Dry whole milk",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 38.42,
+   "fat": 26.71,
+   "protein": 26.32,
+   "water": 2.47
+  }
+ },
+ {
+  "ID": "uk-evaporated-milk",
+  "Name": "Evaporated milk",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 12.7,
+   "fat": 9.4,
+   "protein": 8.4,
+   "water": 69.1
+  }
+ },
+ {
+  "ID": "us-evaporated-milk",
+  "Name": "Evaporated milk",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 10.04,
+   "fat": 7.56,
+   "protein": 6.81,
+   "water": 74.04
+  }
+ },
+ {
+  "ID": "uk-condensed-milk",
+  "Name": "Condensed milk",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 55.5,
+   "fat": 8.0,
+   "protein": 7.4,
+   "water": 29.1
+  }
+ },
+ {
+  "ID": "us-condensed-milk",
+  "Name": "Condensed milk",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 54.4,
+   "fat": 8.7,
+   "protein": 7.91,
+   "water": 27.16
+  }
+ },
+ {
+  "ID": "uk-single-cream",
+  "Name": "Single cream",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 2.2,
+   "fat": 19.1,
+   "protein": 3.3,
+   "water": 77.0
+  }
+ },
+ {
+  "ID": "us-single-cream",
+  "Name": "Single cream",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 3.67,
+   "fat": 19.1,
+   "protein": 2.96,
+   "water": 73.75
+  }
+ },
+ {
+  "ID": "uk-double-cream",
+  "Name": "Double cream",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 1.7,
+   "fat": 53.7,
+   "protein": 1.6,
+   "water": 46.9
+  }
+ },
+ {
+  "ID": "us-double-cream",
+  "Name": "Double cream",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 2.92,
+   "fat": 36.08,
+   "protein": 2.84,
+   "water": 57.71
+  }
+ },
+ {
+  "ID": "uk-whipping-cream",
+  "Name": "Whipping cream",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 2.7,
+   "fat": 40.3,
+   "protein": 2.0,
+   "water": 54.5
+  }
+ },
+ {
+  "ID": "us-whipping-cream",
+  "Name": "Whipping cream",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 2.96,
+   "fat": 30.91,
+   "protein": 2.17,
+   "water": 63.5
+  }
+ },
+ {
+  "ID": "uk-clotted-cream",
+  "Name": "Clotted cream",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 2.3,
+   "fat": 63.5,
+   "protein": 1.6,
+   "water": 32.2
+  }
+ },
+ {
+  "ID": "us-sour-cream",
+  "Name": "Sour cream",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 3.41,
+   "fat": 19.35,
+   "protein": 2.44,
+   "water": 73.07
+  }
+ },
+ {
+  "ID": "uk-butter-salted",
+  "Name": "Butter, salted",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 0.6,
+   "fat": 82.2,
+   "protein": 0.6,
+   "water": 14.9
+  }
+ },
+ {
+  "ID": "us-butter-salted",
+  "Name": "Butter, salted",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.06,
+   "fat": 81.11,
+   "protein": 0.85,
+   "water": 16.17
+  }
+ },
+ {
+  "ID": "uk-butter-unsalted",
+  "Name": "Butter, unsalted",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 0.6,
+   "fat": 82.2,
+   "protein": 0.6,
+   "water": 14.9
+  }
+ },
+ {
+  "ID": "us-butter-unsalted",
+  "Name": "Butter, unsalted",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.06,
+   "fat": 81.11,
+   "protein": 0.85,
+   "water": 16.17
+  }
+ },
+ {
+  "ID": "uk-ghee",
+  "Name": "Ghee",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 97.6,
+   "protein": 0.1,
+   "water": 0.4
+  }
+ },
+ {
+  "ID": "us-ghee",
+  "Name": "Ghee",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 100.0,
+   "protein": 0.0,
+   "water": 0.5
+  }
+ },
+ {
+  "ID": "uk-dark-chocolate",
+  "Name": "Dark chocolate",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 62.6,
+   "fat": 28.0,
+   "protein": 5.0,
+   "water": 0.6
+  }
+ },
+ {
+  "ID": "us-dark-chocolate",
+  "Name": "Dark chocolate",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 36.71,
+   "fat": 38.31,
+   "protein": 6.12,
+   "water": 1.25
+  }
+ },
+ {
+  "ID": "uk-milk-chocolate",
+  "Name": "Milk chocolate",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 56.0,
+   "fat": 31.1,
+   "protein": 7.3,
+   "water": 1.6
+  }
+ },
+ {
+  "ID": "us-milk-chocolate",
+  "Name": "Milk chocolate",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 51.5,
+   "fat": 29.66,
+   "protein": 7.65,
+   "water": 1.5
+  }
+ },
+ {
+  "ID": "uk-white-chocolate",
+  "Name": "White chocolate",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 58.3,
+   "fat": 30.9,
+   "protein": 8.0,
+   "water": 0.6
+  }
+ },
+ {
+  "ID": "us-white-chocolate",
+  "Name": "White chocolate",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 59.0,
+   "fat": 32.09,
+   "protein": 5.87,
+   "water": 1.3
+  }
+ },
+ {
+  "ID": "us-baking-chocolate",
+  "Name": "Baking chocolate",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.91,
+   "fat": 52.31,
+   "protein": 14.32,
+   "water": 1.34
+  }
+ },
+ {
+  "ID": "uk-cocoa-powder",
+  "Name": "Cocoa powder",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 21.7,
+   "protein": 18.5,
+   "water": 3.4
+  }
+ },
+ {
+  "ID": "us-cocoa-powder",
+  "Name": "Cocoa powder",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 1.75,
+   "fat": 13.7,
+   "protein": 19.6,
+   "water": 3.0
+  }
+ },
+ {
+  "ID": "uk-cocoa-butter",
+  "Name": "Cocoa butter",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 99.5,
+   "protein": 0.0,
+   "water": 0.5
+  }
+ },
+ {
+  "ID": "us-cocoa-butter",
+  "Name": "Cocoa butter",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 100.0,
+   "protein": 0.0,
+   "water": 0.0
+  }
+ },
+ {
+  "ID": "uk-peanut-butter",
+  "Name": "Peanut butter",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 6.7,
+   "fat": 51.8,
+   "protein": 22.8,
+   "water": 1.1
+  }
+ },
+ {
+  "ID": "us-peanut-butter",
+  "Name": "Peanut butter",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 10.49,
+   "fat": 51.36,
+   "protein": 22.21,
+   "water": 1.23
+  }
+ },
+ {
+  "ID": "uk-peanuts",
+  "Name": "Peanuts",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 6.2,
+   "fat": 46.0,
+   "protein": 25.8,
+   "water": 6.3
+  }
+ },
+ {
+  "ID": "us-peanuts",
+  "Name": "Peanuts",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 4.72,
+   "fat": 49.24,
+   "protein": 25.8,
+   "water": 6.5
+  }
+ },
+ {
+  "ID": "uk-pecans",
+  "Name": "Pecans",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 4.3,
+   "fat": 70.1,
+   "protein": 9.2,
+   "water": 3.7
+  }
+ },
+ {
+  "ID": "us-pecans",
+  "Name": "Pecans",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 3.97,
+   "fat": 71.97,
+   "protein": 9.17,
+   "water": 3.52
+  }
+ },
+ {
+  "ID": "uk-walnuts",
+  "Name": "Walnuts",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 2.6,
+   "fat": 68.5,
+   "protein": 14.7,
+   "water": 2.8
+  }
+ },
+ {
+  "ID": "us-walnuts",
+  "Name": "Walnuts",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 2.61,
+   "fat": 65.21,
+   "protein": 15.23,
+   "water": 4.07
+  }
+ },
+ {
+  "ID": "uk-pistachios",
+  "Name": "Pistachios",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 5.7,
+   "fat": 55.4,
+   "protein": 17.9,
+   "water": 2.1
+  }
+ },
+ {
+  "ID": "us-pistachios",
+  "Name": "Pistachios",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 7.66,
+   "fat": 45.32,
+   "protein": 20.16,
+   "water": 4.37
+  }
+ },
+ {
+  "ID": "uk-almonds",
+  "Name": "Almonds",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 4.5,
+   "fat": 49.9,
+   "protein": 21.2,
+   "water": 4.4
+  }
+ },
+ {
+  "ID": "us-almonds",
+  "Name": "Almonds",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 4.35,
+   "fat": 49.93,
+   "protein": 21.15,
+   "water": 4.41
+  }
+ },
+ {
+  "ID": "uk-hazelnuts",
+  "Name": "Hazelnuts",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 4.0,
+   "fat": 63.5,
+   "protein": 14.1,
+   "water": 4.6
+  }
+ },
+ {
+  "ID": "us-hazelnuts",
+  "Name": "Hazelnuts",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 4.34,
+   "fat": 60.75,
+   "protein": 14.95,
+   "water": 5.31
+  }
+ },
+ {
+  "ID": "uk-cashews",
+  "Name": "Cashews",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 4.6,
+   "fat": 48.2,
+   "protein": 17.7,
+   "water": 4.4
+  }
+ },
+ {
+  "ID": "us-cashews",
+  "Name": "Cashews",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 5.91,
+   "fat": 43.85,
+   "protein": 18.22,
+   "water": 5.2
+  }
+ },
+ {
+  "ID": "uk-macadamias",
+  "Name": "Macadamias",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 4.0,
+   "fat": 77.6,
+   "protein": 7.9,
+   "water": 1.3
+  }
+ },
+ {
+  "ID": "us-macadamias",
+  "Name": "Macadamias",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 4.57,
+   "fat": 75.77,
+   "protein": 7.91,
+   "water": 1.36
+  }
+ },
+ {
+  "ID": "uk-brazil-nuts",
+  "Name": "Brazil nuts",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 2.4,
+   "fat": 68.2,
+   "protein": 14.3,
+   "water": 2.8
+  }
+ },
+ {
+  "ID": "us-brazil-nuts",
+  "Name": "Brazil nuts",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 2.33,
+   "fat": 67.1,
+   "protein": 14.32,
+   "water": 3.42
+  }
+ },
+ {
+  "ID": "uk-coconut-dried",
+  "Name": "Coconut, dried",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 6.4,
+   "fat": 62.0,
+   "protein": 5.6,
+   "water": 2.3
+  }
+ },
+ {
+  "ID": "us-coconut-dried",
+  "Name": "Coconut, dried",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 7.35,
+   "fat": 64.53,
+   "protein": 6.88,
+   "water": 3.0
+  }
+ },
+ {
+  "ID": "uk-raisins",
+  "Name": "Raisins",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 62.6,
+   "fat": 1.0,
+   "protein": 3.0,
+   "water": 17.4
+  }
+ },
+ {
+  "ID": "uk-sultanas",
+  "Name": "Sultanas",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 69.4,
+   "fat": 0.4,
+   "protein": 2.7,
+   "water": 15.2
+  }
+ },
+ {
+  "ID": "uk-glace-cherries",
+  "Name": "Glacé cherries",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "fat": 0.0,
+   "protein": 0.4,
+   "water": 23.6
+  }
+ },
+ {
+  "ID": "uk-salt",
+  "Name": "Salt",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 0.0
+  }
+ },
+ {
+  "ID": "us-salt",
+  "Name": "Salt",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 0.2
+  }
+ },
+ {
+  "ID": "us-vanilla-extract",
+  "Name": "Vanilla extract",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 12.65,
+   "fat": 0.06,
+   "protein": 0.06,
+   "water": 52.58
+  }
+ },
+ {
+  "ID": "uk-cream-of-tartar",
+  "Name": "Cream of tartar",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 0.0
+  }
+ },
+ {
+  "ID": "us-cream-of-tartar",
+  "Name": "Cream of tartar",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.0,
+   "fat": 0.0,
+   "protein": 0.0,
+   "water": 1.7
+  }
+ },
+ {
+  "ID": "uk-marshmallow",
+  "Name": "Marshmallow",
+  "Table": "CoFID 2021",
+  "Holds": {
+   "sugars": 64.5,
+   "fat": 0.0,
+   "protein": 3.9,
+   "water": 17.4
+  }
+ },
+ {
+  "ID": "us-marshmallow",
+  "Name": "Marshmallow",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 57.56,
+   "fat": 0.2,
+   "protein": 1.8,
+   "water": 16.4
+  }
+ },
+ {
+  "ID": "us-egg-white",
+  "Name": "Egg white",
+  "Table": "USDA SR Legacy",
+  "Holds": {
+   "sugars": 0.71,
+   "fat": 0.17,
+   "protein": 10.9,
+   "water": 87.57
+  }
+ }
+]

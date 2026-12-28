@@ -1,0 +1,354 @@
+[
+ {
+  "Book": "Frye's Practical Candy Maker",
+  "Author": "George V. Frye",
+  "Year": "1884",
+  "Address": "https://www.gutenberg.org/ebooks/37073",
+  "Fahrenheit": true,
+  "Rows": [
+   {
+    "Name": "Soft ball",
+    "Low": 240,
+    "High": 240
+   },
+   {
+    "Name": "Hard ball",
+    "Low": 248,
+    "High": 248
+   },
+   {
+    "Name": "Soft crack",
+    "Low": 252,
+    "High": 252
+   },
+   {
+    "Name": "Crack",
+    "Low": 260,
+    "High": 260
+   },
+   {
+    "Name": "Hard crack",
+    "Low": 290,
+    "High": 290
+   }
+  ]
+ },
+ {
+  "Book": "The Candy Maker's Guide",
+  "Author": "Fletcher Manufacturing Company",
+  "Year": "1896",
+  "Address": "https://www.gutenberg.org/ebooks/30293",
+  "Fahrenheit": true,
+  "Rows": [
+   {
+    "Name": "Smooth",
+    "Low": 215,
+    "High": 220
+   },
+   {
+    "Name": "Thread",
+    "Low": 230,
+    "High": 235
+   },
+   {
+    "Name": "Feather",
+    "Low": 240,
+    "High": 245
+   },
+   {
+    "Name": "Ball",
+    "Low": 250,
+    "High": 255
+   },
+   {
+    "Name": "Crack",
+    "Low": 310,
+    "High": 315
+   }
+  ]
+ },
+ {
+  "Book": "The Boston Cooking-School Cook Book",
+  "Author": "Fannie Merritt Farmer",
+  "Year": "1896; this printing 1910",
+  "Address": "https://www.gutenberg.org/ebooks/65061",
+  "Fahrenheit": true,
+  "Rows": [
+   {
+    "Name": "Small thread",
+    "Low": 215,
+    "High": 215
+   },
+   {
+    "Name": "Large thread",
+    "Low": 217,
+    "High": 217
+   },
+   {
+    "Name": "Pearl",
+    "Low": 220,
+    "High": 220
+   },
+   {
+    "Name": "Large pearl",
+    "Low": 222,
+    "High": 222
+   },
+   {
+    "Name": "The blow",
+    "Low": 230,
+    "High": 230
+   },
+   {
+    "Name": "The feather",
+    "Low": 232,
+    "High": 232
+   },
+   {
+    "Name": "Soft ball",
+    "Low": 238,
+    "High": 238
+   },
+   {
+    "Name": "Hard ball",
+    "Low": 248,
+    "High": 248
+   },
+   {
+    "Name": "Small crack",
+    "Low": 290,
+    "High": 290
+   },
+   {
+    "Name": "Crack",
+    "Low": 310,
+    "High": 310
+   },
+   {
+    "Name": "Caramel",
+    "Low": 350,
+    "High": 350
+   }
+  ]
+ },
+ {
+  "Book": "The Art of Home Candy Making",
+  "Author": "Home Candy Makers",
+  "Year": "1913",
+  "Address": "https://www.gutenberg.org/ebooks/48826",
+  "Fahrenheit": true,
+  "Rows": [
+   {
+    "Name": "Pearl",
+    "Low": 220,
+    "High": 220
+   },
+   {
+    "Name": "Small thread",
+    "Low": 228,
+    "High": 228
+   },
+   {
+    "Name": "Large thread",
+    "Low": 236,
+    "High": 236
+   },
+   {
+    "Name": "Blow",
+    "Low": 240,
+    "High": 240
+   },
+   {
+    "Name": "Feather",
+    "Low": 242,
+    "High": 242
+   },
+   {
+    "Name": "Small or soft ball",
+    "Low": 244,
+    "High": 244
+   },
+   {
+    "Name": "Large or hard ball",
+    "Low": 250,
+    "High": 250
+   },
+   {
+    "Name": "Small or light crack",
+    "Low": 254,
+    "High": 254
+   },
+   {
+    "Name": "Hard crack",
+    "Low": 284,
+    "High": 284
+   }
+  ]
+ },
+ {
+  "Book": "Candy-Making at Home",
+  "Author": "Mary M. Wright",
+  "Year": "1915",
+  "Address": "https://www.gutenberg.org/ebooks/43370",
+  "Fahrenheit": true,
+  "Rows": [
+   {
+    "Name": "Thread",
+    "Low": 230,
+    "High": 235
+   },
+   {
+    "Name": "Soft ball",
+    "Low": 238,
+    "High": 240
+   },
+   {
+    "Name": "Hard ball",
+    "Low": 250,
+    "High": 255
+   },
+   {
+    "Name": "Crack",
+    "Low": 280,
+    "High": 290
+   },
+   {
+    "Name": "Hard crack",
+    "Low": 300,
+    "High": 310
+   }
+  ]
+ },
+ {
+  "Book": "Rigby's Reliable Candy Teacher",
+  "Author": "Will O. Rigby, Fred Rigby",
+  "Year": "1920",
+  "Address": "https://archive.org/details/rigbysreliablec00rigbgoog",
+  "Fahrenheit": true,
+  "Rows": [
+   {
+    "Name": "Crystal syrup",
+    "Low": 220,
+    "High": 220
+   },
+   {
+    "Name": "Light string",
+    "Low": 226,
+    "High": 226
+   },
+   {
+    "Name": "Heavy string",
+    "Low": 230,
+    "High": 230
+   },
+   {
+    "Name": "Soft ball",
+    "Low": 238,
+    "High": 238
+   },
+   {
+    "Name": "Medium ball",
+    "Low": 240,
+    "High": 240
+   },
+   {
+    "Name": "Stiff ball",
+    "Low": 244,
+    "High": 244
+   },
+   {
+    "Name": "Hard ball",
+    "Low": 250,
+    "High": 250
+   },
+   {
+    "Name": "Light crack",
+    "Low": 254,
+    "High": 254
+   },
+   {
+    "Name": "Brittle crack",
+    "Low": 275,
+    "High": 275
+   },
+   {
+    "Name": "Hard crack",
+    "Low": 290,
+    "High": 290
+   },
+   {
+    "Name": "Burnt sugar",
+    "Low": 360,
+    "High": 360
+   }
+  ]
+ },
+ {
+  "Book": "Woman's Institute Library of Cookery, volume 5",
+  "Author": "Woman's Institute of Domestic Arts and Sciences",
+  "Year": "year not known",
+  "Address": "https://www.gutenberg.org/ebooks/9939",
+  "Fahrenheit": true,
+  "Rows": [
+   {
+    "Name": "Soft ball (centre cream)",
+    "Low": 234,
+    "High": 236
+   },
+   {
+    "Name": "Firm ball (fudge)",
+    "Low": 238,
+    "High": 240
+   },
+   {
+    "Name": "Hard ball (caramels)",
+    "Low": 246,
+    "High": 248
+   },
+   {
+    "Name": "Brittle ball (taffies)",
+    "Low": 256,
+    "High": 260
+   }
+  ]
+ },
+ {
+  "Book": "Wikipedia, Candy making",
+  "Author": "Wikipedia",
+  "Year": "2026",
+  "Address": "https://en.wikipedia.org/w/index.php?oldid=1386792340",
+  "Fahrenheit": false,
+  "Rows": [
+   {
+    "Name": "Thread",
+    "Low": 110,
+    "High": 112
+   },
+   {
+    "Name": "Soft ball",
+    "Low": 112,
+    "High": 116
+   },
+   {
+    "Name": "Firm ball",
+    "Low": 118,
+    "High": 120
+   },
+   {
+    "Name": "Hard ball",
+    "Low": 121,
+    "High": 130
+   },
+   {
+    "Name": "Soft crack",
+    "Low": 132,
+    "High": 143
+   },
+   {
+    "Name": "Hard crack",
+    "Low": 146,
+    "High": 154
+   }
+  ]
+ }
+]

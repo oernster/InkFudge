@@ -3,6 +3,7 @@ package application
 import (
 	"remarkablepro-common/application/compendium"
 	"remarkablepro-common/application/leaves"
+	"remarkablepro-common/domain/countries"
 )
 
 func room(name string, s leaves.Subject, view, id string) compendium.Room {
@@ -61,7 +62,7 @@ func Pages() (out []string) {
 
 // behind is, for each subject, whose words and figures it is told by, for About these figures (FR-004).
 var behind = [][]string{
-	{wiki, "Food and Agriculture Organization of the United Nations, FAOSTAT, CC BY 4.0", "Natural Earth, public domain"},
+	{wiki, "Food and Agriculture Organization of the United Nations, FAOSTAT, CC BY 4.0", countries.Told},
 	{wiki, "Wikibooks Cookbook, CC BY-SA 4.0"},
 	{wiki, tableCredits["CoFID 2021"], usda},
 	{nbs, pubchem, wiki},

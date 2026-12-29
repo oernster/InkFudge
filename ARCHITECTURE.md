@@ -2,6 +2,7 @@
 
 The requirements live in [REQUIREMENTS.md](REQUIREMENTS.md). The approved screens
 are the golden images in `cmd/screenshot/testdata`, one for each layout.
+[DECISIONS-TRADEOFFS.md](DECISIONS-TRADEOFFS.md) says what was chosen, over what and at what cost.
 
 ## 1. Invariants
 
@@ -9,7 +10,7 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 |---|---|---|
 | I-1 | Dependencies point inwards: `ui → application → domain ← infrastructure`, across this module and the shared one alike | `tests/structural/structural_test.go`, which runs the shared guards (`remarkablepro-common/archtest`) |
 | I-2 | The domain imports no I/O, concurrency or randomness package and never reads the wall clock | the same guard |
-| I-3 | One home for colours, `internal/ui/theme`; pure hues, black, white and greys only | the same guard; `internal/ui/theme/theme_test.go` |
+| I-3 | One home for colours, the shared `ui/theme`; pure hues, black, white and greys only | the same guard; the shared `ui/theme` tests |
 | I-4 | No user-specific data in source, tests or docs | the same guard |
 | I-5 | No Go file over 400 lines; none in the 381 to 399 band | the same guard |
 | I-6 | Every screen draws exactly as its golden image; no word is cut | `cmd/screenshot/main_test.go`, `tests/fit` |
@@ -20,7 +21,6 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 | I-11 | Whatever names another thing names one that is there | `TestBadDataIsRefused` in `internal/infrastructure/packed` |
 | I-12 | The formulas of boiling agree with values worked out apart from the app | `TestAgainstValuesWorkedOutApart` and `TestAgainstThePublishedChecks` in `internal/domain/boiling` |
 | I-13 | A photograph that is not the one chosen or whose licence does not let it be passed on stops the packing | `TestEachPartFindsItsFault` in `cmd/packfudge` |
-
 | I-14 | What the reader writes down is kept until the reader deletes it; what cannot be saved stays on the page and is said to be unsaved | the shared `application/diary` tests (`TestDeleting`, `TestASaveThatFails`); `TestEntriesAfterARestart` in the shared `infrastructure/records` |
 | I-15 | A log from a file is taken in whole or not at all; its fault is named by its line | `TestAFaultIsNamedByItsLine` in `internal/infrastructure/logfiles` |
 
@@ -98,7 +98,6 @@ differ. An act on a page is a link to another place, a setting changed or both; 
 | `~/.config/inkfudge/notes/` | one file for each thing written about |
 | `~/.cache/inkfudge/articles/` | one file an article, with an index |
 | `~/.cache/inkfudge/pictures/` | each picture as fetched |
-
 | `~/.config/inkfudge/mine.json` | the reader's own entries, handwriting included |
 | `~/inkfudge-journal/` | a folder for each day's copy: `entries.json`, `batches.csv`, `logs.csv` and `recipes.csv` |
 | `~/inkfudge-journal/logs/` | the CSV files of temperatures that the reader puts there |

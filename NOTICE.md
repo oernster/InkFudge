@@ -9,7 +9,8 @@ The files are in `internal/infrastructure/packed/data`.
 
 ## Words
 
-`things.json`, `moments.json`, `people.json` and `lands.json` hold whole sentences of Wikipedia's articles, under
+`things.json`, `moments.json`, `people.json` and `makeup.json` hold whole sentences of Wikipedia's articles and `stages.json`
+holds its table of the stages of boiled sugar, under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 - **By:** Wikipedia's contributors. The files name each article with the number of the
@@ -71,7 +72,7 @@ The atoms of `molecules.json` stand where PubChem has them.
 
 ## Maps
 
-The outlines of the countries are Natural Earth's, in the public domain, as reMarkablePro-common has them.
+The outlines of the countries are Natural Earth's, in the public domain, as reMarkablePro-common has them: Crimea is drawn as part of Ukraine.
 
 ## Photographs
 

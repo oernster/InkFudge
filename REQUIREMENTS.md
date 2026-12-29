@@ -110,10 +110,10 @@ The sources, measured on a computer on 2026-12-28:
 | Wikipedia, Wikibooks | Sweets, ingredients, tools, methods | 72 sweets (28 fudges, 4 that set by chocolate or condensed milk, 21 related crystalline sweets, 19 others), 59 ingredients, 23 tools and machines, 16 methods, 12 faults |
 | Wikibooks, old cookery books | Recipes | 159 with their temperatures and times as printed: 28 of today, 118 of old books, 13 early witnesses that are shown as history |
 | Wikipedia, old books, patents of the United States | History | 96 moments, 16 of them on slavery and labour; 30 people; 33 traditions by country; 7 patents |
-| FAOSTAT | Harvests of cane and beet | 1961 to 2024; cane in 114 countries, beet in 74 |
+| FAOSTAT | Harvests of cane and beet | 1961 to 2024; cane in 114 countries, beet in 72 |
 | National Bureau of Standards, 1942 | Sugar that dissolves, boiling point rise, speed of growth of a crystal | 0 to 100 °C; up to 90% sugar, 19.27 °C above water; six temperatures |
 | Open papers | Fondant beaten at four temperatures, one fudge cooked to eight, caramel, inversion, water activity | One of the papers, on fudge, is a preprint |
-| Seven old cookery books, Wikipedia | Names and temperatures of the stages | 1884 to 1920; "crack" runs from 252 to 315 °F |
+| Seven old cookery books, Wikipedia | Names and temperatures of the stages | 1884 to 1920, one with no year; "crack" runs from 252 to 315 °F |
 | National food tables | What is in the ingredients | Counted when the data are made |
 
 No measured curve of a fudge cooling and being beaten was found under a free licence, nor a crystal size for a fudge whose
@@ -302,7 +302,7 @@ Acceptance: each stands in one group.
 
 **FR-036 One ingredient** (Must)
 InkFudge shall show for an ingredient its photograph, its words, the sweets that use it and its water, sugars, fat and protein as one bar
-with the name of its food table; what the table does not give is drawn as "not given".
+with the name of its food table; the rest and what the table does not give are left white and said to be so.
 Acceptance: golden syrup and honey show different sugars; an ingredient with no row in a table shows no bar.
 
 ### 3.5 Phase 1: Sugar
@@ -469,8 +469,8 @@ Acceptance: a person with no sound portrait has no empty place.
 
 **FR-080 Every experiment** (Must)
 InkFudge shall list the experiments and show on each its settings with their units, its result, a chart or a drawing, its formula, what it
-takes for granted, its source and Reset; what it shows is labelled Worked out.
-Acceptance: Reset gives the settings of the first start; 1.0.0 shows seven.
+takes for granted, its source and Start again; what it shows is labelled Worked out.
+Acceptance: Start again gives the settings of the first start; 1.0.0 shows seven.
 
 **FR-081 Limits of a setting** (Must; the failure path of FR-080)
 If a step would take a setting past its limit, then InkFudge shall leave it at the limit and write the limit beside it.
@@ -768,5 +768,5 @@ that. The next is food that spoils: FR-068. The next is an allergen: the app nev
 | NFR-NET-001 | the `ui/atlas/loop` tests, in reMarkablePro-common |
 | NFR-AWAKE-001 | the `awake` tests, in reMarkablePro-common |
 | NFR-DATA-001 | the `statefile` and `notebooks` tests, in reMarkablePro-common |
-| NFR-PRIV-001 | `.`: `TestTheAppNamesItselfAndItsPage`; `.`: `TestTheAppNamesItselfAndItsPage`; the `wikipedia` tests, in reMarkablePro-common |
+| NFR-PRIV-001 | `.`: `TestTheAppNamesItselfAndItsPage`; the `wikipedia` tests, in reMarkablePro-common |
 | NFR-LOG-001 | the `runtime` tests, in reMarkablePro-common |

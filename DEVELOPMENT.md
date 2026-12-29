@@ -73,6 +73,9 @@ Close InkFudge first, from its own menu: a running binary cannot be replaced.
 .\deploy.ps1 -Tablet <tablet address>
 ```
 
+The computer must be online, even with the tablet on its cable: `deploy.ps1` reads the list of published
+versions first and refuses a build later than the published one.
+
 It copies the three files to `/home/root/xovi/exthome/appload/inkfudge/` and
 never touches what the app keeps. To be sure the tablet runs what you built,
 compare the two hashes:
@@ -97,6 +100,8 @@ which hands it over through the `QTFB_KEY` variable. On the tablet it keeps:
 | The bookmarks | `/home/root/.config/inkfudge/state.json` |
 | The settings of the experiments | `/home/root/.config/inkfudge/experiments.json` |
 | The notes, one file for each thing written about | `/home/root/.config/inkfudge/notes/` |
+| The reader's own recipes, batches and logs | `/home/root/.config/inkfudge/mine.json` |
+| The copies the reader makes; the reader's CSV files go in its `logs` | `/home/root/inkfudge-journal/` |
 
 ```powershell
 ssh root@<tablet address> "tail -n 40 /home/root/.cache/inkfudge/inkfudge.log"
@@ -131,8 +136,8 @@ go run ./cmd/packfudge -only photographs
 
 ## Removing it
 
-These delete the app, then everything it kept, bookmarks and notes included. They cannot
-be undone.
+These delete the app, then everything it kept: bookmarks, notes and My batches included. They cannot
+be undone. The copies in `/home/root/inkfudge-journal` stay.
 
 ```powershell
 ssh root@<tablet address> "rm -r /home/root/xovi/exthome/appload/inkfudge"
@@ -161,13 +166,19 @@ the name the app gives when it fetches; the build writes it into the manifest.
 
 ## Cutting a release
 
-1. Bump `VERSION`.
-2. Write the release notes in `NOTES.md` (kept out of git).
-3. `.\build.ps1` and read the exit code.
-4. Deploy and check the change on the tablet.
+1. `.\build.ps1` while `VERSION` still holds the published version; read the exit code.
+2. Deploy and check the change on the tablet. `deploy.ps1` refuses a version later than the
+   published one, so a tablet is never ahead of what is released.
+3. Bump `VERSION`. Write the release notes in `NOTES.md` (kept out of git) and add the release
+   to the top of `docs/whats-new.html`, with no date.
+4. `.\build.ps1` again and read the exit code.
 5. Commit, tag and push.
+6. Release the tag on GitHub with the app's install package, which InkFoundry's `cmd/package`
+   makes from the build.
 
-There is no packaged download: a release is the tagged source, built as above.
+InkFoundry offers the version once it is on
+[the published list](https://paperdev.ink/inkfoundry/catalogue.json), which picks up a release by
+itself.
 
 ## Standing rules
 

@@ -20,7 +20,7 @@ import (
 // leastPages is how many pages there are at the least, so that a way that was lost is seen.
 const leastPages = 1000
 
-// FR-005, FR-015, FR-018, NFR-TEXT-001: every page in both layouts holds its words, none is a dead end and
+// FR-005, FR-015, FR-018, NFR-LEGIBLE-001: every page in both layouts holds its words, none is a dead end and
 // nothing leads to nowhere.
 func TestEveryPageFits(t *testing.T) {
 	leafkit.Crawl{Book: testkit.Book(), Name: application.Name, Motto: application.Motto, Kinds: []string{"Sources", "Measured", "Worked out", "Schematic", diary.Yours}, Least: leastPages, Fronts: testkit.Fronts()}.Everywhere(t)

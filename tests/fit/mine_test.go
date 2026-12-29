@@ -110,7 +110,7 @@ func (r reached) Entries(of leaves.Subject) []leaves.Entry {
 	return out
 }
 
-// FR-091 to FR-095, NFR-TEXT-001: every page of the reader's own in both layouts, over nothing, over the batches
+// FR-091 to FR-095, NFR-LEGIBLE-001: every page of the reader's own in both layouts, over nothing, over the batches
 // of the pictures and over some in which everything is as long as it gets.
 func TestEveryPageOfMineFits(t *testing.T) {
 	for name, all := range map[string][]record.Entry{"empty": nil, "of some weeks": shot.Entries(), "wordy": wordy(8)} {

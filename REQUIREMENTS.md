@@ -195,7 +195,8 @@ opens on. Until it is closed, the choices made and the settings of each experime
 Acceptance: set the height to 2000 m, go to the front page, open the experiment: it is still 2000.
 
 **FR-010 Corner menu** (Must, phase 1)
-InkFudge shall offer in the shared corner menu: About these figures, About, Licence, Close InkFudge and Back.
+InkFudge shall offer in the shared corner menu, which opens over the page showing: Back, About these figures, About,
+Licence and Close InkFudge.
 Acceptance: Close returns to the tablet's interface.
 
 **FR-011 Words shown** (Must, phase 1)

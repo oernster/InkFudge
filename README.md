@@ -146,6 +146,14 @@ After a reMarkable software update, AppLoad has to be
 - [TESTING.md](TESTING.md): the gate and what each suite proves
 - [DEVELOPMENT.md](DEVELOPMENT.md): working on it from source
 
+## Room on the tablet
+
+InkFudge takes about 42 MB. InkFoundry keeps the old copy until an update is in place, so an update needs about twice that for a moment.
+
+Each Wikipedia article you open is kept with its pictures and is not in that figure. The few measured across these apps took 0.5 to 4 MB each. Nothing kept is removed by itself, so it grows as you read. The app does not watch the room left. On a full tablet a new article does not open; nor can what you write be saved. If you mean to read a lot, about 500 MB free is a sensible amount: room for more than a hundred at the larger size.
+
+There is no way to clear only the saved articles. Removing the app with InkFoundry can delete them only together with your handwritten notes, bookmarks and settings: those cannot be brought back. The app then has to be installed again.
+
 ## Supporting the project
 
 InkFudge is free and stays free. There is no paid tier, no licence key and no

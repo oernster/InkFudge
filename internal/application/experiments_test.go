@@ -9,6 +9,8 @@ import (
 	"testing"
 
 	"remarkablepro-common/application/leaves"
+	"remarkablepro-common/domain/dials"
+	commonkit "remarkablepro-common/testkit"
 
 	"inkfudge/internal/application"
 	"inkfudge/testkit"
@@ -65,6 +67,19 @@ func TestTheWorkedExamples(t *testing.T) {
 	}
 }
 
+// FR-009: a setting stays while other pages are looked at.
+func TestASettingStays(t *testing.T) {
+	t.Parallel()
+	kept := &commonkit.Kept[dials.Set]{}
+	desk := leafkit.Desk(testkit.Book(), kept)
+	for _, a := range []leaves.Act{leaves.To(at(application.Laboratory, "height")), leaves.Put(leaves.Preset{Dial: "height.height", To: 3000}), leaves.To(at(application.Laboratory, "")), leaves.To(at(application.Laboratory, "height"))} {
+		desk.Do(a)
+	}
+	if now := testkit.Book().Rack().At(kept.State, "height.height"); now != 3000 {
+		t.Errorf("the height is %d", now)
+	}
+}
+
 // FR-083: the shares of a mix, what is not known among them, make 100%.
 func TestTheSharesMakeAWhole(t *testing.T) {
 	t.Parallel()
@@ -105,7 +120,7 @@ func TestMoreThanWentIn(t *testing.T) {
 	lacks(t, tried(t, "yield", leaves.Preset{Dial: "yield.out", To: 1001}), "100.1%", "100%")
 }
 
-// FR-009, FR-086: whichever of the three is turned, the other two follow.
+// FR-086: whichever of the three is turned, the other two follow.
 func TestHeightPressureAndWater(t *testing.T) {
 	t.Parallel()
 	for _, c := range []struct {

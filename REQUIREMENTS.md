@@ -677,7 +677,7 @@ that. The next is food that spoils: FR-068. The next is an allergen: the app nev
 | FR-006 | `application/leaves`: `TestBookmarks` and the `ui/atlas/loop` tests, in reMarkablePro-common |
 | FR-007 | `application/leaves`: `TestBookmarks`, in reMarkablePro-common |
 | FR-008 | the `ui/atlas/loop` tests, in reMarkablePro-common; `tests/fit`: `TestEveryPageFits` in both layouts |
-| FR-009 | `application`: `TestHeightPressureAndWater` |
+| FR-009 | `application`: `TestASettingStays` |
 | FR-010 | `ui/atlas/loop`: `TestTheMenu`, in reMarkablePro-common |
 | FR-011 | `cmd/packfudge`: `TestAGoodListPasses`, `TestEachPartFindsItsFault` |
 | FR-012 | the `ui/atlas/loop` and `infrastructure/wikipedia` tests, in reMarkablePro-common |

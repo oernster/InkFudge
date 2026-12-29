@@ -12,7 +12,7 @@ import (
 // The years of the tile of History, the first and the last.
 const firstTick, lastTick = 1400, 2000
 
-// Front is the sweet of the day over the twelve subjects (FR-001, FR-002).
+// Front is the sweet of the day over the twelve subjects (FR-001, FR-019).
 func (b *Book) Front() leaves.Front {
 	ref, of := b.pages.Daily(b.keeps.Today(), sweet, ingredient, tool, tradition)
 	face := func(sort, id string) leaves.Drawing { return b.pages.Beside(b.one(sort, id).Photographs[0]) }

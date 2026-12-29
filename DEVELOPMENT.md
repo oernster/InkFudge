@@ -108,6 +108,8 @@ Its screens can be drawn on a computer:
 go run ./cmd/screenshot -out build
 ```
 
+With `-day 2026-12-28` they are drawn as on that day, so the thing of the day stays the same from one drawing to the next.
+
 ## Changing the data
 
 The lists in `internal/infrastructure/packed/data` are kept by hand. A command holds them to

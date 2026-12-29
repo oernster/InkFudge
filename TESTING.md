@@ -51,14 +51,19 @@ known, which is not the same as nothing. `trays` and `yields`: the worked exampl
 
 `internal/application`: every page that a tap leads to is there, each setting at its least and at its most as well; the worked
 examples of the laboratory; the warning on every recipe that boils sugar; a recipe as its book prints it; the sweet of the day,
-each of them once before any comes again; no early witness called the first.
+each of them once before any comes again; no early witness called the first. For My batches it taps, writes and
+types as a reader would: a batch, its log from the first reading on, a batch made again with one change, recipes, costs and a copy out and in.
 
 `internal/infrastructure/packed`: what is built in reads back whole and as many of each as there should be; every
 photograph is there in both sizes; damaged data is refused, each kind of damage by a planted fault.
 
+`internal/infrastructure/logfiles`: a file in minutes or seconds, in Celsius or Fahrenheit; each kind of fault named by its line; a file that
+cannot be opened.
+
 `tests/fit` starts at the front page of every day and goes everywhere a tap leads, in both layouts: nothing may be cut or
 lie on anything else, the fonts must hold every letter, every button must be large enough for a finger and must lead
-somewhere, no two ways on a page may go by one name and Back must be there. What the loop does for every such app is
+somewhere, no two ways on a page may go by one name and Back must be there. The pages of My batches
+are walked as well, with short names and with very long ones. What the loop does for every such app is
 tested in reMarkablePro-common.
 
 `cmd/screenshot` compares the screens in both layouts with their golden images. Plain

@@ -21,6 +21,9 @@ are the golden images in `cmd/screenshot/testdata`, one for each layout.
 | I-12 | The formulas of boiling agree with values worked out apart from the app | `TestAgainstValuesWorkedOutApart` and `TestAgainstThePublishedChecks` in `internal/domain/boiling` |
 | I-13 | A photograph that is not the one chosen or whose licence does not let it be passed on stops the packing | `TestEachPartFindsItsFault` in `cmd/packfudge` |
 
+| I-14 | What the reader writes down is kept until the reader deletes it; what cannot be saved stays on the page and is said to be unsaved | the shared `application/diary` tests (`TestDeleting`, `TestASaveThatFails`); `TestEntriesAfterARestart` in the shared `infrastructure/records` |
+| I-15 | A log from a file is taken in whole or not at all; its fault is named by its line | `TestAFaultIsNamedByItsLine` in `internal/infrastructure/logfiles` |
+
 ## 2. Layers
 
 ```
@@ -33,6 +36,7 @@ internal/application        what the app does: Book (the page behind every link 
                             files for each subject
 internal/infrastructure/
   packed                    the data and photographs built in, read and held to itself
+  logfiles                  the temperatures the reader put on the tablet as CSV files
 internal/ui/
   look                      what the app hands to the shared painters: its size, what About says of its sources
   shot                      one of each kind of screen in both layouts
@@ -71,13 +75,21 @@ page and what has its turn on it. The pages of a thing, a list, a moment, a pers
 shared `application/compendium`; the files of `application` add the pages that only InkFudge has, such as `stages.go`,
 `crystals.go` and `heat.go`.
 
-### 3.4 The loop
+### 3.4 My batches
+
+What the reader writes down is a `record.Entry` of the shared module: a kind, a number never given again, its fields, its ingredients and
+its log. `application/mine.go` says which kinds InkFudge keeps, a batch and a recipe, with the fields of each; the shared `application/diary`
+writes, changes, deletes and copies them. `batch.go`, `logs.go`, `logfile.go`, `boils.go`, `entering.go` and `changes.go` lay out the pages that only InkFudge has.
+`changes.go` compares a batch with the one it was begun from: what was changed on purpose, then everything else that differs.
+A tap that changes an entry is a `leaves.Write`; one that only leads on is a `leaves.To`, so the walk through every page changes nothing.
+
+### 3.5 The loop
 
 One goroutine, the shared `ui/atlas/loop`, owns the desk and the screen. A page records the
 places on it that answer a tap as it draws them, so what is drawn and what answers cannot
 differ. An act on a page is a link to another place, a setting changed or both; no subject has code of its own for a tap.
 
-### 3.5 What is kept
+### 3.6 What is kept
 
 | File | Holds |
 |---|---|
@@ -86,6 +98,10 @@ differ. An act on a page is a link to another place, a setting changed or both; 
 | `~/.config/inkfudge/notes/` | one file for each thing written about |
 | `~/.cache/inkfudge/articles/` | one file an article, with an index |
 | `~/.cache/inkfudge/pictures/` | each picture as fetched |
+
+| `~/.config/inkfudge/mine.json` | the reader's own entries, handwriting included |
+| `~/inkfudge-journal/` | a folder for each day's copy: `entries.json`, `batches.csv`, `logs.csv` and `recipes.csv` |
+| `~/inkfudge-journal/logs/` | the CSV files of temperatures that the reader puts there |
 
 Every file is written whole or not at all. Nothing is ever removed to save space. Notes that
 cannot be read are moved aside and kept.
@@ -100,6 +116,7 @@ cannot be read are moved aside and kept.
 | `domain/kitchen`, `domain/dials` | amounts made more or less, what a mix holds, temperatures; the settings of an experiment |
 | `application/leaves`, `ui/leaf` | pages as data; the one painter of them; the desk over them |
 | `infrastructure/sources`, `photographs`, `answers`, `pace` | holding the data to its sources and making the photographs |
+| `domain/record`, `domain/hand`, `application/diary`, `infrastructure/records`, `infrastructure/strokes` | the reader's own entries: what one holds, its handwriting, its pages, its file and its copies |
 | `application/atlas`, `ui/atlas`, `ui/atlas/loop` | bookmarks, notes, moves, the head and foot of a page, the search, the run loop |
 | `ui/reader`, `infrastructure/shelf` | fetching, keeping and showing a Wikipedia article |
 | `infrastructure/launch`, `statefile`, `notebooks`, `awake`, `genicon`, `pngfile` | the start, the files kept, staying awake while fetching, the launcher icon, the pictures of the screens |
@@ -126,6 +143,8 @@ cannot be read are moved aside and kept.
 | The counts on the front page | counted from the data | written down | a sweet added would make them wrong |
 | What has no photograph | a page laid out without one | an empty box or a picture of something else | a picture of something else is a wrong statement |
 | The settings of the experiments | a file of their own | the bookmarks' file | they outlive the app's run, whatever page it was left on |
+| One change at a time | what else differs is named beside the change | the better batch put down to the change | the pan, the room and the hand change too |
+| A file of temperatures | its first line must name the units | a guess from the figures | 113 may be either scale |
 
 See [TESTING.md](TESTING.md) for the gate and what each suite proves;
 [DEVELOPMENT.md](DEVELOPMENT.md) says how to build it.

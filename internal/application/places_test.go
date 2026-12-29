@@ -6,6 +6,7 @@ import (
 	"strings"
 	"testing"
 
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
 	"remarkablepro-common/domain/dates"
@@ -15,12 +16,12 @@ import (
 	"inkfudge/testkit"
 )
 
-// FR-001, FR-004, FR-014, FR-016: eleven tiles, each with who is behind its figures; what is looked for is found.
+// FR-001, FR-004, FR-014, FR-016: twelve tiles, each with who is behind its figures; what is looked for is found.
 func TestTheFrontPageAndFind(t *testing.T) {
 	t.Parallel()
 	b := testkit.Book()
 	f := b.Front()
-	if len(f.Tiles) != 11 || len(b.Subjects()) != 11 || f.Name == "" || !f.Picture.Has() || len(f.Words) == 0 || b.NotFor() == "" {
+	if len(f.Tiles) != 12 || len(b.Subjects()) != 12 || f.Name == "" || !f.Picture.Has() || len(f.Words) == 0 || b.NotFor() == "" {
 		t.Errorf("%d tiles over %d subjects, with %q", len(f.Tiles), len(b.Subjects()), f.Name)
 	}
 	found := func(words, key string) {
@@ -54,7 +55,8 @@ func TestTheSweetOfTheDay(t *testing.T) {
 		many += len(h.Almanac.Of(sort).Where(func(t *almanac.Thing) bool { return len(t.Photographs) > 0 && len(t.Words) > 0 }))
 	}
 	seen, today := map[leaves.Link]bool{}, testkit.Today
-	b := application.New(h, func() dates.Date { return today })
+	m := testkit.Over()
+	b := application.New(h, diary.Deps{Store: m.Store, Books: m.Notes, Copies: m.Copies, Today: func() dates.Date { return today }, Log: m.Log}, m.Logs)
 	for range many {
 		at := b.Front().Link
 		if seen[at] || b.Front().Link != at {
@@ -87,7 +89,8 @@ func TestNotKnownIsSaid(t *testing.T) {
 	t.Parallel()
 	fresh := testkit.Fresh()
 	fresh.Almanac.Of("sweet").One("tablet").Facts = nil
-	of, _ := application.New(fresh, func() dates.Date { return testkit.Today }).Leaf(leaves.At(application.Sweets, "two", ""), nil)
+	m := testkit.Over()
+	of, _ := application.New(fresh, diary.Deps{Store: m.Store, Books: m.Notes, Copies: m.Copies, Today: func() dates.Date { return testkit.Today }, Log: m.Log}, m.Logs).Leaf(leaves.At(application.Sweets, "two", ""), nil)
 	holds(t, leafkit.Of(of), "not known")
 	holds(t, page(t, leaves.At(application.World, "its-harvests", "PT"), nil), "In 2024 | not known")
 }

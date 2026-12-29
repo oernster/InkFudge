@@ -2,7 +2,7 @@
 
 The sweet science of confectionery, for the eInk reMarkable Paper Pro device
 
-![The front page in landscape: the sweet of the day beside the eleven subjects](docs/inkfudge-front-landscape.png)
+![The front page in landscape: the sweet of the day beside the twelve subjects](docs/inkfudge-front-landscape.png)
 
 *The app's own screens, drawn by `cmd/screenshot`. Held the other way round, the
 tablet shows the [portrait page](docs/inkfudge-front-portrait.png).*
@@ -22,6 +22,10 @@ lets old books give their own recipes. Everything but the full articles is built
 
 Anyone with a reMarkable Paper Pro in developer mode, with xovi and AppLoad, who
 makes sweets, eats them or wonders how a syrup becomes one. A tin of condensed milk is as welcome as a copper pan.
+
+![A log of temperatures in landscape: a curve through eleven readings, up to 114.5 degrees Celsius and down again, over three stages of boiled sugar](docs/inkfudge-mine-log-landscape.png)
+
+*My batches, with entries made up for the picture.*
 
 ## Who it is not for
 
@@ -48,6 +52,10 @@ makes sweets, eats them or wonders how a syrup becomes one. A tin of condensed m
 - **History:** 96 dated moments, 30 people and 7 patents. 16 of the moments are of slavery and labour, told plainly. No recipe is called the first.
 - **Laboratory:** a recipe made more or less, the make-up of a mix, the boiling point of a syrup, boiling on a mountain, yield,
   cutting a tray and temperature.
+- **My batches:** a diary of your own. Write down what you made by hand or by keys: the pan, the heat, the room, a log of temperatures
+  beside the stages of a book, how it set and what to do next time. Make a batch again with one thing changed and see what else differed.
+  Keep your own recipes, what a batch cost and two or three side by side. A log can come from a CSV file. One button writes a copy of it
+  all on the tablet; it can be brought in again.
 - **Sweet of the day** on the front page.
 - **Find** any of them by name, accents or not.
 - **Notes by hand** about any one of them.
@@ -59,6 +67,9 @@ makes sweets, eats them or wonders how a syrup becomes one. A tin of condensed m
 Every page says what stands behind it: Sources, Measured, Worked out or Schematic. What no source gives is
 written "not known". A study's figures are those of its own pan, not of yours. A recipe in cups stays in cups: a volume is never
 turned into a weight. InkFudge does not hold every sweet, recipe or tradition.
+
+What you write in My batches is yours: InkFudge marks it so, does not check it and keeps it until you delete it. A copy of it
+holds no page of Notes. One batch beside another proves little; the page says so.
 
 It asks for no account and uses no AI. Nothing leaves the tablet but the
 requests for an article you ask to read. Each names the app, its version and

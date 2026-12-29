@@ -689,7 +689,7 @@ that. The next is food that spoils: FR-068. The next is an allergen: the app nev
 | FR-018 | `application`: `TestEveryPageIsThere`; `cmd/packfudge`: `TestTheFontsHaveEveryLetter`; `tests/fit`: `TestEveryPageFits` |
 | FR-019 | `application`: `TestTheSweetOfTheDay` |
 | FR-020 | `application`: `TestEveryPageIsThere`; `tests/fit`: `TestEveryPageFits` |
-| FR-021 | `application`: `TestEveryPageIsThere`, `TestThePagesThereAreNot` |
+| FR-021 | `application`: `TestEveryPageIsThere`, `TestThePagesThereAreNot`, `TestNoSuchPageOfMine` |
 | FR-022 | `application`: `TestCountries` |
 | FR-023 | the golden images of `cmd/screenshot`, each looked at beside its drawing |
 | FR-024 | `application`: `TestWhereSugarGrows` |
@@ -744,16 +744,16 @@ that. The next is food that spoils: FR-068. The next is an allergen: the app nev
 | FR-088 | `application`: `TestMoreThanWentIn`; `domain/yields`: `TestOf` |
 | FR-089 | `application`: `TestTheWorkedExamples`; `domain/trays`: `TestCut` |
 | FR-090 | `application`: `TestTheWorkedExamples` |
-| FR-091 | phase 2, not built |
-| FR-092 | phase 2, not built |
-| FR-093 | phase 2, not built |
-| FR-094 | phase 2, not built |
-| FR-095 | phase 2, not built |
-| FR-096 | phase 2, not built |
-| FR-097 | phase 2, not built |
-| FR-098 | phase 2, not built |
-| FR-099 | phase 2, not built |
-| FR-100 | phase 2, not built |
+| FR-091 | `application`: `TestARecipeOfOnesOwn`, `TestEveryRecipeHeldHereCanBeCopied`; `tests/fit`: `TestEveryPageOfMineFits`, `TestEveryCopyOfAHeldRecipeFits` |
+| FR-092 | `application`: `TestABatchIsWrittenDown`, `TestATapKeepsWhatThePenWrote`, `TestABatchKeepsItsRecipe`, `TestTheListOfBatches`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-093 | `application`: `TestATemperatureIsWrittenDown`, `TestATemperatureIsPutRight`, `TestATemperatureInFahrenheit`, `TestTheStagesBesideALog`, `TestTheEndOfTheBoil`, `TestALongLog`, `TestALogFromAFile`; `infrastructure/logfiles`: `TestAFileIsRead`, `TestTheFilesThereAre`; `tests/fit`: `TestEveryPageOfMineFits`, `TestThePagesUnderWayFit` |
+| FR-094 | `application`: `TestBatchesSideBySide`; `tests/fit`: `TestEveryPageOfMineFits` |
+| FR-095 | `application`: `TestABatchIsMadeAgain`, `TestOneChangeAtATime`, `TestWhateverElseDiffersIsNamed`, `TestManyDifferences`, `TestAnIngredientIsChanged`, `TestIngredientsThatDiffer`, `TestSomethingElseIsChanged`; `tests/fit`: `TestEveryPageOfMineFits`, `TestThePagesUnderWayFit` |
+| FR-096 | `application`: `TestWhatABatchCost` |
+| FR-097 | `application`: `TestACopyOutAndIn`; `tests/fit`: `TestThePagesUnderWayFit` |
+| FR-098 | `application`: `TestACopyCutShort`, `TestALogFromAFile`; `infrastructure/logfiles`: `TestAFaultIsNamedByItsLine`, `TestAFileThatCannotBeOpened`; `tests/fit`: `TestThePagesUnderWayFit` |
+| FR-099 | `application`: `TestDeletingABatch`; `tests/fit`: `TestThePagesUnderWayFit` |
+| FR-100 | `application`: `TestABatchThatCannotBeSaved`; `tests/fit`: `TestThePagesUnderWayFit` |
 | NFR-SPEED-001 | `tests/speed`, run on the tablet |
 | NFR-START-001 | by hand on the tablet |
 | NFR-ACCURATE-001 | `cmd/packfudge` against the sources themselves |

@@ -1,15 +1,15 @@
 // Package application is what InkFudge tells: a book of eleven subjects over what is built in, each subject in
-// a file of its own.
+// a file of its own; a twelfth that the reader writes.
 package application
 
 import (
 	"strconv"
 
 	"remarkablepro-common/application/compendium"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/domain/almanac"
 	"remarkablepro-common/domain/countries"
-	"remarkablepro-common/domain/dates"
 	"remarkablepro-common/domain/dials"
 	"remarkablepro-common/domain/molecules"
 	"remarkablepro-common/domain/told"
@@ -37,6 +37,7 @@ const (
 	Recipes
 	History
 	Laboratory
+	Mine
 )
 
 // The sorts of the things.
@@ -82,12 +83,18 @@ type Book struct {
 	pages   compendium.Pages
 	history *compendium.History
 	lab     *compendium.Laboratory
-	today   func() dates.Date
+	keeps   diary.Deps
+	diary   *diary.Diary
+	logs    LogFiles
+	// What was being done when the reader went to the page showing.
+	sheet  sheet
+	trial  trial
+	looked looked
 }
 
-// New is the app over what is built in; today is the tablet's clock.
-func New(held Held, today func() dates.Date) *Book {
-	b := &Book{Held: held, today: today}
+// New is the app over what is built in and what the reader wrote before; logs are the files with temperatures.
+func New(held Held, keeps diary.Deps, logs LogFiles) *Book {
+	b := &Book{Held: held, keeps: keeps, logs: logs}
 	b.pages = compendium.Pages{Of: held.Almanac, Rooms: rooms}
 	h := b.told()
 	b.pages.Homes = h.Stands()
@@ -97,6 +104,7 @@ func New(held Held, today func() dates.Date) *Book {
 	h.Pages = b.pages
 	b.history = h.Opened()
 	b.lab = b.laboratory()
+	b.diary = b.opens(keeps)
 	return b
 }
 
@@ -134,7 +142,7 @@ var homes = map[string]compendium.Home{
 	almanac.RecipeSort: home("the recipe", Recipes, recipeView, subjects[Recipes-1], opened(Recipes)),
 }
 
-var subjects = []string{"World", "Sweets", "Ingredients", "Sugar", "Crystals", "Heat", "Science", "Workshop", "Recipes", "History", "Laboratory"}
+var subjects = []string{"World", "Sweets", "Ingredients", "Sugar", "Crystals", "Heat", "Science", "Workshop", "Recipes", "History", "Laboratory", "My batches"}
 
 // Subjects are the names of the subjects.
 func (*Book) Subjects() []string { return subjects }
@@ -152,6 +160,7 @@ func (b *Book) Rack() dials.Rack {
 	cookedRack(r, len(b.Sets.Cooked))
 	b.lab.Rack(r)
 	ownRack(r)
+	b.mineRack(r)
 	return r
 }
 
@@ -161,8 +170,11 @@ func (b *Book) Settled(set dials.Set, turned string) dials.Set {
 	return b.lab.Settled(r, ownSettled(r, set, turned), turned)
 }
 
-// Leaf is a page (FR-001 to FR-090).
+// Leaf is a page (FR-001 to FR-100).
 func (b *Book) Leaf(at leaves.Link, set dials.Set) (leaves.Leaf, bool) {
+	if at.Subject == Mine {
+		return b.mine(at, leaves.Reckoner{Rack: b.Rack(), Set: set})
+	}
 	of, has := b.leaf(at, set)
 	return b.pages.Apart(at, of), has
 }
@@ -222,6 +234,8 @@ func (b *Book) Entries(of leaves.Subject) []leaves.Entry {
 		return b.pages.Entries(almanac.RecipeSort)
 	case History:
 		return b.pages.Entries(almanac.MomentSort, almanac.PersonSort)
+	case Mine:
+		return append(leaves.PagesOf(b, of, recipesView, diary.CopyView), b.diary.Entries()...)
 	}
 	return leaves.PagesOf(b, of, syrupView, heightView, yieldView, trayView, compendium.ScalerView, compendium.MixView, compendium.WarmthView)
 }

@@ -48,13 +48,21 @@ func All(b *application.Book) []Screen {
 	}
 }
 
+// over are the screens of a book.
+func over(b *application.Book) (out []Own) {
+	for _, s := range All(b) {
+		out = append(out, Own{s.Name, b, s.At})
+	}
+	return out
+}
+
 // fresh are the experiments as they first start.
 type fresh struct{}
 
 func (fresh) Read() (application.Settings, error) { return nil, nil }
 func (fresh) Write(application.Settings) error    { return nil }
 
-// Draw draws the screens over a book.
+// Draw draws the screens over a book, those of My batches over some of their own.
 func Draw(b *application.Book, about screens.About, pictures atlas.Pictures, log logging.Logger) ([]shots.Shot, error) {
 	fonts, err := canvas.NewFonts()
 	if err != nil {
@@ -63,8 +71,8 @@ func Draw(b *application.Book, about screens.About, pictures atlas.Pictures, log
 	var out []shots.Shot
 	painters := look.Painters(fonts, about, pictures)
 	for l, p := range map[surface.Layout]*leaf.Painter{surface.Landscape: painters.Landscape, surface.Portrait: painters.Portrait} {
-		for _, s := range All(b) {
-			d := leaves.Open(b, fresh{}, shots.Nowhere[leaves.Page]{}, &shots.Notebooks{}, log)
+		for _, s := range append(over(b), Mine(b.Held, log)...) {
+			d := leaves.Open(s.Book, fresh{}, shots.Nowhere[leaves.Page]{}, &shots.Notebooks{}, log)
 			if s.At.Subject != 0 {
 				d.Do(leaves.To(s.At))
 			}

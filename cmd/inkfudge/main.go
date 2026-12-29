@@ -11,11 +11,13 @@ import (
 	"time"
 
 	worded "remarkablepro-common/application/atlas"
+	"remarkablepro-common/application/diary"
 	"remarkablepro-common/application/leaves"
 	"remarkablepro-common/infrastructure/awake"
 	"remarkablepro-common/infrastructure/clock"
 	"remarkablepro-common/infrastructure/launch"
 	"remarkablepro-common/infrastructure/notebooks"
+	"remarkablepro-common/infrastructure/records"
 	"remarkablepro-common/infrastructure/shelf"
 	"remarkablepro-common/infrastructure/statefile"
 	"remarkablepro-common/ui/atlas"
@@ -26,6 +28,7 @@ import (
 
 	"inkfudge"
 	"inkfudge/internal/application"
+	"inkfudge/internal/infrastructure/logfiles"
 	"inkfudge/internal/infrastructure/packed"
 	"inkfudge/internal/ui/look"
 )
@@ -35,6 +38,11 @@ const (
 	stateFile       = "state.json"
 	experimentsFile = "experiments.json"
 	notesDir        = "notes"
+	entriesFile     = "mine.json"
+	// journalDir is the folder under the reader's own that copies are written to; logsDir is where in it the
+	// logs are that they put there.
+	journalDir = appName + "-journal"
+	logsDir    = "logs"
 	// stateFormat versions the state file and that of the experiments.
 	stateFormat = 1
 )
@@ -71,8 +79,17 @@ func run() int {
 		return 1
 	}
 	pictures := atlas.Pictures{Read: packed.Picture, Log: log}
-	desk := leaves.Open(application.New(held, clock.Today), statefile.New[application.Settings](filepath.Join(session.Config, experimentsFile), stateFormat),
-		statefile.New[worded.State[leaves.Page]](filepath.Join(session.Config, stateFile), stateFormat), notebooks.In(filepath.Join(session.Config, notesDir), log), log)
+	home, err := os.UserHomeDir()
+	if err != nil { // the copies are then beside the app, which their page says
+		log.Printf("the home folder: %v", err)
+	}
+	journal, books := filepath.Join(home, journalDir), notebooks.In(filepath.Join(session.Config, notesDir), log)
+	book := application.New(held, diary.Deps{
+		Store: records.At(filepath.Join(session.Config, entriesFile)), Books: books, Copies: records.CopiesIn(journal, application.Name, log), Today: clock.Today, Log: log,
+	}, logfiles.In(filepath.Join(journal, logsDir), log))
+	desk := leaves.Open(book, statefile.New[application.Settings](filepath.Join(session.Config, experimentsFile), stateFormat),
+		statefile.New[worded.State[leaves.Page]](filepath.Join(session.Config, stateFile), stateFormat), books, log)
+	book.Unwrites(desk.Unwrite)
 
 	ctx, stop := signal.NotifyContext(context.Background(), syscall.SIGTERM, os.Interrupt)
 	defer stop()

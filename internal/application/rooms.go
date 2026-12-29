@@ -72,4 +72,5 @@ var behind = [][]string{
 	{cookbook, "NHS website, Open Government Licence v3.0", "U.S. Food and Drug Administration, public domain"},
 	{wiki, "Old books and newspapers, public domain", "United States patents, read on Google Patents"},
 	{nbs, usda, airCredit, wiki},
+	{"What you write down yourself, which InkFudge has not checked", "The stages beside a log: seven cookery books, 1884 to 1920 and later, public domain", wiki},
 }

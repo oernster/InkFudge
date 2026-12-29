@@ -12,9 +12,9 @@ import (
 // The years of the tile of History, the first and the last.
 const firstTick, lastTick = 1400, 2000
 
-// Front is the sweet of the day over the eleven subjects (FR-001, FR-002).
+// Front is the sweet of the day over the twelve subjects (FR-001, FR-002).
 func (b *Book) Front() leaves.Front {
-	ref, of := b.pages.Daily(b.today(), sweet, ingredient, tool, tradition)
+	ref, of := b.pages.Daily(b.keeps.Today(), sweet, ingredient, tool, tradition)
 	face := func(sort, id string) leaves.Drawing { return b.pages.Beside(b.one(sort, id).Photographs[0]) }
 	number := func(sort string) int { return len(b.all(sort)) }
 	fills, _ := b.filled()
@@ -30,7 +30,7 @@ func (b *Book) Front() leaves.Front {
 	}{
 		{count(number(tradition), "traditions"), mini}, {count(number(sweet), "sweets"), face(sweet, "chocolate-fudge")}, {count(number(ingredient), "of them"), face(ingredient, "butter")}, {"from bowl to syrup", face(ingredient, "white-sugar")},
 		{"small or large", cubes}, {count(len(b.Stages), "books of stages"), flame}, {"six groups", compendium.Flask}, {count(number(tool), "tools"), face(tool, "copper-pan")}, {count(len(b.held()), "recipes"), face(sweet, "vanilla-fudge")},
-		{count(len(b.Almanac.Moments.All()), "moments"), b.history.Ticks(firstTick, lastTick)}, {"seven experiments", squares},
+		{count(len(b.Almanac.Moments.All()), "moments"), b.history.Ticks(firstTick, lastTick)}, {"seven experiments", squares}, {"yours to write", leaves.Slip("third go", "fine grain", "beat it cooler")},
 	}
 	f := leaves.Front{Heading: "Sweet of the day", Note: "Orange: countries with a tradition held. " + eachOwn}
 	if of != nil {

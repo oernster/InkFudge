@@ -292,9 +292,9 @@ func (b *Book) myRecipes(from int) leaves.Leaf {
 	left := []leaves.Block{bar("Recipes", ""), says("No recipe of yours is written down yet.")}
 	if len(all) > 0 {
 		part := leaves.PartOf(len(all), each, from)
-		rows := leaves.Items{Low: low, Most: most}
+		rows := leaves.Entries{Low: low, Most: most}
 		for _, e := range all[part.From:part.To] {
-			rows.Rows = append(rows.Rows, leaves.Item{Name: b.diary.Called(e), Under: b.begunFrom(e), End: inAll(e), Act: b.diary.Opens(e)})
+			rows.Rows = append(rows.Rows, leaves.Kept{Name: b.diary.Listed(e), Under: b.begunFrom(e), End: inAll(e), Act: b.diary.Opens(e)})
 		}
 		left = []leaves.Block{bar("Recipes", "how much goes in"), rows}
 	}

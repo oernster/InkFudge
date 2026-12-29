@@ -133,10 +133,7 @@ func (b *Book) sorted(title, fact string) leaves.Leaf {
 	return l.Leaf(0)
 }
 
-func capital(s string) string {
-	of := []rune(s)
-	return strings.ToUpper(string(of[:1])) + string(of[1:])
-}
+func capital(s string) string { return leaves.Capital(s) }
 
 // sweet is the page of one (FR-031).
 func (b *Book) sweet(id string) (leaves.Leaf, bool) {
